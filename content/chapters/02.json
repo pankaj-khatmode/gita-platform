@@ -155,11 +155,11 @@
    "speakerTag": null,
    "sanskrit": [
     "कार्पण्यदोषोपहतस्वभावः पृच्छामि त्वां धर्मसंमूढचेताः।",
-    "यच्छ्रेयः स्यान्निश्िचतं ब्रूहि तन्मे शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्॥"
+    "यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्॥"
    ],
    "iast": [
     "kārpaṇyadoṣopahatasvabhāvaḥ pṛcchāmi tvāṃ dharmasaṃmūḍhacetāḥ|",
-    "yacchreyaḥ syānniśicataṃ brūhi tanme śiṣyaste'haṃ śādhi māṃ tvāṃ prapannam||"
+    "yacchreyaḥ syānniścitaṃ brūhi tanme śiṣyaste'haṃ śādhi māṃ tvāṃ prapannam||"
    ],
    "source": {
     "dataset": "gita/gita",
@@ -661,11 +661,11 @@
    "speakerTag": null,
    "sanskrit": [
     "आश्चर्यवत्पश्यति कश्चिदेन माश्चर्यवद्वदति तथैव चान्यः।",
-    "आश्चर्यवच्चैनमन्यः श्रृणोति श्रुत्वाप्येनं वेद न चैव कश्चित्॥"
+    "आश्चर्यवच्चैनमन्यः शृणोति श्रुत्वाप्येनं वेद न चैव कश्चित्॥"
    ],
    "iast": [
     "āścaryavatpaśyati kaścidena māścaryavadvadati tathaiva cānyaḥ|",
-    "āścaryavaccainamanyaḥ śrṛṇoti śrutvāpyenaṃ veda na caiva kaścit||"
+    "āścaryavaccainamanyaḥ śṛṇoti śrutvāpyenaṃ veda na caiva kaścit||"
    ],
    "source": {
     "dataset": "gita/gita",
@@ -890,11 +890,11 @@
    },
    "speakerTag": null,
    "sanskrit": [
-    "एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां श्रृणु।",
+    "एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां शृणु।",
     "बुद्ध्यायुक्तो यया पार्थ कर्मबन्धं प्रहास्यसि॥"
    ],
    "iast": [
-    "eṣā te'bhihitā sāṃkhye buddhiryoge tvimāṃ śrṛṇu|",
+    "eṣā te'bhihitā sāṃkhye buddhiryoge tvimāṃ śṛṇu|",
     "buddhyāyukto yayā pārtha karmabandhaṃ prahāsyasi||"
    ],
    "source": {

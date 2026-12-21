@@ -24,7 +24,9 @@ export function appearsIn(word: string, haystack: string): boolean {
   return word.split(/[\s-]+/).filter(Boolean).every((part) => {
     let stem = letters(part).replace(/[hm]$/, "").replace(/[aeiou]$/, "").replace(/[td]$/, "");
     if (stem.length < 3) return true;
-    if (haystack.includes(stem)) return true;
+    // ś after t/d becomes ch in sandhi (tat + śreyaḥ → tacchreyaḥ); fold() reduces ch to c.
+    const forms = [stem, stem.replace(/^s/, "c")];
+    if (forms.some((f) => haystack.includes(f))) return true;
     stem = stem.replace(/^[aeiou]/, "");
     return stem.length < 3 || haystack.includes(stem);
   });

@@ -64,6 +64,29 @@ export function normalizeDevanagari(s: string) {
   return s.normalize("NFC").replace(/\u0943\u093C/g, "\u0944").replace(/([\u093E-\u094C])\u093C/g, "$1");
 }
 
+/**
+ * Spelling corrections of typing errors in the source, each verified against standard editions (Gita Press).
+ * Applied before parsing; every correction must match exactly once or the import fails. Recorded in sources.json.
+ * Keys use the SOURCE numbering.
+ */
+export const VERSE_CORRECTIONS: Record<string, { find: string; replace: string; why: string }[]> = {
+  "1.34": [{ find: "श्चशुराः", replace: "श्वशुराः", why: "śvaśurāḥ (fathers-in-law): व typed as च" }],
+  "2.7": [{ find: "निश्िचतं", replace: "निश्चितं", why: "niścitaṃ (certain): misplaced vowel sign" }],
+  "5.8": [{ find: "श्रृणवन्", replace: "शृण्वन्", why: "śṛṇvan (hearing): misspelt" }],
+};
+/** श्रृ (śrṛ) is a common mistyping of शृ (śṛ, from √śru 'hear'); it occurs in 15 verses of the source. */
+export const GLOBAL_CORRECTIONS = [{ find: "श्रृ", replace: "शृ", why: "śṛṇu / śṛṇoti etc. (hear): श्रृ typed for शृ" }];
+
+export function correctSource(ref: string, text: string): string {
+  let t = text.normalize("NFC");
+  for (const c of VERSE_CORRECTIONS[ref] ?? []) {
+    if (t.split(c.find).length !== 2) throw new Error(`Correction for ${ref} did not match exactly once: ${c.find}`);
+    t = t.replace(c.find, c.replace);
+  }
+  for (const c of GLOBAL_CORRECTIONS) t = t.split(c.find).join(c.replace);
+  return t;
+}
+
 /** Split normalized Devanagari into speaker + half-verse lines, ending with "॥". */
 export function parseVerseText(raw: string) {
   let t = normalizeDevanagari(raw).replace(/\s+/g, " ").trim();
@@ -103,7 +126,7 @@ async function main() {
     const out = [];
     let supplementary = null;
     for (const v of srcVerses) {
-      const { speaker, lines } = parseVerseText(v.text);
+      const { speaker, lines } = parseVerseText(correctSource(`${v.chapter_number}.${v.verse_number}`, v.text));
       if (speaker) currentSpeaker = speaker;
       if (!currentSpeaker) throw new Error(`No speaker for ${v.chapter_number}.${v.verse_number}`);
       let num = v.verse_number;
@@ -154,6 +177,10 @@ async function main() {
         license: "Unlicense (public-domain dedication); the Sanskrit text itself is ancient and public domain",
         files: Object.fromEntries(Object.entries(PINNED).map(([k, v]) => [`${RAW_BASE}/${k}`, { sha256: v }])),
         normalizations: ["ृ + nukta → ॄ (1.26, 9.25, 10.29)", "stray nukta after vowel sign removed (4.31)"],
+        corrections: [
+          ...Object.entries(VERSE_CORRECTIONS).flatMap(([ref, cs]) => cs.map((c) => `${ref}: ${c.find} → ${c.replace} (${c.why})`)),
+          ...GLOBAL_CORRECTIONS.map((c) => `all verses: ${c.find} → ${c.replace} (${c.why})`),
+        ],
         numbering: "700-verse vulgate (Śaṅkara / Gita Press). Source 13.1 stored as supplementary 13.0; source 13.n → 13.(n-1).",
         imported: new Date().toISOString().slice(0, 10),
         notImported: "Source translations, commentaries and word meanings belong to their respective authors/publishers and are not imported.",

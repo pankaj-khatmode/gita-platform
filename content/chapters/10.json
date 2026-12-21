@@ -16,11 +16,11 @@
    },
    "speakerTag": "श्रीभगवानुवाच",
    "sanskrit": [
-    "भूय एव महाबाहो श्रृणु मे परमं वचः।",
+    "भूय एव महाबाहो शृणु मे परमं वचः।",
     "यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया॥"
    ],
    "iast": [
-    "bhūya eva mahābāho śrṛṇu me paramaṃ vacaḥ|",
+    "bhūya eva mahābāho śṛṇu me paramaṃ vacaḥ|",
     "yatte'haṃ prīyamāṇāya vakṣyāmi hitakāmyayā||"
    ],
    "source": {
@@ -408,11 +408,11 @@
    "speakerTag": null,
    "sanskrit": [
     "विस्तरेणात्मनो योगं विभूतिं च जनार्दन।",
-    "भूयः कथय तृप्तिर्हि श्रृण्वतो नास्ति मेऽमृतम्॥"
+    "भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम्॥"
    ],
    "iast": [
     "vistareṇātmano yogaṃ vibhūtiṃ ca janārdana|",
-    "bhūyaḥ kathaya tṛptirhi śrṛṇvato nāsti me'mṛtam||"
+    "bhūyaḥ kathaya tṛptirhi śṛṇvato nāsti me'mṛtam||"
    ],
    "source": {
     "dataset": "gita/gita",

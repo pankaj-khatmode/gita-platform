@@ -37,8 +37,9 @@ await p.getByRole("link", { name: "2.1 →" }).click();
 await p.waitForURL("**/chapters/2/1");
 check("next crosses chapter boundary", p.url().endsWith("/chapters/2/1"));
 
-// verse without curated content says so honestly
-check("pending translation message", await seen(p.getByText("has not been published yet").first()));
+// every verse now has a translation, labelled honestly as an AI-assisted draft
+check("2.1 has a draft translation", await seen(p.getByText("AI-assisted draft").first()));
+check("no pending translation message", (await p.getByText("has not been published yet").count()) === 0);
 
 // dashboard reflects activity
 await p.goto(`${BASE}/dashboard`);
