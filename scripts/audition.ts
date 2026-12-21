@@ -5,6 +5,7 @@
  *   ELEVENLABS_API_KEY=… npx tsx scripts/audition.ts                      # discover candidates and generate
  *   npx tsx scripts/audition.ts --list                                     # only list candidates, no generation
  *   npx tsx scripts/audition.ts --voice mr:VOICE_ID:Name --voice en:VOICE_ID:Name   # explicit voices
+ *   npx tsx scripts/audition.ts --shortlist content/voice-shortlist.json       # the saved shortlist
  *   options: --ref 2.47  --max 4 (per language)  --names "Dr Joshi,Sharad"  --out audition-samples
  *
  * Nothing is generated twice: a sample whose text, voice, model and settings are unchanged is skipped.
@@ -36,7 +37,8 @@ async function tryOr<T>(what: string, f: () => Promise<T>, fallback: T): Promise
 }
 
 async function candidates(lang: NarrationLang): Promise<VoiceInfo[]> {
-  const explicit = all("voice").map((v) => v.split(":")).filter(([l]) => l === lang)
+  const fromFile = opt("shortlist") ? (JSON.parse(readFileSync(opt("shortlist")!, "utf8"))[lang] as [string, string][]).map(([id, name]) => `${lang}:${id}:${name}`) : [];
+  const explicit = [...all("voice"), ...fromFile].map((v) => v.split(":")).filter(([l]) => l === lang)
     .map(([, voiceId, ...name]): VoiceInfo => ({ provider: "elevenlabs", source: "account", voiceId, name: name.join(":") || voiceId, verifiedLanguages: [] }));
   if (explicit.length) return explicit;
   const found: VoiceInfo[] = [];
@@ -51,6 +53,7 @@ async function candidates(lang: NarrationLang): Promise<VoiceInfo[]> {
   ];
   const seen = new Set<string>();
   return ranked.filter((v) => !seen.has(v.voiceId) && seen.add(v.voiceId)).slice(0, MAX);
+  // (explicit / shortlist voices are used as given, without the MAX limit)
 }
 
 function pickModel(models: ModelInfo[], lang: NarrationLang): { modelId: string; verified: boolean } {

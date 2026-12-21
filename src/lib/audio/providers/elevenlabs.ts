@@ -5,6 +5,9 @@
 import { ProviderError, type ModelInfo, type SynthesisRequest, type SynthesisResult, type TtsProvider, type VoiceInfo, type VoiceSearch } from "../types";
 
 const BASE = "https://api.elevenlabs.io";
+/** Models that accept language_code. Sending it pins the language (Marathi is otherwise at risk of Hindi-style reading).
+ *  Checked against the API: eleven_v3 accepts "mr"; eleven_multilingual_v2 rejects language_code "mr". */
+const LANGUAGE_CODE_MODELS = /^(eleven_v3|eleven_flash_v2_5|eleven_turbo_v2_5)/;
 
 type Labels = Record<string, string | undefined>;
 type Verified = { language?: string; model_id?: string; accent?: string; preview_url?: string };
@@ -27,6 +30,7 @@ export function elevenLabs(apiKey = process.env.ELEVENLABS_API_KEY, fetcher: typ
     const perm = /missing the permission (\w+)/.exec(detail)?.[1];
     if (perm) throw new ProviderError(`The ElevenLabs API key lacks the "${perm}" permission. Enable it under ElevenLabs → Developers → API keys.`, res.status);
     if (res.status === 401) throw new ProviderError("ElevenLabs rejected the API key.", 401);
+    if (res.status === 402) throw new ProviderError(`ElevenLabs needs a paid plan for this: ${detail || "payment required"}`, 402);
     if (res.status === 429) throw new ProviderError("ElevenLabs rate limit or quota reached; try again shortly.", 429, true);
     throw new ProviderError(`ElevenLabs error ${res.status}${detail ? `: ${detail.slice(0, 200)}` : ""}`, res.status, res.status >= 500);
   }
@@ -80,6 +84,7 @@ export function elevenLabs(apiKey = process.env.ELEVENLABS_API_KEY, fetcher: typ
         text: req.text,
         model_id: req.modelId,
         voice_settings: { stability: s.stability, similarity_boost: s.similarityBoost, style: s.style, use_speaker_boost: s.speakerBoost, speed: s.speed },
+        ...(LANGUAGE_CODE_MODELS.test(req.modelId) ? { language_code: req.lang } : {}),
       };
       const res = await call(`/v1/text-to-speech/${encodeURIComponent(req.voiceId)}?output_format=mp3_44100_128`, { method: "POST", body: JSON.stringify(body) });
       const audio = new Uint8Array(await res.arrayBuffer());

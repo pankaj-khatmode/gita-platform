@@ -19,7 +19,9 @@ describe("ElevenLabs adapter", () => {
     expect(url).toBe("https://api.elevenlabs.io/v1/text-to-speech/v1?output_format=mp3_44100_128");
     expect((init.headers as Record<string, string>)["xi-api-key"]).toBe("secret");
     expect(String(init.body)).not.toContain("secret");
-    expect(JSON.parse(String(init.body))).toMatchObject({ text: "नमस्कार", model_id: "eleven_v3", voice_settings: { stability: 0.6, speed: 0.92 } });
+    expect(JSON.parse(String(init.body))).toMatchObject({ text: "नमस्कार", model_id: "eleven_v3", voice_settings: { stability: 0.6, speed: 0.92 }, language_code: "mr" });
+    await p.synthesize({ text: "Hello", voiceId: "v1", modelId: "eleven_multilingual_v2", lang: "en", settings: DEFAULT_SETTINGS });
+    expect(JSON.parse(String((fetcher.mock.calls[1] as unknown as [string, RequestInit])[1].body))).not.toHaveProperty("language_code");
   });
 
   it("explains a missing API-key permission and refuses without a key", async () => {
