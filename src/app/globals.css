@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* Design tokens: warm parchment, deep navy, muted saffron & gold */
+@theme {
+  --color-cream: #fbf6ec;
+  --color-parchment: #f3ead7;
+  --color-sand: #e7d9bd;
+  --color-ink: #2a2520;
+  --color-muted: #6b5f52;
+  --color-navy: #1b2a4a;
+  --color-royal: #2c4a8a;
+  --color-saffron: #b8651f;
+  --color-gold: #a8823c;
+  --color-lotus: #b4566e;
+  --font-serif: var(--font-source-serif), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-deva: var(--font-noto-deva), "Noto Serif Devanagari", serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-image: radial-gradient(circle at 20% 0%, rgba(168, 130, 60, 0.06), transparent 40%);
+}
+
+/* Devanagari text gets a dedicated face and generous line height */
+.deva, :lang(sa), :lang(mr) {
+  font-family: var(--font-deva);
+  line-height: 1.9;
+}
+
+.sanskrit-verse {
+  font-family: var(--font-deva);
+  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
+  line-height: 2.1;
+  color: var(--color-navy);
+}
+
+.iast {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-saffron);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 50;
+  background: var(--color-navy);
+  color: white;
+  padding: 0.5rem 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  header, footer, nav, .no-print { display: none !important; }
+  body { background: white; }
+}

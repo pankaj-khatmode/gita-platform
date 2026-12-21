@@ -1,0 +1,34 @@
+# Status
+
+_Last updated: 2026-12-21_
+
+## Done and tested
+| Feature | Tested by |
+|---|---|
+| 18 chapters, 700 verses (+ supplementary 13.0), Devanagari + generated IAST, speaker | `tests/content.test.ts` |
+| Reproducible import with pinned source checksums and documented normalisations | `scripts/import-gita.ts` |
+| Home, chapter library, chapter pages (summaries EN/MR), 700 prerendered verse pages, prev/next across chapters | build + `tests/e2e/smoke.mjs` |
+| Verse page: translations EN/MR, bhāvārtha, explanation, lesson, word-by-word (12 verses, draft), honest "not yet available" otherwise | e2e |
+| Audio player: Sanskrit / slow / Marathi / English slots, play/pause, seek, time, speed, repeat, continue to next verse, resume position, Media Session (background/lock-screen) controls, availability indicators | checked with a temporary test tone (removed) |
+| Daily verse: IST days, 700-day non-repeating schedule, archive | `tests/lib.test.ts`, e2e |
+| Search: reference, Sanskrit, IAST without diacritics, English/Marathi (curated), topics, chapters | unit + e2e |
+| 16 topics, every reference keyword-checked against the text | unit |
+| Quiz: 3 levels + chapter quizzes, score, explanations, revision mode | unit + e2e |
+| Ask Bhagavad Gita: retrieval → Claude (structured output, refusal fallback) → server-side citation validation; works without a key in retrieval-only mode | `tests/ai.test.ts` (mocked), e2e (retrieval-only) |
+| Dashboard: bookmarks, favourites, notes, history, listening, progress, completed chapters, streak, saved AI answers, continue reading, export/import | unit + e2e |
+| Postgres schema + RLS (users cannot read/modify others' data; non-admins cannot edit content), audit log triggers | `supabase/tests/rls_test.sql` |
+| SEO: metadata per page, sitemap (all verses), robots; accessibility: skip link, landmarks, focus rings, lang attributes, reduced motion | build, manual |
+
+## Needs your input
+- **Supabase project** (URL + anon key + service-role key) to turn on accounts, Google login, cross-device sync.
+- **Anthropic API key** to turn on AI answers (retrieval-only works now).
+- **Translations**: only 12 verses have (original, draft) translations. Options: import K. T. Telang's public-domain
+  English translation (1882), commission/licence a Marathi translation, and have a qualified editor review drafts.
+- **Audio**: licensed recordings from an identified reciter.
+- **Illustrations**: commissioned or licensed Krishna–Arjuna artwork (an original SVG placeholder is used).
+
+## Not yet built
+- Phase 11 admin editing UI (content editor with preview, audio upload, daily override, quiz/user management, AI usage review) — schema and RLS are ready; read-only status page at `/admin`.
+- Seeding Supabase content tables from `content/` (`scripts/seed-supabase.ts`).
+- Server-side session handling via `proxy.ts` for SSR-protected pages (not needed while user pages are client-side).
+- Premium features from the brief (PDFs, offline, notifications, etc.).

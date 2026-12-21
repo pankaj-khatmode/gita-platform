@@ -1,0 +1,840 @@
+{
+ "edition": "platform-draft",
+ "status": "draft_review_pending",
+ "note": "Original translations and explanations written for this platform. Not copied from any published translation. Must be reviewed by a qualified Sanskrit/Marathi editor before status is changed to 'verified'.",
+ "verses": {
+  "2.14": {
+   "translation": {
+    "en": "O son of Kuntī, the contacts of the senses with their objects give rise to cold and heat, pleasure and pain. They come and go and are impermanent; bear them patiently, O Bhārata.",
+    "mr": "हे कौंतेया, इंद्रियांचे विषयांशी होणारे संयोग शीत-उष्ण आणि सुख-दुःख देणारे असतात. ते येणारे-जाणारे आणि अनित्य आहेत; हे भारता, ते धैर्याने सहन कर."
+   },
+   "bhavarthMr": "सुख-दुःख, थंडी-ऊन हे अनुभव कायम टिकत नाहीत. ते ऋतूंप्रमाणे येतात आणि जातात. म्हणून त्यांच्यामुळे विचलित न होता शांतपणे सहन करण्याची (तितिक्षा) सवय लावावी.",
+   "explanationEn": "Kṛṣṇa points to the passing nature of every sensory experience. Pleasure and pain arrive through contact of the senses with objects and depart just as surely. The practice he recommends is titikṣā — patient endurance — not suppression of feeling, but refusing to let temporary conditions dictate one's inner state.",
+   "lesson": {
+    "en": "When a difficult day comes, name it as temporary: 'this too comes and goes.' Act on what is in front of you without being ruled by the mood.",
+    "mr": "कठीण प्रसंगी स्वतःला आठवण करून द्या: 'हेही येते आणि जाते.' मनःस्थितीच्या आहारी न जाता समोरचे काम करा."
+   },
+   "wordMeanings": [
+    {
+     "iast": "mātrā-sparśāḥ",
+     "en": "contacts of the senses with objects",
+     "mr": "इंद्रियांचे विषयांशी संयोग"
+    },
+    {
+     "iast": "tu",
+     "en": "indeed",
+     "mr": "तर"
+    },
+    {
+     "iast": "kaunteya",
+     "en": "O son of Kuntī",
+     "mr": "हे कौंतेया"
+    },
+    {
+     "iast": "śīta-uṣṇa-sukha-duḥkha-dāḥ",
+     "en": "giving cold, heat, pleasure and pain",
+     "mr": "थंडी, उष्णता, सुख आणि दुःख देणारे"
+    },
+    {
+     "iast": "āgama-apāyinaḥ",
+     "en": "coming and going",
+     "mr": "येणारे-जाणारे"
+    },
+    {
+     "iast": "anityāḥ",
+     "en": "impermanent",
+     "mr": "अनित्य"
+    },
+    {
+     "iast": "tān",
+     "en": "them",
+     "mr": "त्यांना"
+    },
+    {
+     "iast": "titikṣasva",
+     "en": "endure patiently",
+     "mr": "सहन कर"
+    },
+    {
+     "iast": "bhārata",
+     "en": "O descendant of Bharata",
+     "mr": "हे भारता"
+    }
+   ]
+  },
+  "2.20": {
+   "translation": {
+    "en": "It is never born, nor does it ever die; it is not that, having come to be, it will cease to be again. Unborn, eternal, everlasting and ancient, it is not slain when the body is slain.",
+    "mr": "हा (आत्मा) कधीही जन्मत नाही आणि कधीही मरत नाही; एकदा उत्पन्न होऊन पुन्हा नाहीसा होणारा असाही हा नाही. हा अजन्मा, नित्य, शाश्वत आणि पुरातन आहे; शरीराचा वध झाला तरी याचा वध होत नाही."
+   },
+   "bhavarthMr": "शरीर जन्मते आणि नष्ट होते, पण शरीरात राहणारा आत्मा जन्म-मृत्यूच्या पलीकडे आहे. म्हणून मृत्यूच्या भीतीने किंवा शोकाने आपले कर्तव्य सोडू नये, असा या श्लोकाचा भाव आहे.",
+   "explanationEn": "This verse is one of the Gita's central statements about the ātman. Change, birth and death belong to the body; the Self that witnesses them is described with a series of negations and attributes — unborn, eternal, ancient. Kṛṣṇa offers this to Arjuna as the ground for moving beyond grief.",
+   "lesson": {
+    "en": "In times of loss, the Gita invites us to distinguish what changes from what endures, and to let that understanding steady us.",
+    "mr": "वियोगाच्या काळात, जे बदलते आणि जे टिकते यांतील भेद ओळखून मन स्थिर ठेवण्याचे आमंत्रण गीता देते."
+   },
+   "wordMeanings": [
+    {
+     "iast": "na",
+     "en": "not",
+     "mr": "नाही"
+    },
+    {
+     "iast": "jāyate",
+     "en": "is born",
+     "mr": "जन्मतो"
+    },
+    {
+     "iast": "mriyate",
+     "en": "dies",
+     "mr": "मरतो"
+    },
+    {
+     "iast": "vā",
+     "en": "or",
+     "mr": "किंवा"
+    },
+    {
+     "iast": "kadācit",
+     "en": "at any time",
+     "mr": "कधीही"
+    },
+    {
+     "iast": "ayam",
+     "en": "this (Self)",
+     "mr": "हा (आत्मा)"
+    },
+    {
+     "iast": "bhūtvā",
+     "en": "having come to be",
+     "mr": "उत्पन्न होऊन"
+    },
+    {
+     "iast": "bhavitā",
+     "en": "will be",
+     "mr": "होईल"
+    },
+    {
+     "iast": "bhūyaḥ",
+     "en": "again",
+     "mr": "पुन्हा"
+    },
+    {
+     "iast": "ajaḥ",
+     "en": "unborn",
+     "mr": "अजन्मा"
+    },
+    {
+     "iast": "nityaḥ",
+     "en": "eternal",
+     "mr": "नित्य"
+    },
+    {
+     "iast": "śāśvataḥ",
+     "en": "everlasting",
+     "mr": "शाश्वत"
+    },
+    {
+     "iast": "purāṇaḥ",
+     "en": "ancient",
+     "mr": "पुरातन"
+    },
+    {
+     "iast": "hanyate",
+     "en": "is slain",
+     "mr": "मारला जातो"
+    },
+    {
+     "iast": "hanyamāne śarīre",
+     "en": "when the body is slain",
+     "mr": "शरीर मारले जात असता"
+    }
+   ]
+  },
+  "2.47": {
+   "translation": {
+    "en": "Your right is to action alone, never to its fruits at any time. Do not let the fruits of action be your motive, nor let yourself be attached to inaction.",
+    "mr": "तुझा अधिकार केवळ कर्म करण्यावर आहे, त्याच्या फळांवर कधीही नाही. कर्मफळ हा तुझ्या कर्माचा हेतू होऊ नये आणि कर्म न करण्यातही तुझी आसक्ती असू नये."
+   },
+   "bhavarthMr": "आपण प्रयत्न पूर्ण मनाने करावा; परिणाम आपल्या पूर्ण नियंत्रणात नसतो. फळाच्या चिंतेने कर्म बिघडू देऊ नये आणि 'फळ मिळणार नाही' म्हणून कर्म सोडूनही देऊ नये.",
+   "explanationEn": "Perhaps the most quoted verse of the Gita. It has four parts: your claim is on the action; it is never on the result; do not make the result your driving motive; and do not swing to the other extreme of not acting. The teaching frees energy from anxiety about outcomes and directs it into the quality of the work itself.",
+   "lesson": {
+    "en": "Before an exam or project, define the effort you control — hours, focus, honesty — and commit to that. Let the result be received, not grasped.",
+    "mr": "परीक्षा किंवा प्रकल्पापूर्वी, आपल्या हातात असलेले प्रयत्न — वेळ, एकाग्रता, प्रामाणिकपणा — निश्चित करा आणि ते पूर्ण करा. निकाल स्वीकारा, त्याला कवटाळू नका."
+   },
+   "wordMeanings": [
+    {
+     "iast": "karmaṇi",
+     "en": "in action",
+     "mr": "कर्मात"
+    },
+    {
+     "iast": "eva",
+     "en": "only",
+     "mr": "केवळ"
+    },
+    {
+     "iast": "adhikāraḥ",
+     "en": "right, entitlement",
+     "mr": "अधिकार"
+    },
+    {
+     "iast": "te",
+     "en": "your",
+     "mr": "तुझा"
+    },
+    {
+     "iast": "mā",
+     "en": "never",
+     "mr": "नको, कधीही नाही"
+    },
+    {
+     "iast": "phaleṣu",
+     "en": "in the fruits",
+     "mr": "फळांमध्ये"
+    },
+    {
+     "iast": "kadācana",
+     "en": "at any time",
+     "mr": "कधीही"
+    },
+    {
+     "iast": "karma-phala-hetuḥ",
+     "en": "motivated by the fruit of action",
+     "mr": "कर्मफळ हाच हेतू असणारा"
+    },
+    {
+     "iast": "bhūḥ",
+     "en": "be",
+     "mr": "हो"
+    },
+    {
+     "iast": "saṅgaḥ",
+     "en": "attachment",
+     "mr": "आसक्ती"
+    },
+    {
+     "iast": "astu",
+     "en": "let there be",
+     "mr": "असो"
+    },
+    {
+     "iast": "akarmaṇi",
+     "en": "in inaction",
+     "mr": "अकर्मात, कर्म न करण्यात"
+    }
+   ]
+  },
+  "2.48": {
+   "translation": {
+    "en": "Established in yoga, perform your actions, O Dhanañjaya, giving up attachment and remaining even-minded in success and failure. This evenness of mind is called yoga.",
+    "mr": "हे धनंजया, आसक्ती सोडून आणि यश-अपयशात सम राहून, योगात स्थिर होऊन कर्मे कर. या समत्वालाच योग म्हणतात."
+   },
+   "bhavarthMr": "यश मिळाले तर उन्माद नाही आणि अपयश आले तर खचणे नाही — अशी समबुद्धी ठेवून काम करणे म्हणजेच योग.",
+   "explanationEn": "Here the Gita gives one of its definitions of yoga: samatva, evenness. Yoga is not only a posture or a technique; it is a way of acting in which success and failure do not throw the mind off balance.",
+   "lesson": {
+    "en": "After a result — good or bad — pause, note what you learn from it, and return to the next task with the same steadiness.",
+    "mr": "निकाल चांगला असो वा वाईट — थोडे थांबा, त्यातून काय शिकलो ते नोंदवा आणि त्याच स्थिरतेने पुढील कामाकडे वळा."
+   },
+   "wordMeanings": [
+    {
+     "iast": "yoga-sthaḥ",
+     "en": "established in yoga",
+     "mr": "योगात स्थिर"
+    },
+    {
+     "iast": "kuru",
+     "en": "perform",
+     "mr": "कर"
+    },
+    {
+     "iast": "karmāṇi",
+     "en": "actions",
+     "mr": "कर्मे"
+    },
+    {
+     "iast": "saṅgam",
+     "en": "attachment",
+     "mr": "आसक्ती"
+    },
+    {
+     "iast": "tyaktvā",
+     "en": "having given up",
+     "mr": "सोडून"
+    },
+    {
+     "iast": "dhanañjaya",
+     "en": "O winner of wealth (Arjuna)",
+     "mr": "हे धनंजया"
+    },
+    {
+     "iast": "siddhi-asiddhyoḥ",
+     "en": "in success and failure",
+     "mr": "यश आणि अपयशात"
+    },
+    {
+     "iast": "samaḥ",
+     "en": "even, equal",
+     "mr": "सम"
+    },
+    {
+     "iast": "bhūtvā",
+     "en": "having become",
+     "mr": "होऊन"
+    },
+    {
+     "iast": "samatvam",
+     "en": "evenness of mind",
+     "mr": "समत्व"
+    },
+    {
+     "iast": "yogaḥ",
+     "en": "yoga",
+     "mr": "योग"
+    },
+    {
+     "iast": "ucyate",
+     "en": "is called",
+     "mr": "म्हटले जाते"
+    }
+   ]
+  },
+  "2.62": {
+   "translation": {
+    "en": "When a person dwells on the objects of the senses, attachment to them arises; from attachment desire is born, and from desire anger arises.",
+    "mr": "विषयांचे चिंतन करणाऱ्या मनुष्याला त्यांच्याविषयी आसक्ती निर्माण होते; आसक्तीतून कामना जन्मते आणि कामनेतून क्रोध उत्पन्न होतो."
+   },
+   "bhavarthMr": "राग अचानक येत नाही; त्याची सुरुवात सततच्या चिंतनापासून होते. एखाद्या गोष्टीचा सतत विचार केल्याने ओढ वाढते, ओढीतून इच्छा तयार होते आणि ती इच्छा अडल्यावर राग येतो.",
+   "explanationEn": "Verses 2.62–63 describe a chain of causes. The first link is dhyāna in its ordinary sense — repeated mental dwelling. Kṛṣṇa locates the root of anger not in the moment of outburst but much earlier, in what the mind habitually rehearses.",
+   "lesson": {
+    "en": "Notice what your mind keeps replaying. Interrupting the chain early — at the 'dwelling' stage — is far easier than stopping anger once it has arisen.",
+    "mr": "मन कोणत्या गोष्टी पुन्हा पुन्हा आठवते याकडे लक्ष द्या. 'चिंतन' या पहिल्याच टप्प्यावर साखळी तोडणे, राग उफाळल्यानंतर थांबवण्यापेक्षा खूप सोपे आहे."
+   },
+   "wordMeanings": [
+    {
+     "iast": "dhyāyataḥ",
+     "en": "while contemplating",
+     "mr": "चिंतन करणाऱ्या"
+    },
+    {
+     "iast": "viṣayān",
+     "en": "sense objects",
+     "mr": "विषयांचे"
+    },
+    {
+     "iast": "puṃsaḥ",
+     "en": "of a person",
+     "mr": "मनुष्याच्या"
+    },
+    {
+     "iast": "saṅgaḥ",
+     "en": "attachment",
+     "mr": "आसक्ती"
+    },
+    {
+     "iast": "teṣu",
+     "en": "to them",
+     "mr": "त्यांच्याविषयी"
+    },
+    {
+     "iast": "upajāyate",
+     "en": "arises",
+     "mr": "उत्पन्न होते"
+    },
+    {
+     "iast": "saṅgāt",
+     "en": "from attachment",
+     "mr": "आसक्तीतून"
+    },
+    {
+     "iast": "sañjāyate",
+     "en": "is born",
+     "mr": "जन्मते"
+    },
+    {
+     "iast": "kāmaḥ",
+     "en": "desire",
+     "mr": "कामना"
+    },
+    {
+     "iast": "kāmāt",
+     "en": "from desire",
+     "mr": "कामनेतून"
+    },
+    {
+     "iast": "krodhaḥ",
+     "en": "anger",
+     "mr": "क्रोध"
+    },
+    {
+     "iast": "abhijāyate",
+     "en": "arises",
+     "mr": "उत्पन्न होतो"
+    }
+   ]
+  },
+  "2.63": {
+   "translation": {
+    "en": "From anger comes delusion; from delusion, confusion of memory; from the loss of memory, the destruction of discernment; and when discernment is destroyed, one perishes.",
+    "mr": "क्रोधातून मोह निर्माण होतो, मोहातून स्मृतिभ्रम होतो, स्मृती भ्रष्ट झाल्याने बुद्धीचा नाश होतो आणि बुद्धिनाशामुळे मनुष्याचा अधःपात होतो."
+   },
+   "bhavarthMr": "रागाच्या भरात माणूस योग्य-अयोग्य विसरतो, शिकलेले विसरतो आणि विवेक गमावतो. विवेक गेला की तो स्वतःचेच नुकसान करतो.",
+   "explanationEn": "Continuing from 2.62, the chain runs: anger → delusion (sammoha) → confusion of memory → loss of buddhi, the discerning intellect → ruin. 'Memory' here includes remembering what one knows to be right.",
+   "lesson": {
+    "en": "When anger rises, delay speech and decisions. Even a short pause protects the discernment that anger tends to erase.",
+    "mr": "राग आल्यावर बोलणे आणि निर्णय काही वेळ पुढे ढकला. थोडासा विरामही रागामुळे नष्ट होणारा विवेक वाचवतो."
+   },
+   "wordMeanings": [
+    {
+     "iast": "krodhāt",
+     "en": "from anger",
+     "mr": "क्रोधातून"
+    },
+    {
+     "iast": "bhavati",
+     "en": "comes",
+     "mr": "होतो"
+    },
+    {
+     "iast": "sammohaḥ",
+     "en": "delusion",
+     "mr": "मोह, अविवेक"
+    },
+    {
+     "iast": "sammohāt",
+     "en": "from delusion",
+     "mr": "मोहातून"
+    },
+    {
+     "iast": "smṛti-vibhramaḥ",
+     "en": "confusion of memory",
+     "mr": "स्मृतिभ्रम"
+    },
+    {
+     "iast": "smṛti-bhraṃśāt",
+     "en": "from loss of memory",
+     "mr": "स्मृती नष्ट झाल्याने"
+    },
+    {
+     "iast": "buddhi-nāśaḥ",
+     "en": "destruction of discernment",
+     "mr": "बुद्धिनाश"
+    },
+    {
+     "iast": "buddhi-nāśāt",
+     "en": "from destruction of discernment",
+     "mr": "बुद्धिनाशामुळे"
+    },
+    {
+     "iast": "praṇaśyati",
+     "en": "one perishes",
+     "mr": "नाश पावतो"
+    }
+   ]
+  },
+  "3.21": {
+   "translation": {
+    "en": "Whatever a great person does, other people do the same; whatever standard such a person sets, the world follows.",
+    "mr": "श्रेष्ठ पुरुष जे जे आचरण करतो, तेच इतर लोकही करतात. तो जे प्रमाण घालून देतो, त्याचेच लोक अनुसरण करतात."
+   },
+   "bhavarthMr": "मोठ्या व्यक्तींचे आचरण इतरांसाठी आदर्श ठरते. म्हणून ज्यांच्याकडे लोक पाहतात त्यांनी विशेष जबाबदारीने वागावे.",
+   "explanationEn": "Kṛṣṇa argues that the wise should keep acting, partly for lokasaṅgraha — the welfare and cohesion of the world — because people learn by example far more than by instruction.",
+   "lesson": {
+    "en": "Parents, teachers and leaders teach most through conduct. Choose one habit you want others to learn, and practise it visibly.",
+    "mr": "पालक, शिक्षक आणि नेते आचरणातूनच अधिक शिकवतात. इतरांनी शिकावी अशी एक सवय निवडा आणि ती स्वतः आचरणात आणा."
+   },
+   "wordMeanings": [
+    {
+     "iast": "yat yat",
+     "en": "whatever",
+     "mr": "जे जे"
+    },
+    {
+     "iast": "ācarati",
+     "en": "does, practises",
+     "mr": "आचरण करतो"
+    },
+    {
+     "iast": "śreṣṭhaḥ",
+     "en": "the best, a great person",
+     "mr": "श्रेष्ठ पुरुष"
+    },
+    {
+     "iast": "tat tat",
+     "en": "that same",
+     "mr": "तेच तेच"
+    },
+    {
+     "iast": "eva",
+     "en": "indeed",
+     "mr": "च"
+    },
+    {
+     "iast": "itaraḥ janaḥ",
+     "en": "other people",
+     "mr": "इतर लोक"
+    },
+    {
+     "iast": "saḥ",
+     "en": "he",
+     "mr": "तो"
+    },
+    {
+     "iast": "pramāṇam",
+     "en": "standard",
+     "mr": "प्रमाण"
+    },
+    {
+     "iast": "kurute",
+     "en": "sets",
+     "mr": "करतो"
+    },
+    {
+     "iast": "lokaḥ",
+     "en": "the world",
+     "mr": "लोक"
+    },
+    {
+     "iast": "anuvartate",
+     "en": "follows",
+     "mr": "अनुसरण करतात"
+    }
+   ]
+  },
+  "4.7": {
+   "translation": {
+    "en": "Whenever there is a decline of dharma and a rise of adharma, O Bhārata, then I manifest myself.",
+    "mr": "हे भारता, जेव्हा जेव्हा धर्माचा ऱ्हास होतो आणि अधर्माची वाढ होते, तेव्हा तेव्हा मी स्वतःला प्रकट करतो."
+   },
+   "bhavarthMr": "जगात सत्य आणि सदाचार दुर्बल होऊन अन्याय वाढतो, तेव्हा ईश्वर संतुलन पुनर्स्थापित करण्यासाठी प्रकट होतो, असा या श्लोकाचा भाव आहे.",
+   "explanationEn": "With 4.8, this verse states the purpose of the avatāra. Dharma here means the order that sustains the world and right conduct within it.",
+   "lesson": {
+    "en": "Many readers take from this verse the assurance that decline is not the final word, and a call to stand for what is right in their own sphere.",
+    "mr": "अधःपतन हा अंतिम शब्द नाही, असा दिलासा आणि आपल्या क्षेत्रात योग्य गोष्टीच्या बाजूने उभे राहण्याची प्रेरणा अनेक वाचक या श्लोकातून घेतात."
+   },
+   "wordMeanings": [
+    {
+     "iast": "yadā yadā",
+     "en": "whenever",
+     "mr": "जेव्हा जेव्हा"
+    },
+    {
+     "iast": "hi",
+     "en": "indeed",
+     "mr": "खरोखर"
+    },
+    {
+     "iast": "dharmasya",
+     "en": "of dharma",
+     "mr": "धर्माचा"
+    },
+    {
+     "iast": "glāniḥ",
+     "en": "decline",
+     "mr": "ऱ्हास"
+    },
+    {
+     "iast": "bhavati",
+     "en": "occurs",
+     "mr": "होतो"
+    },
+    {
+     "iast": "bhārata",
+     "en": "O descendant of Bharata",
+     "mr": "हे भारता"
+    },
+    {
+     "iast": "abhyutthānam",
+     "en": "rise",
+     "mr": "उत्थान, वाढ"
+    },
+    {
+     "iast": "adharmasya",
+     "en": "of adharma",
+     "mr": "अधर्माची"
+    },
+    {
+     "iast": "tadā",
+     "en": "then",
+     "mr": "तेव्हा"
+    },
+    {
+     "iast": "ātmānam",
+     "en": "myself",
+     "mr": "स्वतःला"
+    },
+    {
+     "iast": "sṛjāmi",
+     "en": "manifest",
+     "mr": "प्रकट करतो"
+    },
+    {
+     "iast": "aham",
+     "en": "I",
+     "mr": "मी"
+    }
+   ]
+  },
+  "4.8": {
+   "translation": {
+    "en": "To protect the good, to destroy the wicked, and to establish dharma firmly, I come into being age after age.",
+    "mr": "सज्जनांच्या रक्षणासाठी, दुष्कर्म करणाऱ्यांच्या विनाशासाठी आणि धर्माची दृढ स्थापना करण्यासाठी मी युगानुयुगे प्रकट होतो."
+   },
+   "bhavarthMr": "सज्जनांचे रक्षण, दुष्टांचा नाश आणि धर्माची पुनर्स्थापना हे ईश्वराच्या अवताराचे तीन उद्देश या श्लोकात सांगितले आहेत.",
+   "explanationEn": "The three purposes of the avatāra are named: paritrāṇa (protection of the good), vināśa (destruction of evil-doers) and dharma-saṃsthāpana (establishing dharma).",
+   "lesson": {
+    "en": "Protecting the vulnerable and upholding fairness are presented as divine work; we can take part in it in small ways every day.",
+    "mr": "दुर्बलांचे रक्षण आणि न्यायाचे पालन हे ईश्वरी कार्य मानले आहे; त्यात आपण रोज लहान प्रकारे सहभागी होऊ शकतो."
+   },
+   "wordMeanings": [
+    {
+     "iast": "paritrāṇāya",
+     "en": "for the protection",
+     "mr": "रक्षणासाठी"
+    },
+    {
+     "iast": "sādhūnām",
+     "en": "of the good",
+     "mr": "सज्जनांच्या"
+    },
+    {
+     "iast": "vināśāya",
+     "en": "for the destruction",
+     "mr": "विनाशासाठी"
+    },
+    {
+     "iast": "ca",
+     "en": "and",
+     "mr": "आणि"
+    },
+    {
+     "iast": "duṣkṛtām",
+     "en": "of evil-doers",
+     "mr": "दुष्कर्म करणाऱ्यांच्या"
+    },
+    {
+     "iast": "dharma-saṃsthāpana-arthāya",
+     "en": "to establish dharma",
+     "mr": "धर्मस्थापनेसाठी"
+    },
+    {
+     "iast": "sambhavāmi",
+     "en": "I come into being",
+     "mr": "मी प्रकट होतो"
+    },
+    {
+     "iast": "yuge yuge",
+     "en": "age after age",
+     "mr": "युगानुयुगे"
+    }
+   ]
+  },
+  "6.5": {
+   "translation": {
+    "en": "One should lift oneself up by oneself and should not let oneself sink. For the self alone is one's friend, and the self alone is one's enemy.",
+    "mr": "मनुष्याने स्वतःच स्वतःचा उद्धार करावा, स्वतःला अधोगतीला नेऊ नये. कारण मनुष्य स्वतःच स्वतःचा बंधू (मित्र) आहे आणि स्वतःच स्वतःचा शत्रू आहे."
+   },
+   "bhavarthMr": "आपल्या उन्नतीची जबाबदारी शेवटी आपलीच आहे. संयमित मन आपले सर्वात मोठे मित्र ठरते, तर अनियंत्रित मन सर्वात मोठे शत्रू.",
+   "explanationEn": "The word ātman shifts meaning across the verse — self, mind, one's own effort. The disciplined mind becomes an ally; the undisciplined mind works against us (see 6.6).",
+   "lesson": {
+    "en": "Speak to yourself as you would to a friend you want to help: honestly, and with encouragement. Then take one concrete step.",
+    "mr": "ज्या मित्राला मदत करायची आहे त्याच्याशी बोलावे तसे स्वतःशी बोला: प्रामाणिकपणे आणि प्रोत्साहनाने. मग एक ठोस पाऊल उचला."
+   },
+   "wordMeanings": [
+    {
+     "iast": "uddharet",
+     "en": "should lift up",
+     "mr": "उद्धार करावा"
+    },
+    {
+     "iast": "ātmanā",
+     "en": "by oneself",
+     "mr": "स्वतःच"
+    },
+    {
+     "iast": "ātmānam",
+     "en": "oneself",
+     "mr": "स्वतःचा"
+    },
+    {
+     "iast": "na",
+     "en": "not",
+     "mr": "नाही"
+    },
+    {
+     "iast": "avasādayet",
+     "en": "should degrade, let sink",
+     "mr": "अधोगतीला नेऊ नये"
+    },
+    {
+     "iast": "ātmā",
+     "en": "the self",
+     "mr": "आत्मा, स्वतः"
+    },
+    {
+     "iast": "eva",
+     "en": "alone",
+     "mr": "च"
+    },
+    {
+     "iast": "hi",
+     "en": "for",
+     "mr": "कारण"
+    },
+    {
+     "iast": "ātmanaḥ",
+     "en": "of oneself",
+     "mr": "स्वतःचा"
+    },
+    {
+     "iast": "bandhuḥ",
+     "en": "friend",
+     "mr": "बंधू, मित्र"
+    },
+    {
+     "iast": "ripuḥ",
+     "en": "enemy",
+     "mr": "शत्रू"
+    }
+   ]
+  },
+  "6.35": {
+   "translation": {
+    "en": "Undoubtedly, O mighty-armed one, the mind is restless and difficult to restrain; but, O son of Kuntī, it is brought under control by practice and by dispassion.",
+    "mr": "हे महाबाहो, मन चंचल आणि आवरण्यास कठीण आहे यात शंका नाही; परंतु हे कौंतेया, अभ्यासाने आणि वैराग्याने ते ताब्यात येते."
+   },
+   "bhavarthMr": "मन चंचल आहे हे श्रीकृष्ण मान्य करतात, पण ते निराश करत नाहीत. नियमित सराव (अभ्यास) आणि अनावश्यक गोष्टींतून अलिप्तता (वैराग्य) या दोन उपायांनी मन स्थिर होऊ शकते.",
+   "explanationEn": "Arjuna has just said (6.34) that the mind is as hard to control as the wind. Kṛṣṇa agrees, then gives the two-fold method later systematised in yoga traditions: abhyāsa, repeated practice, and vairāgya, dispassion.",
+   "lesson": {
+    "en": "For a wandering mind, pair a small daily practice (a fixed time to focus or meditate) with removing one distraction you are attached to.",
+    "mr": "भटकणाऱ्या मनासाठी, रोजचा छोटा सराव (एकाग्रतेसाठी किंवा ध्यानासाठी ठरलेली वेळ) आणि ज्यात मन अडकते असे एक विचलन दूर करणे — हे दोन्ही एकत्र करा."
+   },
+   "wordMeanings": [
+    {
+     "iast": "asaṃśayam",
+     "en": "undoubtedly",
+     "mr": "निःसंशय"
+    },
+    {
+     "iast": "mahā-bāho",
+     "en": "O mighty-armed one",
+     "mr": "हे महाबाहो"
+    },
+    {
+     "iast": "manaḥ",
+     "en": "the mind",
+     "mr": "मन"
+    },
+    {
+     "iast": "durnigraham",
+     "en": "difficult to restrain",
+     "mr": "आवरण्यास कठीण"
+    },
+    {
+     "iast": "calam",
+     "en": "restless",
+     "mr": "चंचल"
+    },
+    {
+     "iast": "abhyāsena",
+     "en": "by practice",
+     "mr": "अभ्यासाने"
+    },
+    {
+     "iast": "tu",
+     "en": "but",
+     "mr": "परंतु"
+    },
+    {
+     "iast": "kaunteya",
+     "en": "O son of Kuntī",
+     "mr": "हे कौंतेया"
+    },
+    {
+     "iast": "vairāgyeṇa",
+     "en": "by dispassion",
+     "mr": "वैराग्याने"
+    },
+    {
+     "iast": "ca",
+     "en": "and",
+     "mr": "आणि"
+    },
+    {
+     "iast": "gṛhyate",
+     "en": "is controlled",
+     "mr": "ताब्यात येते"
+    }
+   ]
+  },
+  "18.66": {
+   "translation": {
+    "en": "Abandoning all dharmas, take refuge in me alone. I will free you from all sins; do not grieve.",
+    "mr": "सर्व धर्मांचा त्याग करून केवळ मलाच शरण ये. मी तुला सर्व पापांपासून मुक्त करीन; शोक करू नकोस."
+   },
+   "bhavarthMr": "गीतेचा हा अंतिम उपदेश शरणागतीचा आहे. सर्व आधार सोडून ईश्वराला पूर्ण शरण गेल्यावर भय आणि शोक यांना जागा राहत नाही. 'सर्वधर्मान्' याचा अर्थ भिन्न आचार्यांनी वेगवेगळ्या प्रकारे लावला आहे.",
+   "explanationEn": "Often called the carama-śloka, the culminating verse of the teaching. Commentators interpret 'abandoning all dharmas' differently — e.g. renouncing the sense of doership, or relying on God rather than on one's own means. This platform does not adopt one school's reading as definitive.",
+   "lesson": {
+    "en": "When effort has been made and worry remains, the verse invites letting go of the burden of control and resting in trust.",
+    "mr": "प्रयत्न करूनही चिंता उरते, तेव्हा नियंत्रणाचे ओझे सोडून विश्वासात विसावण्याचे आमंत्रण हा श्लोक देतो."
+   },
+   "wordMeanings": [
+    {
+     "iast": "sarva-dharmān",
+     "en": "all dharmas",
+     "mr": "सर्व धर्म"
+    },
+    {
+     "iast": "parityajya",
+     "en": "abandoning",
+     "mr": "त्याग करून"
+    },
+    {
+     "iast": "mām",
+     "en": "me",
+     "mr": "मला"
+    },
+    {
+     "iast": "ekam",
+     "en": "alone",
+     "mr": "एकट्यालाच"
+    },
+    {
+     "iast": "śaraṇam",
+     "en": "refuge",
+     "mr": "शरण"
+    },
+    {
+     "iast": "vraja",
+     "en": "go, take",
+     "mr": "जा, ये"
+    },
+    {
+     "iast": "aham",
+     "en": "I",
+     "mr": "मी"
+    },
+    {
+     "iast": "tvā",
+     "en": "you",
+     "mr": "तुला"
+    },
+    {
+     "iast": "sarva-pāpebhyaḥ",
+     "en": "from all sins",
+     "mr": "सर्व पापांपासून"
+    },
+    {
+     "iast": "mokṣayiṣyāmi",
+     "en": "will free",
+     "mr": "मुक्त करीन"
+    },
+    {
+     "iast": "mā śucaḥ",
+     "en": "do not grieve",
+     "mr": "शोक करू नकोस"
+    }
+   ]
+  }
+ }
+}

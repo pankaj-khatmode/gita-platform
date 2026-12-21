@@ -1,0 +1,27 @@
+{
+  "baseText": {
+    "name": "The Bhagavad Gita in JSON (gita/gita)",
+    "url": "https://github.com/gita/gita",
+    "license": "Unlicense (public-domain dedication); the Sanskrit text itself is ancient and public domain",
+    "files": {
+      "https://raw.githubusercontent.com/gita/gita/main/data/verse.json": {
+        "sha256": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7"
+      },
+      "https://raw.githubusercontent.com/gita/gita/main/data/chapters.json": {
+        "sha256": "d435d980cef34fcb5529b2fa4c3e3ff617df44080094d22481b884299cc14dc9"
+      }
+    },
+    "normalizations": [
+      "ृ + nukta → ॄ (1.26, 9.25, 10.29)",
+      "stray nukta after vowel sign removed (4.31)"
+    ],
+    "numbering": "700-verse vulgate (Śaṅkara / Gita Press). Source 13.1 stored as supplementary 13.0; source 13.n → 13.(n-1).",
+    "imported": "2026-12-21",
+    "notImported": "Source translations, commentaries and word meanings belong to their respective authors/publishers and are not imported."
+  },
+  "transliteration": {
+    "scheme": "IAST",
+    "tool": "@indic-transliteration/sanscript",
+    "generated": true
+  }
+}

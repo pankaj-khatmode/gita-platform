@@ -1,0 +1,624 @@
+{
+ "note": "Topic groupings are editorial. Each ref carries an IAST 'check' substring that tests verify against the imported text, so a wrong reference fails CI.",
+ "topics": [
+  {
+   "slug": "karma-yoga",
+   "titleEn": "Karma Yoga",
+   "titleMr": "कर्मयोग",
+   "descriptionEn": "Acting without attachment to the fruits of action.",
+   "descriptionMr": "फळाची आसक्ती न ठेवता कर्म करणे.",
+   "keywords": [
+    "karma",
+    "action",
+    "work",
+    "duty",
+    "कर्म",
+    "काम",
+    "कर्मयोग"
+   ],
+   "verses": [
+    {
+     "ref": "2.47",
+     "check": "karmaṇyevādhikāraste"
+    },
+    {
+     "ref": "2.48",
+     "check": "samatvaṃ yoga"
+    },
+    {
+     "ref": "2.50",
+     "check": "karmasu kauśalam"
+    },
+    {
+     "ref": "3.8",
+     "check": "niyataṃ kuru karma"
+    },
+    {
+     "ref": "3.19",
+     "check": "asaktaḥ satataṃ"
+    },
+    {
+     "ref": "5.10",
+     "check": "padmapatram"
+    }
+   ]
+  },
+  {
+   "slug": "bhakti-yoga",
+   "titleEn": "Bhakti Yoga",
+   "titleMr": "भक्तियोग",
+   "descriptionEn": "Loving devotion and surrender to the Divine.",
+   "descriptionMr": "ईश्वराविषयी प्रेमपूर्ण भक्ती आणि शरणागती.",
+   "keywords": [
+    "bhakti",
+    "devotion",
+    "love",
+    "god",
+    "surrender",
+    "भक्ती",
+    "प्रेम",
+    "शरण",
+    "देव"
+   ],
+   "verses": [
+    {
+     "ref": "9.22",
+     "check": "yogakṣemaṃ vahāmyaham"
+    },
+    {
+     "ref": "9.26",
+     "check": "patraṃ puṣpaṃ"
+    },
+    {
+     "ref": "9.34",
+     "check": "manmanā bhava"
+    },
+    {
+     "ref": "12.13",
+     "check": "adveṣṭā sarvabhūtānāṃ"
+    },
+    {
+     "ref": "12.14",
+     "check": "madbhaktaḥ sa me priyaḥ"
+    },
+    {
+     "ref": "18.65",
+     "check": "priyo'si me"
+    },
+    {
+     "ref": "18.66",
+     "check": "māmekaṃ śaraṇaṃ"
+    }
+   ]
+  },
+  {
+   "slug": "jnana-yoga",
+   "titleEn": "Jñāna Yoga",
+   "titleMr": "ज्ञानयोग",
+   "descriptionEn": "The path of knowledge and discernment of the Self.",
+   "descriptionMr": "आत्मज्ञान आणि विवेकाचा मार्ग.",
+   "keywords": [
+    "knowledge",
+    "wisdom",
+    "jnana",
+    "self",
+    "ज्ञान",
+    "विवेक"
+   ],
+   "verses": [
+    {
+     "ref": "4.33",
+     "check": "jñānayajñaḥ"
+    },
+    {
+     "ref": "4.38",
+     "check": "na hi jñānena sadṛśaṃ"
+    },
+    {
+     "ref": "4.39",
+     "check": "labhate jñānaṃ"
+    },
+    {
+     "ref": "2.13",
+     "check": "dehino'sminyathā"
+    }
+   ]
+  },
+  {
+   "slug": "self-control",
+   "titleEn": "Self-control",
+   "titleMr": "इंद्रियसंयम",
+   "descriptionEn": "Mastery over the senses and the mind (indriya-nigraha).",
+   "descriptionMr": "इंद्रिये आणि मन यांच्यावरील संयम.",
+   "keywords": [
+    "control",
+    "discipline",
+    "senses",
+    "mind",
+    "overthinking",
+    "restless",
+    "focus",
+    "संयम",
+    "मन",
+    "इंद्रिय",
+    "एकाग्र"
+   ],
+   "verses": [
+    {
+     "ref": "2.58",
+     "check": "kūrmo'ṅgānīva"
+    },
+    {
+     "ref": "2.60",
+     "check": "indriyāṇi pramāthīni"
+    },
+    {
+     "ref": "6.5",
+     "check": "uddharedātmanā"
+    },
+    {
+     "ref": "6.6",
+     "check": "bandhurātmā"
+    },
+    {
+     "ref": "6.26",
+     "check": "manaścañcalam"
+    },
+    {
+     "ref": "6.35",
+     "check": "abhyāsena tu kaunteya"
+    }
+   ]
+  },
+  {
+   "slug": "anger",
+   "titleEn": "Anger",
+   "titleMr": "क्रोध",
+   "descriptionEn": "How krodha arises and how it destroys discernment.",
+   "descriptionMr": "क्रोध कसा निर्माण होतो आणि विवेक कसा नष्ट करतो.",
+   "keywords": [
+    "anger",
+    "angry",
+    "rage",
+    "irritation",
+    "krodh",
+    "क्रोध",
+    "राग",
+    "चिडचिड"
+   ],
+   "verses": [
+    {
+     "ref": "2.62",
+     "check": "kāmātkrodho"
+    },
+    {
+     "ref": "2.63",
+     "check": "krodhādbhavati"
+    },
+    {
+     "ref": "3.37",
+     "check": "kāma eṣa krodha eṣa"
+    },
+    {
+     "ref": "16.21",
+     "check": "kāmaḥ krodhastathā lobhas"
+    },
+    {
+     "ref": "2.56",
+     "check": "vītarāgabhayakrodhaḥ"
+    }
+   ]
+  },
+  {
+   "slug": "fear",
+   "titleEn": "Fear",
+   "titleMr": "भय",
+   "descriptionEn": "Freedom from fear (abhaya) as a divine quality.",
+   "descriptionMr": "निर्भयता (अभय) हा दैवी गुण.",
+   "keywords": [
+    "fear",
+    "afraid",
+    "anxiety",
+    "worry",
+    "bhaya",
+    "भय",
+    "भीती",
+    "चिंता"
+   ],
+   "verses": [
+    {
+     "ref": "2.40",
+     "check": "trāyate mahato bhayāt"
+    },
+    {
+     "ref": "4.10",
+     "check": "vītarāgabhayakrodhā"
+    },
+    {
+     "ref": "16.1",
+     "check": "abhayaṃ sattvasaṃśuddhiḥ"
+    },
+    {
+     "ref": "12.15",
+     "check": "harṣāmarṣabhayodvegair"
+    }
+   ]
+  },
+  {
+   "slug": "discouragement",
+   "titleEn": "Grief and discouragement",
+   "titleMr": "शोक आणि निराशा",
+   "descriptionEn": "The Gita speaks of śoka (grief) and viṣāda (despondency); modern terms such as depression are not Gita terminology and are not a substitute for professional care.",
+   "descriptionMr": "गीता शोक आणि विषाद यांविषयी बोलते; 'डिप्रेशन' सारख्या आधुनिक संज्ञा गीतेतील नाहीत आणि त्या वैद्यकीय उपचारांचा पर्याय नाहीत.",
+   "keywords": [
+    "sad",
+    "sadness",
+    "grief",
+    "depress",
+    "discourag",
+    "hopeless",
+    "failure",
+    "fail",
+    "शोक",
+    "निराश",
+    "दुःख",
+    "अपयश"
+   ],
+   "verses": [
+    {
+     "ref": "2.3",
+     "check": "klaibyaṃ mā sma gamaḥ"
+    },
+    {
+     "ref": "2.14",
+     "check": "titikṣasva"
+    },
+    {
+     "ref": "2.27",
+     "check": "na tvaṃ śocitumarhasi"
+    },
+    {
+     "ref": "6.5",
+     "check": "uddharedātmanā"
+    },
+    {
+     "ref": "18.66",
+     "check": "mā śucaḥ"
+    }
+   ]
+  },
+  {
+   "slug": "duty",
+   "titleEn": "Duty (svadharma)",
+   "titleMr": "स्वधर्म",
+   "descriptionEn": "One's own duty according to one's nature and station.",
+   "descriptionMr": "स्वभाव आणि स्थितीनुसार आपले कर्तव्य.",
+   "keywords": [
+    "duty",
+    "responsibility",
+    "dharma",
+    "svadharma",
+    "कर्तव्य",
+    "धर्म",
+    "जबाबदारी"
+   ],
+   "verses": [
+    {
+     "ref": "2.31",
+     "check": "svadharmamapi"
+    },
+    {
+     "ref": "3.35",
+     "check": "śreyānsvadharmo"
+    },
+    {
+     "ref": "18.47",
+     "check": "svabhāvaniyataṃ karma"
+    },
+    {
+     "ref": "3.8",
+     "check": "niyataṃ kuru karma"
+    }
+   ]
+  },
+  {
+   "slug": "relationships",
+   "titleEn": "Relationships and equal vision",
+   "titleMr": "नातेसंबंध आणि समदृष्टी",
+   "descriptionEn": "Friendliness, compassion and equal vision towards all beings.",
+   "descriptionMr": "सर्व प्राण्यांविषयी मैत्री, करुणा आणि समदृष्टी.",
+   "keywords": [
+    "relationship",
+    "friend",
+    "family",
+    "jealous",
+    "envy",
+    "people",
+    "love",
+    "नाते",
+    "मित्र",
+    "कुटुंब",
+    "मत्सर",
+    "हेवा"
+   ],
+   "verses": [
+    {
+     "ref": "5.18",
+     "check": "samadarśinaḥ"
+    },
+    {
+     "ref": "6.9",
+     "check": "suhṛnmitrāryudāsīna"
+    },
+    {
+     "ref": "12.13",
+     "check": "maitraḥ karuṇa"
+    },
+    {
+     "ref": "12.15",
+     "check": "yasmānnodvijate loko"
+    },
+    {
+     "ref": "3.21",
+     "check": "yadyadācarati"
+    }
+   ]
+  },
+  {
+   "slug": "knowledge",
+   "titleEn": "Knowledge",
+   "titleMr": "ज्ञान",
+   "descriptionEn": "The purifying power of knowledge.",
+   "descriptionMr": "ज्ञानाची पवित्र करणारी शक्ती.",
+   "keywords": [
+    "knowledge",
+    "learn",
+    "study",
+    "studies",
+    "ज्ञान",
+    "अभ्यास",
+    "शिक्षण"
+   ],
+   "verses": [
+    {
+     "ref": "4.38",
+     "check": "pavitramiha"
+    },
+    {
+     "ref": "4.39",
+     "check": "śraddhāvā"
+    },
+    {
+     "ref": "4.33",
+     "check": "jñāne parisamāpyate"
+    }
+   ]
+  },
+  {
+   "slug": "devotion",
+   "titleEn": "Devotion",
+   "titleMr": "भक्ती",
+   "descriptionEn": "Offering everything with love.",
+   "descriptionMr": "प्रेमाने सर्व अर्पण करणे.",
+   "keywords": [
+    "devotion",
+    "worship",
+    "prayer",
+    "offering",
+    "पूजा",
+    "भक्ती",
+    "प्रार्थना"
+   ],
+   "verses": [
+    {
+     "ref": "9.26",
+     "check": "bhaktyā prayacchati"
+    },
+    {
+     "ref": "9.34",
+     "check": "madbhakto"
+    },
+    {
+     "ref": "18.65",
+     "check": "manmanā bhava"
+    }
+   ]
+  },
+  {
+   "slug": "peace",
+   "titleEn": "Peace",
+   "titleMr": "शांती",
+   "descriptionEn": "Inner peace (śānti) through freedom from craving.",
+   "descriptionMr": "कामनांपासून मुक्तीतून मिळणारी अंतःशांती.",
+   "keywords": [
+    "peace",
+    "calm",
+    "stress",
+    "happiness",
+    "शांती",
+    "शांत",
+    "सुख",
+    "ताण"
+   ],
+   "verses": [
+    {
+     "ref": "2.66",
+     "check": "aśāntasya kutaḥ sukham"
+    },
+    {
+     "ref": "2.70",
+     "check": "sa śāntimāpnoti"
+    },
+    {
+     "ref": "2.71",
+     "check": "nirahaṃkāraḥ"
+    },
+    {
+     "ref": "5.29",
+     "check": "śāntimṛcchati"
+    },
+    {
+     "ref": "4.39",
+     "check": "parāṃ śāntim"
+    }
+   ]
+  },
+  {
+   "slug": "death-and-the-soul",
+   "titleEn": "Death and the soul",
+   "titleMr": "मृत्यू आणि आत्मा",
+   "descriptionEn": "The eternal Self (ātman) and the impermanence of the body.",
+   "descriptionMr": "नित्य आत्मा आणि शरीराची अनित्यता.",
+   "keywords": [
+    "death",
+    "die",
+    "soul",
+    "atman",
+    "self",
+    "rebirth",
+    "loss",
+    "मृत्यू",
+    "आत्मा",
+    "पुनर्जन्म"
+   ],
+   "verses": [
+    {
+     "ref": "2.13",
+     "check": "dehāntaraprāptir"
+    },
+    {
+     "ref": "2.20",
+     "check": "na jāyate mriyate"
+    },
+    {
+     "ref": "2.22",
+     "check": "vāsāṃsi jīrṇāni"
+    },
+    {
+     "ref": "2.23",
+     "check": "nainaṃ chindanti"
+    },
+    {
+     "ref": "2.27",
+     "check": "dhruvo mṛtyur"
+    }
+   ]
+  },
+  {
+   "slug": "meditation",
+   "titleEn": "Meditation",
+   "titleMr": "ध्यान",
+   "descriptionEn": "Practical instruction for dhyāna.",
+   "descriptionMr": "ध्यानाचे व्यावहारिक मार्गदर्शन.",
+   "keywords": [
+    "meditat",
+    "dhyana",
+    "concentrat",
+    "focus",
+    "ध्यान",
+    "एकाग्रता"
+   ],
+   "verses": [
+    {
+     "ref": "6.10",
+     "check": "yogī yuñjīta"
+    },
+    {
+     "ref": "6.11",
+     "check": "śucau deśe"
+    },
+    {
+     "ref": "6.12",
+     "check": "ikāgraṃ manaḥ"
+    },
+    {
+     "ref": "6.19",
+     "check": "yathā dīpo nivātastho"
+    },
+    {
+     "ref": "6.26",
+     "check": "niyamyaitad"
+    }
+   ]
+  },
+  {
+   "slug": "discipline",
+   "titleEn": "Discipline and moderation",
+   "titleMr": "शिस्त आणि संयमित जीवन",
+   "descriptionEn": "Moderation in food, sleep and activity; austerity of body, speech and mind.",
+   "descriptionMr": "आहार, निद्रा आणि कर्मात संयम; शारीरिक, वाचिक आणि मानसिक तप.",
+   "keywords": [
+    "discipline",
+    "habit",
+    "routine",
+    "sleep",
+    "food",
+    "speech",
+    "शिस्त",
+    "सवय",
+    "झोप",
+    "आहार"
+   ],
+   "verses": [
+    {
+     "ref": "6.16",
+     "check": "nātyaśnatastu"
+    },
+    {
+     "ref": "6.17",
+     "check": "yuktāhāravihārasya"
+    },
+    {
+     "ref": "17.14",
+     "check": "śārīraṃ tapa"
+    },
+    {
+     "ref": "17.15",
+     "check": "vāṅmayaṃ tapa"
+    },
+    {
+     "ref": "17.16",
+     "check": "tapo mānasam"
+    }
+   ]
+  },
+  {
+   "slug": "detachment",
+   "titleEn": "Detachment",
+   "titleMr": "अनासक्ती",
+   "descriptionEn": "Acting without clinging, like a lotus leaf untouched by water.",
+   "descriptionMr": "कमळाच्या पानाप्रमाणे अलिप्त राहून कर्म करणे.",
+   "keywords": [
+    "detach",
+    "attachment",
+    "let go",
+    "desire",
+    "आसक्ती",
+    "अनासक्ती",
+    "इच्छा"
+   ],
+   "verses": [
+    {
+     "ref": "2.48",
+     "check": "saṅgaṃ tyaktvā"
+    },
+    {
+     "ref": "2.56",
+     "check": "vigataspṛhaḥ"
+    },
+    {
+     "ref": "3.19",
+     "check": "asakto hyācaran"
+    },
+    {
+     "ref": "5.10",
+     "check": "lipyate na sa pāpena"
+    },
+    {
+     "ref": "2.71",
+     "check": "vihāya kāmān"
+    }
+   ]
+  }
+ ]
+}

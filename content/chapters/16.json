@@ -1,0 +1,561 @@
+{
+ "chapter": 16,
+ "nameSanskrit": "दैवासुरसम्पद्विभागयोग",
+ "nameIast": "daivāsurasampadvibhāgayoga",
+ "verseCount": 24,
+ "supplementary": null,
+ "verses": [
+  {
+   "chapter": 16,
+   "verse": 1,
+   "ref": "16.1",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": "श्रीभगवानुवाच",
+   "sanskrit": [
+    "अभयं सत्त्वसंशुद्धिः ज्ञानयोगव्यवस्थितिः।",
+    "दानं दमश्च यज्ञश्च स्वाध्यायस्तप आर्जवम्॥"
+   ],
+   "iast": [
+    "abhayaṃ sattvasaṃśuddhiḥ jñānayogavyavasthitiḥ|",
+    "dānaṃ damaśca yajñaśca svādhyāyastapa ārjavam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.1"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 2,
+   "ref": "16.2",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अहिंसा सत्यमक्रोधस्त्यागः शान्तिरपैशुनम्।",
+    "दया भूतेष्वलोलुप्त्वं मार्दवं ह्रीरचापलम्॥"
+   ],
+   "iast": [
+    "ahiṃsā satyamakrodhastyāgaḥ śāntirapaiśunam|",
+    "dayā bhūteṣvaloluptvaṃ mārdavaṃ hrīracāpalam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.2"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 3,
+   "ref": "16.3",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता।",
+    "भवन्ति सम्पदं दैवीमभिजातस्य भारत॥"
+   ],
+   "iast": [
+    "tejaḥ kṣamā dhṛtiḥ śaucamadroho nātimānitā|",
+    "bhavanti sampadaṃ daivīmabhijātasya bhārata||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.3"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 4,
+   "ref": "16.4",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "दम्भो दर्पोऽभिमानश्च क्रोधः पारुष्यमेव च।",
+    "अज्ञानं चाभिजातस्य पार्थ सम्पदमासुरीम्॥"
+   ],
+   "iast": [
+    "dambho darpo'bhimānaśca krodhaḥ pāruṣyameva ca|",
+    "ajñānaṃ cābhijātasya pārtha sampadamāsurīm||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.4"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 5,
+   "ref": "16.5",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "दैवी सम्पद्विमोक्षाय निबन्धायासुरी मता।",
+    "मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव॥"
+   ],
+   "iast": [
+    "daivī sampadvimokṣāya nibandhāyāsurī matā|",
+    "mā śucaḥ sampadaṃ daivīmabhijāto'si pāṇḍava||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.5"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 6,
+   "ref": "16.6",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "द्वौ भूतसर्गौ लोकेऽस्मिन् दैव आसुर एव च।",
+    "दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे श्रृणु॥"
+   ],
+   "iast": [
+    "dvau bhūtasargau loke'smin daiva āsura eva ca|",
+    "daivo vistaraśaḥ prokta āsuraṃ pārtha me śrṛṇu||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.6"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 7,
+   "ref": "16.7",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः।",
+    "न शौचं नापि चाचारो न सत्यं तेषु विद्यते॥"
+   ],
+   "iast": [
+    "pravṛttiṃ ca nivṛttiṃ ca janā na vidurāsurāḥ|",
+    "na śaucaṃ nāpi cācāro na satyaṃ teṣu vidyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.7"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 8,
+   "ref": "16.8",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "असत्यमप्रतिष्ठं ते जगदाहुरनीश्वरम्।",
+    "अपरस्परसम्भूतं किमन्यत्कामहैतुकम्॥"
+   ],
+   "iast": [
+    "asatyamapratiṣṭhaṃ te jagadāhuranīśvaram|",
+    "aparasparasambhūtaṃ kimanyatkāmahaitukam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.8"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 9,
+   "ref": "16.9",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "एतां दृष्टिमवष्टभ्य नष्टात्मानोऽल्पबुद्धयः।",
+    "प्रभवन्त्युग्रकर्माणः क्षयाय जगतोऽहिताः॥"
+   ],
+   "iast": [
+    "etāṃ dṛṣṭimavaṣṭabhya naṣṭātmāno'lpabuddhayaḥ|",
+    "prabhavantyugrakarmāṇaḥ kṣayāya jagato'hitāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.9"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 10,
+   "ref": "16.10",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "काममाश्रित्य दुष्पूरं दम्भमानमदान्विताः।",
+    "मोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः॥"
+   ],
+   "iast": [
+    "kāmamāśritya duṣpūraṃ dambhamānamadānvitāḥ|",
+    "mohādgṛhītvāsadgrāhānpravartante'śucivratāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.10"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 11,
+   "ref": "16.11",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः।",
+    "कामोपभोगपरमा एतावदिति निश्िचताः॥"
+   ],
+   "iast": [
+    "cintāmaparimeyāṃ ca pralayāntāmupāśritāḥ|",
+    "kāmopabhogaparamā etāvaditi niśicatāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.11"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 12,
+   "ref": "16.12",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "आशापाशशतैर्बद्धाः कामक्रोधपरायणाः।",
+    "ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्॥"
+   ],
+   "iast": [
+    "āśāpāśaśatairbaddhāḥ kāmakrodhaparāyaṇāḥ|",
+    "īhante kāmabhogārthamanyāyenārthasañcayān||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.12"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 13,
+   "ref": "16.13",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "इदमद्य मया लब्धमिमं प्राप्स्ये मनोरथम्।",
+    "इदमस्तीदमपि मे भविष्यति पुनर्धनम्॥"
+   ],
+   "iast": [
+    "idamadya mayā labdhamimaṃ prāpsye manoratham|",
+    "idamastīdamapi me bhaviṣyati punardhanam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.13"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 14,
+   "ref": "16.14",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "असौ मया हतः शत्रुर्हनिष्ये चापरानपि।",
+    "ईश्वरोऽहमहं भोगी सिद्धोऽहं बलवान्सुखी॥"
+   ],
+   "iast": [
+    "asau mayā hataḥ śatrurhaniṣye cāparānapi|",
+    "īśvaro'hamahaṃ bhogī siddho'haṃ balavānsukhī||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.14"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 15,
+   "ref": "16.15",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "आढ्योऽभिजनवानस्मि कोऽन्योऽस्ति सदृशो मया।",
+    "यक्ष्ये दास्यामि मोदिष्य इत्यज्ञानविमोहिताः॥"
+   ],
+   "iast": [
+    "āḍhyo'bhijanavānasmi ko'nyo'sti sadṛśo mayā|",
+    "yakṣye dāsyāmi modiṣya ityajñānavimohitāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.15"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 16,
+   "ref": "16.16",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अनेकचित्तविभ्रान्ता मोहजालसमावृताः।",
+    "प्रसक्ताः कामभोगेषु पतन्ति नरकेऽशुचौ॥"
+   ],
+   "iast": [
+    "anekacittavibhrāntā mohajālasamāvṛtāḥ|",
+    "prasaktāḥ kāmabhogeṣu patanti narake'śucau||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.16"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 17,
+   "ref": "16.17",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "आत्मसम्भाविताः स्तब्धा धनमानमदान्विताः।",
+    "यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम्॥"
+   ],
+   "iast": [
+    "ātmasambhāvitāḥ stabdhā dhanamānamadānvitāḥ|",
+    "yajante nāmayajñaiste dambhenāvidhipūrvakam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.17"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 18,
+   "ref": "16.18",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अहङ्कारं बलं दर्पं कामं क्रोधं च संश्रिताः।",
+    "मामात्मपरदेहेषु प्रद्विषन्तोऽभ्यसूयकाः॥"
+   ],
+   "iast": [
+    "ahaṅkāraṃ balaṃ darpaṃ kāmaṃ krodhaṃ ca saṃśritāḥ|",
+    "māmātmaparadeheṣu pradviṣanto'bhyasūyakāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.18"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 19,
+   "ref": "16.19",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तानहं द्विषतः क्रूरान्संसारेषु नराधमान्।",
+    "क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु॥"
+   ],
+   "iast": [
+    "tānahaṃ dviṣataḥ krūrānsaṃsāreṣu narādhamān|",
+    "kṣipāmyajasramaśubhānāsurīṣveva yoniṣu||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.19"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 20,
+   "ref": "16.20",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "असुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।",
+    "मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम्॥"
+   ],
+   "iast": [
+    "asurīṃ yonimāpannā mūḍhā janmani janmani|",
+    "māmaprāpyaiva kaunteya tato yāntyadhamāṃ gatim||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.20"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 21,
+   "ref": "16.21",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।",
+    "कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्॥"
+   ],
+   "iast": [
+    "trividhaṃ narakasyedaṃ dvāraṃ nāśanamātmanaḥ|",
+    "kāmaḥ krodhastathā lobhastasmādetattrayaṃ tyajet||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.21"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 22,
+   "ref": "16.22",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "एतैर्विमुक्तः कौन्तेय तमोद्वारैस्त्रिभिर्नरः।",
+    "आचरत्यात्मनः श्रेयस्ततो याति परां गतिम्॥"
+   ],
+   "iast": [
+    "etairvimuktaḥ kaunteya tamodvāraistribhirnaraḥ|",
+    "ācaratyātmanaḥ śreyastato yāti parāṃ gatim||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.22"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 23,
+   "ref": "16.23",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यः शास्त्रविधिमुत्सृज्य वर्तते कामकारतः।",
+    "न स सिद्धिमवाप्नोति न सुखं न परां गतिम्॥"
+   ],
+   "iast": [
+    "yaḥ śāstravidhimutsṛjya vartate kāmakārataḥ|",
+    "na sa siddhimavāpnoti na sukhaṃ na parāṃ gatim||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.23"
+   }
+  },
+  {
+   "chapter": 16,
+   "verse": 24,
+   "ref": "16.24",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तस्माच्छास्त्रं प्रमाणं ते कार्याकार्यव्यवस्थितौ।",
+    "ज्ञात्वा शास्त्रविधानोक्तं कर्म कर्तुमिहार्हसि॥"
+   ],
+   "iast": [
+    "tasmācchāstraṃ pramāṇaṃ te kāryākāryavyavasthitau|",
+    "jñātvā śāstravidhānoktaṃ karma kartumihārhasi||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "16.24"
+   }
+  }
+ ]
+}

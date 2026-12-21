@@ -1,0 +1,4 @@
+{
+ "note": "Audio manifest. Add an entry only for a recording that exists. Paths may be /audio/... or a Supabase Storage URL.",
+ "tracks": []
+}

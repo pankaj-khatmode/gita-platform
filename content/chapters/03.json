@@ -1,0 +1,998 @@
+{
+ "chapter": 3,
+ "nameSanskrit": "कर्मयोग",
+ "nameIast": "karmayoga",
+ "verseCount": 43,
+ "supplementary": null,
+ "verses": [
+  {
+   "chapter": 3,
+   "verse": 1,
+   "ref": "3.1",
+   "speaker": {
+    "sa": "अर्जुन उवाच",
+    "en": "Arjuna",
+    "mr": "अर्जुन"
+   },
+   "speakerTag": "अर्जुन उवाच",
+   "sanskrit": [
+    "ज्यायसी चेत्कर्मणस्ते मता बुद्धिर्जनार्दन।",
+    "तत्किं कर्मणि घोरे मां नियोजयसि केशव॥"
+   ],
+   "iast": [
+    "jyāyasī cetkarmaṇaste matā buddhirjanārdana|",
+    "tatkiṃ karmaṇi ghore māṃ niyojayasi keśava||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.1"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 2,
+   "ref": "3.2",
+   "speaker": {
+    "sa": "अर्जुन उवाच",
+    "en": "Arjuna",
+    "mr": "अर्जुन"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे।",
+    "तदेकं वद निश्िचत्य येन श्रेयोऽहमाप्नुयाम्॥"
+   ],
+   "iast": [
+    "vyāmiśreṇeva vākyena buddhiṃ mohayasīva me|",
+    "tadekaṃ vada niśicatya yena śreyo'hamāpnuyām||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.2"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 3,
+   "ref": "3.3",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": "श्रीभगवानुवाच",
+   "sanskrit": [
+    "लोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयानघ।",
+    "ज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम्॥"
+   ],
+   "iast": [
+    "loke'smindvividhā niṣṭhā purā proktā mayānagha|",
+    "jñānayogena sāṃkhyānāṃ karmayogena yoginām||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.3"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 4,
+   "ref": "3.4",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते।",
+    "न च संन्यसनादेव सिद्धिं समधिगच्छति॥"
+   ],
+   "iast": [
+    "na karmaṇāmanārambhānnaiṣkarmyaṃ puruṣo'śnute|",
+    "na ca saṃnyasanādeva siddhiṃ samadhigacchati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.4"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 5,
+   "ref": "3.5",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "न हि कश्िचत्क्षणमपि जातु तिष्ठत्यकर्मकृत्।",
+    "कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः॥"
+   ],
+   "iast": [
+    "na hi kaśicatkṣaṇamapi jātu tiṣṭhatyakarmakṛt|",
+    "kāryate hyavaśaḥ karma sarvaḥ prakṛtijairguṇaiḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.5"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 6,
+   "ref": "3.6",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन्।",
+    "इन्द्रियार्थान्विमूढात्मा मिथ्याचारः स उच्यते॥"
+   ],
+   "iast": [
+    "karmendriyāṇi saṃyamya ya āste manasā smaran|",
+    "indriyārthānvimūḍhātmā mithyācāraḥ sa ucyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.6"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 7,
+   "ref": "3.7",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यस्त्विन्द्रियाणि मनसा नियम्यारभतेऽर्जुन।",
+    "कर्मेन्द्रियैः कर्मयोगमसक्तः स विशिष्यते॥"
+   ],
+   "iast": [
+    "yastvindriyāṇi manasā niyamyārabhate'rjuna|",
+    "karmendriyaiḥ karmayogamasaktaḥ sa viśiṣyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.7"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 8,
+   "ref": "3.8",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः।",
+    "शरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः॥"
+   ],
+   "iast": [
+    "niyataṃ kuru karma tvaṃ karma jyāyo hyakarmaṇaḥ|",
+    "śarīrayātrāpi ca te na prasiddhyedakarmaṇaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.8"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 9,
+   "ref": "3.9",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यज्ञार्थात्कर्मणोऽन्यत्र लोकोऽयं कर्मबन्धनः।",
+    "तदर्थं कर्म कौन्तेय मुक्तसंगः समाचर॥"
+   ],
+   "iast": [
+    "yajñārthātkarmaṇo'nyatra loko'yaṃ karmabandhanaḥ|",
+    "tadarthaṃ karma kaunteya muktasaṃgaḥ samācara||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.9"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 10,
+   "ref": "3.10",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "सहयज्ञाः प्रजाः सृष्ट्वा पुरोवाच प्रजापतिः।",
+    "अनेन प्रसविष्यध्वमेष वोऽस्त्विष्टकामधुक्॥"
+   ],
+   "iast": [
+    "sahayajñāḥ prajāḥ sṛṣṭvā purovāca prajāpatiḥ|",
+    "anena prasaviṣyadhvameṣa vo'stviṣṭakāmadhuk||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.10"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 11,
+   "ref": "3.11",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "देवान्भावयतानेन ते देवा भावयन्तु वः।",
+    "परस्परं भावयन्तः श्रेयः परमवाप्स्यथ॥"
+   ],
+   "iast": [
+    "devānbhāvayatānena te devā bhāvayantu vaḥ|",
+    "parasparaṃ bhāvayantaḥ śreyaḥ paramavāpsyatha||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.11"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 12,
+   "ref": "3.12",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "इष्टान्भोगान्हि वो देवा दास्यन्ते यज्ञभाविताः।",
+    "तैर्दत्तानप्रदायैभ्यो यो भुङ्क्ते स्तेन एव सः॥"
+   ],
+   "iast": [
+    "iṣṭānbhogānhi vo devā dāsyante yajñabhāvitāḥ|",
+    "tairdattānapradāyaibhyo yo bhuṅkte stena eva saḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.12"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 13,
+   "ref": "3.13",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यज्ञशिष्टाशिनः सन्तो मुच्यन्ते सर्वकिल्बिषैः।",
+    "भुञ्जते ते त्वघं पापा ये पचन्त्यात्मकारणात्॥"
+   ],
+   "iast": [
+    "yajñaśiṣṭāśinaḥ santo mucyante sarvakilbiṣaiḥ|",
+    "bhuñjate te tvaghaṃ pāpā ye pacantyātmakāraṇāt||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.13"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 14,
+   "ref": "3.14",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अन्नाद्भवन्ति भूतानि पर्जन्यादन्नसम्भवः।",
+    "यज्ञाद्भवति पर्जन्यो यज्ञः कर्मसमुद्भवः॥"
+   ],
+   "iast": [
+    "annādbhavanti bhūtāni parjanyādannasambhavaḥ|",
+    "yajñādbhavati parjanyo yajñaḥ karmasamudbhavaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.14"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 15,
+   "ref": "3.15",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "कर्म ब्रह्मोद्भवं विद्धि ब्रह्माक्षरसमुद्भवम्।",
+    "तस्मात्सर्वगतं ब्रह्म नित्यं यज्ञे प्रतिष्ठितम्॥"
+   ],
+   "iast": [
+    "karma brahmodbhavaṃ viddhi brahmākṣarasamudbhavam|",
+    "tasmātsarvagataṃ brahma nityaṃ yajñe pratiṣṭhitam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.15"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 16,
+   "ref": "3.16",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "एवं प्रवर्तितं चक्रं नानुवर्तयतीह यः।",
+    "अघायुरिन्द्रियारामो मोघं पार्थ स जीवति॥"
+   ],
+   "iast": [
+    "evaṃ pravartitaṃ cakraṃ nānuvartayatīha yaḥ|",
+    "aghāyurindriyārāmo moghaṃ pārtha sa jīvati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.16"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 17,
+   "ref": "3.17",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यस्त्वात्मरतिरेव स्यादात्मतृप्तश्च मानवः।",
+    "आत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यते॥"
+   ],
+   "iast": [
+    "yastvātmaratireva syādātmatṛptaśca mānavaḥ|",
+    "ātmanyeva ca santuṣṭastasya kāryaṃ na vidyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.17"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 18,
+   "ref": "3.18",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन।",
+    "न चास्य सर्वभूतेषु कश्िचदर्थव्यपाश्रयः॥"
+   ],
+   "iast": [
+    "naiva tasya kṛtenārtho nākṛteneha kaścana|",
+    "na cāsya sarvabhūteṣu kaśicadarthavyapāśrayaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.18"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 19,
+   "ref": "3.19",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तस्मादसक्तः सततं कार्यं कर्म समाचर।",
+    "असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥"
+   ],
+   "iast": [
+    "tasmādasaktaḥ satataṃ kāryaṃ karma samācara|",
+    "asakto hyācarankarma paramāpnoti pūruṣaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.19"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 20,
+   "ref": "3.20",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "कर्मणैव हि संसिद्धिमास्थिता जनकादयः।",
+    "लोकसंग्रहमेवापि संपश्यन्कर्तुमर्हसि॥"
+   ],
+   "iast": [
+    "karmaṇaiva hi saṃsiddhimāsthitā janakādayaḥ|",
+    "lokasaṃgrahamevāpi saṃpaśyankartumarhasi||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.20"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 21,
+   "ref": "3.21",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः।",
+    "स यत्प्रमाणं कुरुते लोकस्तदनुवर्तते॥"
+   ],
+   "iast": [
+    "yadyadācarati śreṣṭhastattadevetaro janaḥ|",
+    "sa yatpramāṇaṃ kurute lokastadanuvartate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.21"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 22,
+   "ref": "3.22",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु किञ्चन।",
+    "नानवाप्तमवाप्तव्यं वर्त एव च कर्मणि॥"
+   ],
+   "iast": [
+    "na me pārthāsti kartavyaṃ triṣu lokeṣu kiñcana|",
+    "nānavāptamavāptavyaṃ varta eva ca karmaṇi||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.22"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 23,
+   "ref": "3.23",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यदि ह्यहं न वर्तेयं जातु कर्मण्यतन्द्रितः।",
+    "मम वर्त्मानुवर्तन्ते मनुष्याः पार्थ सर्वशः॥"
+   ],
+   "iast": [
+    "yadi hyahaṃ na varteyaṃ jātu karmaṇyatandritaḥ|",
+    "mama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.23"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 24,
+   "ref": "3.24",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "उत्सीदेयुरिमे लोका न कुर्यां कर्म चेदहम्।",
+    "सङ्करस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः॥"
+   ],
+   "iast": [
+    "utsīdeyurime lokā na kuryāṃ karma cedaham|",
+    "saṅkarasya ca kartā syāmupahanyāmimāḥ prajāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.24"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 25,
+   "ref": "3.25",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत।",
+    "कुर्याद्विद्वांस्तथासक्तश्िचकीर्षुर्लोकसंग्रहम्॥"
+   ],
+   "iast": [
+    "saktāḥ karmaṇyavidvāṃso yathā kurvanti bhārata|",
+    "kuryādvidvāṃstathāsaktaśicakīrṣurlokasaṃgraham||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.25"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 26,
+   "ref": "3.26",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम्।",
+    "जोषयेत्सर्वकर्माणि विद्वान् युक्तः समाचरन्॥"
+   ],
+   "iast": [
+    "na buddhibhedaṃ janayedajñānāṃ karmasaṅginām|",
+    "joṣayetsarvakarmāṇi vidvān yuktaḥ samācaran||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.26"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 27,
+   "ref": "3.27",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "प्रकृतेः क्रियमाणानि गुणैः कर्माणि सर्वशः।",
+    "अहङ्कारविमूढात्मा कर्ताऽहमिति मन्यते॥"
+   ],
+   "iast": [
+    "prakṛteḥ kriyamāṇāni guṇaiḥ karmāṇi sarvaśaḥ|",
+    "ahaṅkāravimūḍhātmā kartā'hamiti manyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.27"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 28,
+   "ref": "3.28",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तत्त्ववित्तु महाबाहो गुणकर्मविभागयोः।",
+    "गुणा गुणेषु वर्तन्त इति मत्वा न सज्जते॥"
+   ],
+   "iast": [
+    "tattvavittu mahābāho guṇakarmavibhāgayoḥ|",
+    "guṇā guṇeṣu vartanta iti matvā na sajjate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.28"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 29,
+   "ref": "3.29",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "प्रकृतेर्गुणसम्मूढाः सज्जन्ते गुणकर्मसु।",
+    "तानकृत्स्नविदो मन्दान्कृत्स्नविन्न विचालयेत्॥"
+   ],
+   "iast": [
+    "prakṛterguṇasammūḍhāḥ sajjante guṇakarmasu|",
+    "tānakṛtsnavido mandānkṛtsnavinna vicālayet||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.29"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 30,
+   "ref": "3.30",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "मयि सर्वाणि कर्माणि संन्यस्याध्यात्मचेतसा।",
+    "निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः॥"
+   ],
+   "iast": [
+    "mayi sarvāṇi karmāṇi saṃnyasyādhyātmacetasā|",
+    "nirāśīrnirmamo bhūtvā yudhyasva vigatajvaraḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.30"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 31,
+   "ref": "3.31",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "ये मे मतमिदं नित्यमनुतिष्ठन्ति मानवाः।",
+    "श्रद्धावन्तोऽनसूयन्तो मुच्यन्ते तेऽपि कर्मभिः॥"
+   ],
+   "iast": [
+    "ye me matamidaṃ nityamanutiṣṭhanti mānavāḥ|",
+    "śraddhāvanto'nasūyanto mucyante te'pi karmabhiḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.31"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 32,
+   "ref": "3.32",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "ये त्वेतदभ्यसूयन्तो नानुतिष्ठन्ति मे मतम्।",
+    "सर्वज्ञानविमूढांस्तान्विद्धि नष्टानचेतसः॥"
+   ],
+   "iast": [
+    "ye tvetadabhyasūyanto nānutiṣṭhanti me matam|",
+    "sarvajñānavimūḍhāṃstānviddhi naṣṭānacetasaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.32"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 33,
+   "ref": "3.33",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "सदृशं चेष्टते स्वस्याः प्रकृतेर्ज्ञानवानपि।",
+    "प्रकृतिं यान्ति भूतानि निग्रहः किं करिष्यति॥"
+   ],
+   "iast": [
+    "sadṛśaṃ ceṣṭate svasyāḥ prakṛterjñānavānapi|",
+    "prakṛtiṃ yānti bhūtāni nigrahaḥ kiṃ kariṣyati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.33"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 34,
+   "ref": "3.34",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "इन्द्रियस्येन्द्रियस्यार्थे रागद्वेषौ व्यवस्थितौ।",
+    "तयोर्न वशमागच्छेत्तौ ह्यस्य परिपन्थिनौ॥"
+   ],
+   "iast": [
+    "indriyasyendriyasyārthe rāgadveṣau vyavasthitau|",
+    "tayorna vaśamāgacchettau hyasya paripanthinau||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.34"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 35,
+   "ref": "3.35",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।",
+    "स्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥"
+   ],
+   "iast": [
+    "śreyānsvadharmo viguṇaḥ paradharmātsvanuṣṭhitāt|",
+    "svadharme nidhanaṃ śreyaḥ paradharmo bhayāvahaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.35"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 36,
+   "ref": "3.36",
+   "speaker": {
+    "sa": "अर्जुन उवाच",
+    "en": "Arjuna",
+    "mr": "अर्जुन"
+   },
+   "speakerTag": "अर्जुन उवाच",
+   "sanskrit": [
+    "अथ केन प्रयुक्तोऽयं पापं चरति पूरुषः।",
+    "अनिच्छन्नपि वार्ष्णेय बलादिव नियोजितः॥"
+   ],
+   "iast": [
+    "atha kena prayukto'yaṃ pāpaṃ carati pūruṣaḥ|",
+    "anicchannapi vārṣṇeya balādiva niyojitaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.36"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 37,
+   "ref": "3.37",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": "श्रीभगवानुवाच",
+   "sanskrit": [
+    "काम एष क्रोध एष रजोगुणसमुद्भवः।",
+    "महाशनो महापाप्मा विद्ध्येनमिह वैरिणम्॥"
+   ],
+   "iast": [
+    "kāma eṣa krodha eṣa rajoguṇasamudbhavaḥ|",
+    "mahāśano mahāpāpmā viddhyenamiha vairiṇam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.37"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 38,
+   "ref": "3.38",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "धूमेनाव्रियते वह्निर्यथाऽऽदर्शो मलेन च।",
+    "यथोल्बेनावृतो गर्भस्तथा तेनेदमावृतम्॥"
+   ],
+   "iast": [
+    "dhūmenāvriyate vahniryathā''darśo malena ca|",
+    "yatholbenāvṛto garbhastathā tenedamāvṛtam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.38"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 39,
+   "ref": "3.39",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "आवृतं ज्ञानमेतेन ज्ञानिनो नित्यवैरिणा।",
+    "कामरूपेण कौन्तेय दुष्पूरेणानलेन च॥"
+   ],
+   "iast": [
+    "āvṛtaṃ jñānametena jñānino nityavairiṇā|",
+    "kāmarūpeṇa kaunteya duṣpūreṇānalena ca||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.39"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 40,
+   "ref": "3.40",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "इन्द्रियाणि मनो बुद्धिरस्याधिष्ठानमुच्यते।",
+    "एतैर्विमोहयत्येष ज्ञानमावृत्य देहिनम्॥"
+   ],
+   "iast": [
+    "indriyāṇi mano buddhirasyādhiṣṭhānamucyate|",
+    "etairvimohayatyeṣa jñānamāvṛtya dehinam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.40"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 41,
+   "ref": "3.41",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तस्मात्त्वमिन्द्रियाण्यादौ नियम्य भरतर्षभ।",
+    "पाप्मानं प्रजहि ह्येनं ज्ञानविज्ञाननाशनम्॥"
+   ],
+   "iast": [
+    "tasmāttvamindriyāṇyādau niyamya bharatarṣabha|",
+    "pāpmānaṃ prajahi hyenaṃ jñānavijñānanāśanam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.41"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 42,
+   "ref": "3.42",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "इन्द्रियाणि पराण्याहुरिन्द्रियेभ्यः परं मनः।",
+    "मनसस्तु परा बुद्धिर्यो बुद्धेः परतस्तु सः॥"
+   ],
+   "iast": [
+    "indriyāṇi parāṇyāhurindriyebhyaḥ paraṃ manaḥ|",
+    "manasastu parā buddhiryo buddheḥ paratastu saḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.42"
+   }
+  },
+  {
+   "chapter": 3,
+   "verse": 43,
+   "ref": "3.43",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "एवं बुद्धेः परं बुद्ध्वा संस्तभ्यात्मानमात्मना।",
+    "जहि शत्रुं महाबाहो कामरूपं दुरासदम्॥"
+   ],
+   "iast": [
+    "evaṃ buddheḥ paraṃ buddhvā saṃstabhyātmānamātmanā|",
+    "jahi śatruṃ mahābāho kāmarūpaṃ durāsadam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "3.43"
+   }
+  }
+ ]
+}

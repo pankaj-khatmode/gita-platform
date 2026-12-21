@@ -1,0 +1,61 @@
+export type Speaker = { sa: string; en: string; mr: string };
+export type Lang = "en" | "mr";
+export type ReviewStatus = "verified" | "draft_review_pending";
+
+export type WordMeaning = { iast: string; en: string; mr: string };
+
+export type VerseCuration = {
+  edition: string;
+  status: ReviewStatus;
+  translation: { en?: string; mr?: string };
+  bhavarthMr?: string;
+  explanationEn?: string;
+  lesson?: { en?: string; mr?: string };
+  wordMeanings: WordMeaning[];
+};
+
+export type AudioKind = "sanskrit" | "sanskrit_slow" | "marathi" | "english" | "chapter";
+export type AudioTrack = {
+  kind: AudioKind;
+  ref: string; // "2.47" or "chapter:2"
+  url: string;
+  artist: string;
+  license: string;
+  durationSec?: number;
+};
+
+export type Verse = {
+  chapter: number;
+  verse: number;
+  ref: string;
+  speaker: Speaker;
+  speakerTag: string | null;
+  sanskrit: string[];
+  iast: string[];
+  source: { dataset: string; sourceRef: string };
+  supplementary?: boolean;
+  note?: string;
+};
+
+export type Chapter = {
+  chapter: number;
+  nameSanskrit: string;
+  nameIast: string;
+  verseCount: number;
+  titleEnglish: string;
+  titleMarathi: string;
+  summaryEn: string;
+  summaryMr: string;
+  supplementary: Verse | null;
+  verses: Verse[];
+};
+
+export type Topic = {
+  slug: string;
+  titleEn: string;
+  titleMr: string;
+  descriptionEn: string;
+  descriptionMr: string;
+  keywords: string[];
+  verses: { ref: string; check: string }[];
+};

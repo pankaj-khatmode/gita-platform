@@ -1,0 +1,653 @@
+{
+ "chapter": 8,
+ "nameSanskrit": "अक्षरब्रह्मयोग",
+ "nameIast": "akṣarabrahmayoga",
+ "verseCount": 28,
+ "supplementary": null,
+ "verses": [
+  {
+   "chapter": 8,
+   "verse": 1,
+   "ref": "8.1",
+   "speaker": {
+    "sa": "अर्जुन उवाच",
+    "en": "Arjuna",
+    "mr": "अर्जुन"
+   },
+   "speakerTag": "अर्जुन उवाच",
+   "sanskrit": [
+    "किं तद्ब्रह्म किमध्यात्मं किं कर्म पुरुषोत्तम।",
+    "अधिभूतं च किं प्रोक्तमधिदैवं किमुच्यते॥"
+   ],
+   "iast": [
+    "kiṃ tadbrahma kimadhyātmaṃ kiṃ karma puruṣottama|",
+    "adhibhūtaṃ ca kiṃ proktamadhidaivaṃ kimucyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.1"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 2,
+   "ref": "8.2",
+   "speaker": {
+    "sa": "अर्जुन उवाच",
+    "en": "Arjuna",
+    "mr": "अर्जुन"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अधियज्ञः कथं कोऽत्र देहेऽस्मिन्मधुसूदन।",
+    "प्रयाणकाले च कथं ज्ञेयोऽसि नियतात्मभिः॥"
+   ],
+   "iast": [
+    "adhiyajñaḥ kathaṃ ko'tra dehe'sminmadhusūdana|",
+    "prayāṇakāle ca kathaṃ jñeyo'si niyatātmabhiḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.2"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 3,
+   "ref": "8.3",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": "श्रीभगवानुवाच",
+   "sanskrit": [
+    "अक्षरं ब्रह्म परमं स्वभावोऽध्यात्ममुच्यते।",
+    "भूतभावोद्भवकरो विसर्गः कर्मसंज्ञितः॥"
+   ],
+   "iast": [
+    "akṣaraṃ brahma paramaṃ svabhāvo'dhyātmamucyate|",
+    "bhūtabhāvodbhavakaro visargaḥ karmasaṃjñitaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.3"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 4,
+   "ref": "8.4",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अधिभूतं क्षरो भावः पुरुषश्चाधिदैवतम्।",
+    "अधियज्ञोऽहमेवात्र देहे देहभृतां वर॥"
+   ],
+   "iast": [
+    "adhibhūtaṃ kṣaro bhāvaḥ puruṣaścādhidaivatam|",
+    "adhiyajño'hamevātra dehe dehabhṛtāṃ vara||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.4"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 5,
+   "ref": "8.5",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्।",
+    "यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः॥"
+   ],
+   "iast": [
+    "antakāle ca māmeva smaranmuktvā kalevaram|",
+    "yaḥ prayāti sa madbhāvaṃ yāti nāstyatra saṃśayaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.5"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 6,
+   "ref": "8.6",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यं यं वापि स्मरन्भावं त्यजत्यन्ते कलेवरम्।",
+    "तं तमेवैति कौन्तेय सदा तद्भावभावितः॥"
+   ],
+   "iast": [
+    "yaṃ yaṃ vāpi smaranbhāvaṃ tyajatyante kalevaram|",
+    "taṃ tamevaiti kaunteya sadā tadbhāvabhāvitaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.6"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 7,
+   "ref": "8.7",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तस्मात्सर्वेषु कालेषु मामनुस्मर युध्य च।",
+    "मय्यर्पितमनोबुद्धिर्मामेवैष्यस्यसंशयम्॥"
+   ],
+   "iast": [
+    "tasmātsarveṣu kāleṣu māmanusmara yudhya ca|",
+    "mayyarpitamanobuddhirmāmevaiṣyasyasaṃśayam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.7"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 8,
+   "ref": "8.8",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अभ्यासयोगयुक्तेन चेतसा नान्यगामिना।",
+    "परमं पुरुषं दिव्यं याति पार्थानुचिन्तयन्॥"
+   ],
+   "iast": [
+    "abhyāsayogayuktena cetasā nānyagāminā|",
+    "paramaṃ puruṣaṃ divyaṃ yāti pārthānucintayan||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.8"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 9,
+   "ref": "8.9",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "कविं पुराणमनुशासितार मणोरणीयांसमनुस्मरेद्यः।",
+    "सर्वस्य धातारमचिन्त्यरूप मादित्यवर्णं तमसः परस्तात्॥"
+   ],
+   "iast": [
+    "kaviṃ purāṇamanuśāsitāra maṇoraṇīyāṃsamanusmaredyaḥ|",
+    "sarvasya dhātāramacintyarūpa mādityavarṇaṃ tamasaḥ parastāt||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.9"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 10,
+   "ref": "8.10",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "प्रयाणकाले मनसाऽचलेन भक्त्या युक्तो योगबलेन चैव।",
+    "भ्रुवोर्मध्ये प्राणमावेश्य सम्यक् स तं परं पुरुषमुपैति दिव्यम्॥"
+   ],
+   "iast": [
+    "prayāṇakāle manasā'calena bhaktyā yukto yogabalena caiva|",
+    "bhruvormadhye prāṇamāveśya samyak sa taṃ paraṃ puruṣamupaiti divyam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.10"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 11,
+   "ref": "8.11",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यदक्षरं वेदविदो वदन्ति विशन्ति यद्यतयो वीतरागाः।",
+    "यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं संग्रहेण प्रवक्ष्ये॥"
+   ],
+   "iast": [
+    "yadakṣaraṃ vedavido vadanti viśanti yadyatayo vītarāgāḥ|",
+    "yadicchanto brahmacaryaṃ caranti tatte padaṃ saṃgraheṇa pravakṣye||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.11"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 12,
+   "ref": "8.12",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "सर्वद्वाराणि संयम्य मनो हृदि निरुध्य च।",
+    "मूर्ध्न्याधायात्मनः प्राणमास्थितो योगधारणाम्॥"
+   ],
+   "iast": [
+    "sarvadvārāṇi saṃyamya mano hṛdi nirudhya ca|",
+    "mūrdhnyādhāyātmanaḥ prāṇamāsthito yogadhāraṇām||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.12"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 13,
+   "ref": "8.13",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "ओमित्येकाक्षरं ब्रह्म व्याहरन्मामनुस्मरन्।",
+    "यः प्रयाति त्यजन्देहं स याति परमां गतिम्॥"
+   ],
+   "iast": [
+    "omityekākṣaraṃ brahma vyāharanmāmanusmaran|",
+    "yaḥ prayāti tyajandehaṃ sa yāti paramāṃ gatim||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.13"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 14,
+   "ref": "8.14",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अनन्यचेताः सततं यो मां स्मरति नित्यशः।",
+    "तस्याहं सुलभः पार्थ नित्ययुक्तस्य योगिनः॥"
+   ],
+   "iast": [
+    "ananyacetāḥ satataṃ yo māṃ smarati nityaśaḥ|",
+    "tasyāhaṃ sulabhaḥ pārtha nityayuktasya yoginaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.14"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 15,
+   "ref": "8.15",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम्।",
+    "नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः॥"
+   ],
+   "iast": [
+    "māmupetya punarjanma duḥkhālayamaśāśvatam|",
+    "nāpnuvanti mahātmānaḥ saṃsiddhiṃ paramāṃ gatāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.15"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 16,
+   "ref": "8.16",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "आब्रह्मभुवनाल्लोकाः पुनरावर्तिनोऽर्जुन।",
+    "मामुपेत्य तु कौन्तेय पुनर्जन्म न विद्यते॥"
+   ],
+   "iast": [
+    "ābrahmabhuvanāllokāḥ punarāvartino'rjuna|",
+    "māmupetya tu kaunteya punarjanma na vidyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.16"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 17,
+   "ref": "8.17",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः।",
+    "रात्रिं युगसहस्रान्तां तेऽहोरात्रविदो जनाः॥"
+   ],
+   "iast": [
+    "sahasrayugaparyantamaharyadbrahmaṇo viduḥ|",
+    "rātriṃ yugasahasrāntāṃ te'horātravido janāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.17"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 18,
+   "ref": "8.18",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अव्यक्ताद्व्यक्तयः सर्वाः प्रभवन्त्यहरागमे।",
+    "रात्र्यागमे प्रलीयन्ते तत्रैवाव्यक्तसंज्ञके॥"
+   ],
+   "iast": [
+    "avyaktādvyaktayaḥ sarvāḥ prabhavantyaharāgame|",
+    "rātryāgame pralīyante tatraivāvyaktasaṃjñake||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.18"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 19,
+   "ref": "8.19",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "भूतग्रामः स एवायं भूत्वा भूत्वा प्रलीयते।",
+    "रात्र्यागमेऽवशः पार्थ प्रभवत्यहरागमे॥"
+   ],
+   "iast": [
+    "bhūtagrāmaḥ sa evāyaṃ bhūtvā bhūtvā pralīyate|",
+    "rātryāgame'vaśaḥ pārtha prabhavatyaharāgame||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.19"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 20,
+   "ref": "8.20",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "परस्तस्मात्तु भावोऽन्योऽव्यक्तोऽव्यक्तात्सनातनः।",
+    "यः स सर्वेषु भूतेषु नश्यत्सु न विनश्यति॥"
+   ],
+   "iast": [
+    "parastasmāttu bhāvo'nyo'vyakto'vyaktātsanātanaḥ|",
+    "yaḥ sa sarveṣu bhūteṣu naśyatsu na vinaśyati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.20"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 21,
+   "ref": "8.21",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अव्यक्तोऽक्षर इत्युक्तस्तमाहुः परमां गतिम्।",
+    "यं प्राप्य न निवर्तन्ते तद्धाम परमं मम॥"
+   ],
+   "iast": [
+    "avyakto'kṣara ityuktastamāhuḥ paramāṃ gatim|",
+    "yaṃ prāpya na nivartante taddhāma paramaṃ mama||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.21"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 22,
+   "ref": "8.22",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "पुरुषः स परः पार्थ भक्त्या लभ्यस्त्वनन्यया।",
+    "यस्यान्तःस्थानि भूतानि येन सर्वमिदं ततम्॥"
+   ],
+   "iast": [
+    "puruṣaḥ sa paraḥ pārtha bhaktyā labhyastvananyayā|",
+    "yasyāntaḥsthāni bhūtāni yena sarvamidaṃ tatam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.22"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 23,
+   "ref": "8.23",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यत्र काले त्वनावृत्तिमावृत्तिं चैव योगिनः।",
+    "प्रयाता यान्ति तं कालं वक्ष्यामि भरतर्षभ॥"
+   ],
+   "iast": [
+    "yatra kāle tvanāvṛttimāvṛttiṃ caiva yoginaḥ|",
+    "prayātā yānti taṃ kālaṃ vakṣyāmi bharatarṣabha||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.23"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 24,
+   "ref": "8.24",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "अग्निर्ज्योतिरहः शुक्लः षण्मासा उत्तरायणम्।",
+    "तत्र प्रयाता गच्छन्ति ब्रह्म ब्रह्मविदो जनाः॥"
+   ],
+   "iast": [
+    "agnirjyotirahaḥ śuklaḥ ṣaṇmāsā uttarāyaṇam|",
+    "tatra prayātā gacchanti brahma brahmavido janāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.24"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 25,
+   "ref": "8.25",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "धूमो रात्रिस्तथा कृष्णः षण्मासा दक्षिणायनम्।",
+    "तत्र चान्द्रमसं ज्योतिर्योगी प्राप्य निवर्तते॥"
+   ],
+   "iast": [
+    "dhūmo rātristathā kṛṣṇaḥ ṣaṇmāsā dakṣiṇāyanam|",
+    "tatra cāndramasaṃ jyotiryogī prāpya nivartate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.25"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 26,
+   "ref": "8.26",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "शुक्लकृष्णे गती ह्येते जगतः शाश्वते मते।",
+    "एकया यात्यनावृत्तिमन्ययाऽऽवर्तते पुनः॥"
+   ],
+   "iast": [
+    "śuklakṛṣṇe gatī hyete jagataḥ śāśvate mate|",
+    "ekayā yātyanāvṛttimanyayā''vartate punaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.26"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 27,
+   "ref": "8.27",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "नैते सृती पार्थ जानन्योगी मुह्यति कश्चन।",
+    "तस्मात्सर्वेषु कालेषु योगयुक्तो भवार्जुन॥"
+   ],
+   "iast": [
+    "naite sṛtī pārtha jānanyogī muhyati kaścana|",
+    "tasmātsarveṣu kāleṣu yogayukto bhavārjuna||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.27"
+   }
+  },
+  {
+   "chapter": 8,
+   "verse": 28,
+   "ref": "8.28",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "वेदेषु यज्ञेषु तपःसु चैव दानेषु यत्पुण्यफलं प्रदिष्टम्।",
+    "अत्येति तत्सर्वमिदं विदित्वा योगी परं स्थानमुपैति चाद्यम्॥"
+   ],
+   "iast": [
+    "vedeṣu yajñeṣu tapaḥsu caiva dāneṣu yatpuṇyaphalaṃ pradiṣṭam|",
+    "atyeti tatsarvamidaṃ viditvā yogī paraṃ sthānamupaiti cādyam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "8.28"
+   }
+  }
+ ]
+}

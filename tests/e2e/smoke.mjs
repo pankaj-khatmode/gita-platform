@@ -1,0 +1,97 @@
+// End-to-end smoke test. Usage: BASE=http://localhost:3000 node tests/e2e/smoke.mjs
+import { createRequire } from "node:module";
+// Uses the project dependency if installed, else a globally installed Playwright.
+const { chromium } = createRequire(import.meta.url)("playwright");
+const BASE = process.env.BASE ?? "http://localhost:3000";
+const results = [];
+const check = (name, cond, extra = "") => { results.push({ name, ok: !!cond }); console.log(`${cond ? "PASS" : "FAIL"}  ${name} ${extra}`); };
+
+const seen = (loc, timeout = 8000) => loc.first().waitFor({ timeout }).then(() => true, () => false);
+
+const b = await chromium.launch();
+const ctx = await b.newContext();
+const p = await ctx.newPage();
+const errors = [];
+p.on("pageerror", (e) => errors.push(e.message));
+
+// verse page content
+await p.goto(`${BASE}/chapters/2/47`);
+check("2.47 shows Devanagari", await seen(p.getByText("कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।")));
+check("2.47 shows draft badge", (await p.getByText("Draft · editorial review pending").count()) > 0);
+check("audio unavailable message", await seen(p.getByText("No recording of verse 2.47 is available yet")));
+
+// bookmark + favourite + note persist across reload
+await p.getByRole("button", { name: "Bookmark" }).click();
+await p.getByRole("button", { name: "♡ Favourite" }).click();
+await p.getByRole("button", { name: "Add note" }).click();
+await p.getByLabel("Private note for 2.47").fill("Focus on effort, not results.");
+await p.getByRole("button", { name: "Save note" }).click();
+await p.reload();
+check("bookmark persisted", await seen(p.getByRole("button", { name: "Bookmarked" })));
+check("note persisted", await seen(p.getByText("Focus on effort, not results.")));
+
+// navigation across chapter boundary
+await p.goto(`${BASE}/chapters/1/47`);
+await p.getByRole("link", { name: "2.1 →" }).click();
+await p.waitForURL("**/chapters/2/1");
+check("next crosses chapter boundary", p.url().endsWith("/chapters/2/1"));
+
+// verse without curated content says so honestly
+check("pending translation message", await seen(p.getByText("has not been published yet").first()));
+
+// dashboard reflects activity
+await p.goto(`${BASE}/dashboard`);
+check("dashboard continue reading", await seen(p.getByText("Shloka 2.1")));
+check("dashboard note listed", await seen(p.getByText("Focus on effort")));
+check("dashboard favourite listed", (await p.getByRole("link", { name: "2.47" }).count()) >= 1);
+
+// search
+await p.goto(`${BASE}/search?q=karmanye`);
+check("IAST search finds 2.47", await seen(p.locator("a[href='/chapters/2/47']")));
+
+// 404s
+const r404 = await p.goto(`${BASE}/chapters/2/73`);
+check("invalid verse is 404", r404.status() === 404);
+const r404b = await p.goto(`${BASE}/chapters/19`);
+check("invalid chapter is 404", r404b.status() === 404);
+
+// quiz flow
+await p.goto(`${BASE}/learn`);
+await p.getByRole("button", { name: /Beginner/ }).click();
+for (let i = 0; i < 10; i++) {
+  await p.locator("ul[role=list] button").first().click();
+  await p.getByRole("button", { name: i === 9 ? "See results" : "Next question" }).click();
+}
+check("quiz shows score", await seen(p.getByText(/Score: \d+ \/ 10/)));
+
+// chapter quiz
+await p.goto(`${BASE}/learn?chapter=6`);
+check("chapter quiz starts", await seen(p.getByText("Question 1 of 10 · Chapter 6")));
+
+// ask (retrieval-only without API key, or AI with key)
+await p.goto(`${BASE}/ask`);
+await p.getByLabel(/Your question/).fill("How do I manage anger?");
+await p.getByRole("button", { name: "Ask" }).click();
+await p.locator("a[href='/chapters/2/63']").first().waitFor({ timeout: 90000 });
+check("ask cites verified 2.63", await seen(p.locator("a[href='/chapters/2/63']").first()));
+check("ask shows verified-text badge", (await p.getByText("Verified Sanskrit text").count()) > 0);
+
+// API validation
+const bad = await p.request.post(`${BASE}/api/ask`, { data: { question: "x" } });
+check("ask rejects too-short question", bad.status() === 400);
+const badq = await p.request.get(`${BASE}/api/quiz?level=expert`);
+check("quiz rejects bad level", badq.status() === 400);
+
+// daily archive
+await p.goto(`${BASE}/daily`);
+const firstArchive = p.locator("a[href^='/daily?date=']").first();
+const href = await firstArchive.getAttribute("href");
+await firstArchive.click();
+await p.waitForURL(`**${href}`);
+check("daily archive opens", await seen(p.getByText(/Verse for \d{4}-\d{2}-\d{2}/)));
+
+check("no uncaught page errors", errors.length === 0, errors.join(" | "));
+await b.close();
+const failed = results.filter((r) => !r.ok).length;
+console.log(`\n${results.length - failed}/${results.length} passed`);
+process.exit(failed ? 1 : 0);

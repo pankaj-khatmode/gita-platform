@@ -1,0 +1,676 @@
+{
+ "chapter": 5,
+ "nameSanskrit": "कर्मसंन्यासयोग",
+ "nameIast": "karmasaṃnyāsayoga",
+ "verseCount": 29,
+ "supplementary": null,
+ "verses": [
+  {
+   "chapter": 5,
+   "verse": 1,
+   "ref": "5.1",
+   "speaker": {
+    "sa": "अर्जुन उवाच",
+    "en": "Arjuna",
+    "mr": "अर्जुन"
+   },
+   "speakerTag": "अर्जुन उवाच",
+   "sanskrit": [
+    "संन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि।",
+    "यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्िचतम्॥"
+   ],
+   "iast": [
+    "saṃnyāsaṃ karmaṇāṃ kṛṣṇa punaryogaṃ ca śaṃsasi|",
+    "yacchreya etayorekaṃ tanme brūhi suniśicatam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.1"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 2,
+   "ref": "5.2",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": "श्रीभगवानुवाच",
+   "sanskrit": [
+    "संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ।",
+    "तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते॥"
+   ],
+   "iast": [
+    "saṃnyāsaḥ karmayogaśca niḥśreyasakarāvubhau|",
+    "tayostu karmasaṃnyāsātkarmayogo viśiṣyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.2"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 3,
+   "ref": "5.3",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति।",
+    "निर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते॥"
+   ],
+   "iast": [
+    "jñeyaḥ sa nityasaṃnyāsī yo na dveṣṭi na kāṅkṣati|",
+    "nirdvandvo hi mahābāho sukhaṃ bandhātpramucyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.3"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 4,
+   "ref": "5.4",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "सांख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः।",
+    "एकमप्यास्थितः सम्यगुभयोर्विन्दते फलम्॥"
+   ],
+   "iast": [
+    "sāṃkhyayogau pṛthagbālāḥ pravadanti na paṇḍitāḥ|",
+    "ekamapyāsthitaḥ samyagubhayorvindate phalam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.4"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 5,
+   "ref": "5.5",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यत्सांख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते।",
+    "एकं सांख्यं च योगं च यः पश्यति स पश्यति॥"
+   ],
+   "iast": [
+    "yatsāṃkhyaiḥ prāpyate sthānaṃ tadyogairapi gamyate|",
+    "ekaṃ sāṃkhyaṃ ca yogaṃ ca yaḥ paśyati sa paśyati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.5"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 6,
+   "ref": "5.6",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः।",
+    "योगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति॥"
+   ],
+   "iast": [
+    "saṃnyāsastu mahābāho duḥkhamāptumayogataḥ|",
+    "yogayukto munirbrahma nacireṇādhigacchati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.6"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 7,
+   "ref": "5.7",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः।",
+    "सर्वभूतात्मभूतात्मा कुर्वन्नपि न लिप्यते॥"
+   ],
+   "iast": [
+    "yogayukto viśuddhātmā vijitātmā jitendriyaḥ|",
+    "sarvabhūtātmabhūtātmā kurvannapi na lipyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.7"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 8,
+   "ref": "5.8",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित्।",
+    "पश्यन् श्रृणवन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपन् श्वसन्॥"
+   ],
+   "iast": [
+    "naiva kiṃcitkaromīti yukto manyeta tattvavit|",
+    "paśyan śrṛṇavanspṛśañjighrannaśnangacchansvapan śvasan||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.8"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 9,
+   "ref": "5.9",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि।",
+    "इन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्॥"
+   ],
+   "iast": [
+    "pralapanvisṛjangṛhṇannunmiṣannimiṣannapi|",
+    "indriyāṇīndriyārtheṣu vartanta iti dhārayan||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.9"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 10,
+   "ref": "5.10",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः।",
+    "लिप्यते न स पापेन पद्मपत्रमिवाम्भसा॥"
+   ],
+   "iast": [
+    "brahmaṇyādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ|",
+    "lipyate na sa pāpena padmapatramivāmbhasā||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.10"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 11,
+   "ref": "5.11",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि।",
+    "योगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वाऽऽत्मशुद्धये॥"
+   ],
+   "iast": [
+    "kāyena manasā buddhyā kevalairindriyairapi|",
+    "yoginaḥ karma kurvanti saṅgaṃ tyaktvā''tmaśuddhaye||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.11"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 12,
+   "ref": "5.12",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम्।",
+    "अयुक्तः कामकारेण फले सक्तो निबध्यते॥"
+   ],
+   "iast": [
+    "yuktaḥ karmaphalaṃ tyaktvā śāntimāpnoti naiṣṭhikīm|",
+    "ayuktaḥ kāmakāreṇa phale sakto nibadhyate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.12"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 13,
+   "ref": "5.13",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी।",
+    "नवद्वारे पुरे देही नैव कुर्वन्न कारयन्॥"
+   ],
+   "iast": [
+    "sarvakarmāṇi manasā saṃnyasyāste sukhaṃ vaśī|",
+    "navadvāre pure dehī naiva kurvanna kārayan||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.13"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 14,
+   "ref": "5.14",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "न कर्तृत्वं न कर्माणि लोकस्य सृजति प्रभुः।",
+    "न कर्मफलसंयोगं स्वभावस्तु प्रवर्तते॥"
+   ],
+   "iast": [
+    "na kartṛtvaṃ na karmāṇi lokasya sṛjati prabhuḥ|",
+    "na karmaphalasaṃyogaṃ svabhāvastu pravartate||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.14"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 15,
+   "ref": "5.15",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "नादत्ते कस्यचित्पापं न चैव सुकृतं विभुः।",
+    "अज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः॥"
+   ],
+   "iast": [
+    "nādatte kasyacitpāpaṃ na caiva sukṛtaṃ vibhuḥ|",
+    "ajñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.15"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 16,
+   "ref": "5.16",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः।",
+    "तेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम्॥"
+   ],
+   "iast": [
+    "jñānena tu tadajñānaṃ yeṣāṃ nāśitamātmanaḥ|",
+    "teṣāmādityavajjñānaṃ prakāśayati tatparam||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.16"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 17,
+   "ref": "5.17",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः।",
+    "गच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः॥"
+   ],
+   "iast": [
+    "tadbuddhayastadātmānastanniṣṭhāstatparāyaṇāḥ|",
+    "gacchantyapunarāvṛttiṃ jñānanirdhūtakalmaṣāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.17"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 18,
+   "ref": "5.18",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "विद्याविनयसंपन्ने ब्राह्मणे गवि हस्तिनि।",
+    "शुनि चैव श्वपाके च पण्डिताः समदर्शिनः॥"
+   ],
+   "iast": [
+    "vidyāvinayasaṃpanne brāhmaṇe gavi hastini|",
+    "śuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.18"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 19,
+   "ref": "5.19",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः।",
+    "निर्दोषं हि समं ब्रह्म तस्माद्ब्रह्मणि ते स्थिताः॥"
+   ],
+   "iast": [
+    "ihaiva tairjitaḥ sargo yeṣāṃ sāmye sthitaṃ manaḥ|",
+    "nirdoṣaṃ hi samaṃ brahma tasmādbrahmaṇi te sthitāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.19"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 20,
+   "ref": "5.20",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम्।",
+    "स्थिरबुद्धिरसम्मूढो ब्रह्मविद्ब्रह्मणि स्थितः॥"
+   ],
+   "iast": [
+    "na prahṛṣyetpriyaṃ prāpya nodvijetprāpya cāpriyam|",
+    "sthirabuddhirasammūḍho brahmavidbrahmaṇi sthitaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.20"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 21,
+   "ref": "5.21",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत्सुखम्।",
+    "स ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते॥"
+   ],
+   "iast": [
+    "bāhyasparśeṣvasaktātmā vindatyātmani yatsukham|",
+    "sa brahmayogayuktātmā sukhamakṣayamaśnute||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.21"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 22,
+   "ref": "5.22",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते।",
+    "आद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः॥"
+   ],
+   "iast": [
+    "ye hi saṃsparśajā bhogā duḥkhayonaya eva te|",
+    "ādyantavantaḥ kaunteya na teṣu ramate budhaḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.22"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 23,
+   "ref": "5.23",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात्।",
+    "कामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः॥"
+   ],
+   "iast": [
+    "śaknotīhaiva yaḥ soḍhuṃ prākśarīravimokṣaṇāt|",
+    "kāmakrodhodbhavaṃ vegaṃ sa yuktaḥ sa sukhī naraḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.23"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 24,
+   "ref": "5.24",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः।",
+    "स योगी ब्रह्मनिर्वाणं ब्रह्मभूतोऽधिगच्छति॥"
+   ],
+   "iast": [
+    "yo'ntaḥsukho'ntarārāmastathāntarjyotireva yaḥ|",
+    "sa yogī brahmanirvāṇaṃ brahmabhūto'dhigacchati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.24"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 25,
+   "ref": "5.25",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः।",
+    "छिन्नद्वैधा यतात्मानः सर्वभूतहिते रताः॥"
+   ],
+   "iast": [
+    "labhante brahmanirvāṇamṛṣayaḥ kṣīṇakalmaṣāḥ|",
+    "chinnadvaidhā yatātmānaḥ sarvabhūtahite ratāḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.25"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 26,
+   "ref": "5.26",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "कामक्रोधवियुक्तानां यतीनां यतचेतसाम्।",
+    "अभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम्॥"
+   ],
+   "iast": [
+    "kāmakrodhaviyuktānāṃ yatīnāṃ yatacetasām|",
+    "abhito brahmanirvāṇaṃ vartate viditātmanām||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.26"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 27,
+   "ref": "5.27",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "स्पर्शान्कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः।",
+    "प्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ॥"
+   ],
+   "iast": [
+    "sparśānkṛtvā bahirbāhyāṃścakṣuścaivāntare bhruvoḥ|",
+    "prāṇāpānau samau kṛtvā nāsābhyantaracāriṇau||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.27"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 28,
+   "ref": "5.28",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः।",
+    "विगतेच्छाभयक्रोधो यः सदा मुक्त एव सः॥"
+   ],
+   "iast": [
+    "yatendriyamanobuddhirmunirmokṣaparāyaṇaḥ|",
+    "vigatecchābhayakrodho yaḥ sadā mukta eva saḥ||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.28"
+   }
+  },
+  {
+   "chapter": 5,
+   "verse": 29,
+   "ref": "5.29",
+   "speaker": {
+    "sa": "श्रीभगवानुवाच",
+    "en": "Śrī Bhagavān (Kṛṣṇa)",
+    "mr": "श्रीभगवान (श्रीकृष्ण)"
+   },
+   "speakerTag": null,
+   "sanskrit": [
+    "भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम्।",
+    "सुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति॥"
+   ],
+   "iast": [
+    "bhoktāraṃ yajñatapasāṃ sarvalokamaheśvaram|",
+    "suhṛdaṃ sarvabhūtānāṃ jñātvā māṃ śāntimṛcchati||"
+   ],
+   "source": {
+    "dataset": "gita/gita",
+    "sourceRef": "5.29"
+   }
+  }
+ ]
+}
