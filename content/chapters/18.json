@@ -132,11 +132,11 @@
    "speakerTag": null,
    "sanskrit": [
     "एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च।",
-    "कर्तव्यानीति मे पार्थ निश्िचतं मतमुत्तमम्॥"
+    "कर्तव्यानीति मे पार्थ निश्चितं मतमुत्तमम्॥"
    ],
    "iast": [
     "etānyapi tu karmāṇi saṅgaṃ tyaktvā phalāni ca|",
-    "kartavyānīti me pārtha niśicataṃ matamuttamam||"
+    "kartavyānīti me pārtha niścitaṃ matamuttamam||"
    ],
    "source": {
     "dataset": "gita/gita",
@@ -914,11 +914,11 @@
    "speakerTag": null,
    "sanskrit": [
     "न तदस्ति पृथिव्यां वा दिवि देवेषु वा पुनः।",
-    "सत्त्वं प्रकृतिजैर्मुक्तं यदेभिः स्यात्ित्रभिर्गुणैः॥"
+    "सत्त्वं प्रकृतिजैर्मुक्तं यदेभिः स्यात्त्रिभिर्गुणैः॥"
    ],
    "iast": [
     "na tadasti pṛthivyāṃ vā divi deveṣu vā punaḥ|",
-    "sattvaṃ prakṛtijairmuktaṃ yadebhiḥ syātitrabhirguṇaiḥ||"
+    "sattvaṃ prakṛtijairmuktaṃ yadebhiḥ syāttribhirguṇaiḥ||"
    ],
    "source": {
     "dataset": "gita/gita",
@@ -1558,11 +1558,11 @@
    "speakerTag": null,
    "sanskrit": [
     "य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति।",
-    "भक्ितं मयि परां कृत्वा मामेवैष्यत्यसंशयः॥"
+    "भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः॥"
    ],
    "iast": [
     "ya imaṃ paramaṃ guhyaṃ madbhakteṣvabhidhāsyati|",
-    "bhakitaṃ mayi parāṃ kṛtvā māmevaiṣyatyasaṃśayaḥ||"
+    "bhaktiṃ mayi parāṃ kṛtvā māmevaiṣyatyasaṃśayaḥ||"
    ],
    "source": {
     "dataset": "gita/gita",
@@ -1580,11 +1580,11 @@
    },
    "speakerTag": null,
    "sanskrit": [
-    "न च तस्मान्मनुष्येषु कश्िचन्मे प्रियकृत्तमः।",
+    "न च तस्मान्मनुष्येषु कश्चिन्मे प्रियकृत्तमः।",
     "भविता न च मे तस्मादन्यः प्रियतरो भुवि॥"
    ],
    "iast": [
-    "na ca tasmānmanuṣyeṣu kaśicanme priyakṛttamaḥ|",
+    "na ca tasmānmanuṣyeṣu kaścinme priyakṛttamaḥ|",
     "bhavitā na ca me tasmādanyaḥ priyataro bhuvi||"
    ],
    "source": {

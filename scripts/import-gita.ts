@@ -71,11 +71,19 @@ export function normalizeDevanagari(s: string) {
  */
 export const VERSE_CORRECTIONS: Record<string, { find: string; replace: string; why: string }[]> = {
   "1.34": [{ find: "श्चशुराः", replace: "श्वशुराः", why: "śvaśurāḥ (fathers-in-law): व typed as च" }],
-  "2.7": [{ find: "निश्िचतं", replace: "निश्चितं", why: "niścitaṃ (certain): misplaced vowel sign" }],
   "5.8": [{ find: "श्रृणवन्", replace: "शृण्वन्", why: "śṛṇvan (hearing): misspelt" }],
 };
 /** श्रृ (śrṛ) is a common mistyping of शृ (śṛ, from √śru 'hear'); it occurs in 15 verses of the source. */
-export const GLOBAL_CORRECTIONS = [{ find: "श्रृ", replace: "शृ", why: "śṛṇu / śṛṇoti etc. (hear): श्रृ typed for शृ" }];
+export const GLOBAL_CORRECTIONS: { find: string | RegExp; replace: string; label?: string; why: string }[] = [
+  { find: "श्रृ", replace: "शृ", why: "śṛṇu / śṛṇoti etc. (hear): श्रृ typed for शृ" },
+  // In 26 verses the ि sign follows the virama instead of the conjunct, e.g. कश्िचत् for कश्चित्, भक्ितर् for भक्तिर्.
+  {
+    find: /\u094d\u093f((?:[\u0915-\u0939]\u094d)*[\u0915-\u0939])/g,
+    replace: "\u094d$1\u093f",
+    label: "्ि + conjunct → conjunct + ि (26 verses)",
+    why: "kaścit, niścita, bhakti, aśvinau, tattrividham etc.: vowel sign ि typed before the conjunct's last consonant",
+  },
+];
 
 export function correctSource(ref: string, text: string): string {
   let t = text.normalize("NFC");
@@ -83,7 +91,7 @@ export function correctSource(ref: string, text: string): string {
     if (t.split(c.find).length !== 2) throw new Error(`Correction for ${ref} did not match exactly once: ${c.find}`);
     t = t.replace(c.find, c.replace);
   }
-  for (const c of GLOBAL_CORRECTIONS) t = t.split(c.find).join(c.replace);
+  for (const c of GLOBAL_CORRECTIONS) t = typeof c.find === "string" ? t.split(c.find).join(c.replace) : t.replace(c.find, c.replace);
   return t;
 }
 
@@ -179,7 +187,7 @@ async function main() {
         normalizations: ["ृ + nukta → ॄ (1.26, 9.25, 10.29)", "stray nukta after vowel sign removed (4.31)"],
         corrections: [
           ...Object.entries(VERSE_CORRECTIONS).flatMap(([ref, cs]) => cs.map((c) => `${ref}: ${c.find} → ${c.replace} (${c.why})`)),
-          ...GLOBAL_CORRECTIONS.map((c) => `all verses: ${c.find} → ${c.replace} (${c.why})`),
+          ...GLOBAL_CORRECTIONS.map((c) => `all verses: ${c.label ?? `${c.find} → ${c.replace}`} (${c.why})`),
         ],
         numbering: "700-verse vulgate (Śaṅkara / Gita Press). Source 13.1 stored as supplementary 13.0; source 13.n → 13.(n-1).",
         imported: new Date().toISOString().slice(0, 10),
