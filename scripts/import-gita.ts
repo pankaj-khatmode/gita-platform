@@ -75,6 +75,9 @@ export const VERSE_CORRECTIONS: Record<string, { find: string; replace: string; 
   "5.8": [{ find: "श्रृणवन्", replace: "शृण्वन्", why: "śṛṇvan (hearing): misspelt" }],
   "9.21": [{ find: "एव त्रयी", replace: "एवं त्रयी", why: "evaṃ (thus): anusvara missing" }],
   "11.54": [{ find: "दृष्टुं", replace: "द्रष्टुं", why: "draṣṭuṃ (to see): दृ typed for द्र" }],
+  "16.20": [{ find: "असुरीं योनि", replace: "आसुरीं योनि", why: "āsurīṃ (demonic): long ā missing" }],
+  "17.23": [{ find: "तत्सदिति", replace: "ॐ तत्सदिति", why: "oṃ tat sat: ॐ lost from the source (the line is a syllable short without it)" }],
+  "17.25": [{ find: "क्रियन्ते मोक्षकाङ्क्षि", replace: "क्रियन्ते मोक्षकाङ्क्षिभिः", why: "mokṣakāṅkṣibhiḥ (by seekers of liberation): ending cut off" }],
 };
 /** श्रृ (śrṛ) is a common mistyping of शृ (śṛ, from √śru 'hear'); it occurs in 15 verses of the source. */
 export const GLOBAL_CORRECTIONS: { find: string | RegExp; replace: string; label?: string; why: string }[] = [

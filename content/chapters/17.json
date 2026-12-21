@@ -522,11 +522,11 @@
    },
    "speakerTag": null,
    "sanskrit": [
-    "तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।",
+    "ॐ तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।",
     "ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा॥"
    ],
    "iast": [
-    "tatsaditi nirdeśo brahmaṇastrividhaḥ smṛtaḥ|",
+    "oṃ tatsaditi nirdeśo brahmaṇastrividhaḥ smṛtaḥ|",
     "brāhmaṇāstena vedāśca yajñāśca vihitāḥ purā||"
    ],
    "source": {
@@ -569,11 +569,11 @@
    "speakerTag": null,
    "sanskrit": [
     "तदित्यनभिसन्धाय फलं यज्ञतपःक्रियाः।",
-    "दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षि॥"
+    "दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः॥"
    ],
    "iast": [
     "tadityanabhisandhāya phalaṃ yajñatapaḥkriyāḥ|",
-    "dānakriyāśca vividhāḥ kriyante mokṣakāṅkṣi||"
+    "dānakriyāśca vividhāḥ kriyante mokṣakāṅkṣibhiḥ||"
    ],
    "source": {
     "dataset": "gita/gita",
