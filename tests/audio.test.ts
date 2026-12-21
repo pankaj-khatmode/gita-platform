@@ -175,3 +175,38 @@ describe("voice actions", () => {
     expect(updates).toEqual([{ status: "candidate" }, { status: "approved", notes: null, commercial_rights_confirmed: true }]);
   });
 });
+
+describe("Azure Speech adapter", () => {
+  it("builds SSML pinned to the locale, with speed as prosody rate and text escaped", async () => {
+    const { ssml } = await import("@/lib/audio/providers/azure");
+    const x = ssml({ text: "कर्म <आणि> फळ & \"अर्थ\"", voiceId: "mr-IN-ManoharNeural", modelId: "neural", lang: "mr", settings: { ...DEFAULT_SETTINGS, speed: 0.92 } });
+    expect(x).toContain('xml:lang="mr-IN"');
+    expect(x).toContain('<voice name="mr-IN-ManoharNeural">');
+    expect(x).toContain('<prosody rate="-8%">कर्म &lt;आणि&gt; फळ &amp; &quot;अर्थ&quot;</prosody>');
+  });
+
+  it("sends the key in its header to the configured region and returns MP3", async () => {
+    const { azureSpeech } = await import("@/lib/audio/providers/azure");
+    const fetcher = vi.fn(async () => new Response(mp3, { status: 200, headers: { "x-requestid": "az1" } }));
+    const r = await azureSpeech("azkey", "centralindia", fetcher as unknown as typeof fetch)
+      .synthesize({ text: "Your right is to action alone.", voiceId: "en-IN-PrabhatNeural", modelId: "neural", lang: "en", settings: DEFAULT_SETTINGS });
+    const [url, init] = fetcher.mock.calls[0] as unknown as [string, RequestInit];
+    expect(url).toBe("https://centralindia.tts.speech.microsoft.com/cognitiveservices/v1");
+    expect(init.headers).toMatchObject({ "Ocp-Apim-Subscription-Key": "azkey", "Content-Type": "application/ssml+xml", "X-Microsoft-OutputFormat": "audio-48khz-192kbitrate-mono-mp3" });
+    expect(String(init.body)).not.toContain("azkey");
+    expect(r).toMatchObject({ mime: "audio/mpeg", characters: 30, requestId: "az1" });
+  });
+
+  it("lists male voices for the Indian locale only and refuses a bad region", async () => {
+    const { azureSpeech } = await import("@/lib/audio/providers/azure");
+    const list = [
+      { ShortName: "mr-IN-ManoharNeural", DisplayName: "Manohar", Gender: "Male", Locale: "mr-IN", LocaleName: "Marathi (India)", VoiceType: "Neural" },
+      { ShortName: "mr-IN-AarohiNeural", DisplayName: "Aarohi", Gender: "Female", Locale: "mr-IN" },
+      { ShortName: "hi-IN-MadhurNeural", DisplayName: "Madhur", Gender: "Male", Locale: "hi-IN" },
+    ];
+    const v = await azureSpeech("k", "centralindia", (async () => json(list)) as unknown as typeof fetch).listVoices({ source: "account", lang: "mr", gender: "male" });
+    expect(v.map((x) => x.voiceId)).toEqual(["mr-IN-ManoharNeural"]);
+    expect(v[0]).toMatchObject({ provider: "azure", name: "Manohar (mr-IN)", gender: "male" });
+    await expect(azureSpeech("k", "evil.com/x").listModels().then(() => azureSpeech("k", "evil.com/x").listVoices({ source: "account" }))).rejects.toThrow(/region name/);
+  });
+});

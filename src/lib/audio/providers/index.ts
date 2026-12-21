@@ -1,5 +1,6 @@
 import "server-only";
 import type { TtsProvider } from "../types";
+import { azureSpeech } from "./azure";
 import { elevenLabs } from "./elevenlabs";
 
 /**
@@ -8,6 +9,7 @@ import { elevenLabs } from "./elevenlabs";
  */
 const FACTORIES: Record<string, () => TtsProvider> = {
   elevenlabs: () => elevenLabs(),
+  azure: () => azureSpeech(),
 };
 
 export const PROVIDER_IDS = Object.keys(FACTORIES);

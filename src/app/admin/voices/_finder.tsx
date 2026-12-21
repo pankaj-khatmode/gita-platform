@@ -5,10 +5,17 @@ import { Submit } from "../_client";
 import { addCandidate, listModels, searchVoices } from "./actions";
 
 const input = "mt-1 w-full rounded-md border border-sand bg-white px-3 py-2 text-sm";
-const DEFAULT_MODEL: Record<NarrationLang, string> = { mr: "eleven_v3", en: "eleven_multilingual_v2" };
+const DEFAULT_MODEL: Record<string, Record<NarrationLang, string>> = {
+  elevenlabs: { mr: "eleven_v3", en: "eleven_multilingual_v2" },
+  azure: { mr: "neural", en: "neural" },
+};
+type ProviderOption = { id: string; label: string; configured: boolean };
 
 /** Search the provider's voices (account or shared library) and add promising ones as audition candidates. */
-export function VoiceFinder({ lang, provider, presets }: { lang: NarrationLang; provider: string; presets: string[] }) {
+export function VoiceFinder({ lang, providers, presets }: { lang: NarrationLang; providers: ProviderOption[]; presets: Record<string, string[]> }) {
+  const [provider, setProvider] = useState(providers.find((p) => p.configured)?.id ?? providers[0].id);
+  const hasLibrary = provider === "elevenlabs";
+  const defaultModel = DEFAULT_MODEL[provider]?.[lang] ?? "default";
   const [source, setSource] = useState<"library" | "account">("library");
   const [search, setSearch] = useState("");
   const [voices, setVoices] = useState<VoiceInfo[] | null>(null);
@@ -16,6 +23,7 @@ export function VoiceFinder({ lang, provider, presets }: { lang: NarrationLang; 
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
+  const choose = (id: string) => { setProvider(id); setVoices(null); setModels(null); setError(null); };
   const run = async (q = search, src = source) => {
     setBusy(true); setError(null);
     const [v, m] = await Promise.all([
@@ -31,17 +39,22 @@ export function VoiceFinder({ lang, provider, presets }: { lang: NarrationLang; 
   return (
     <div className="rounded-xl border border-sand bg-white/80 p-4">
       <form className="flex flex-wrap items-end gap-3" onSubmit={(e) => { e.preventDefault(); void run(); }}>
-        <label className="text-sm font-medium text-navy">Search in
+        <label className="text-sm font-medium text-navy">Provider
+          <select value={provider} onChange={(e) => choose(e.target.value)} className={input}>
+            {providers.map((p) => <option key={p.id} value={p.id}>{p.label}{p.configured ? "" : " (no key)"}</option>)}
+          </select>
+        </label>
+        {hasLibrary && <label className="text-sm font-medium text-navy">Search in
           <select value={source} onChange={(e) => setSource(e.target.value as "library" | "account")} className={input}>
             <option value="library">Voice library (male, {lang === "mr" ? "Marathi" : "English"})</option>
             <option value="account">My account&apos;s voices</option>
           </select>
-        </label>
+        </label>}
         <label className="min-w-48 flex-1 text-sm font-medium text-navy">Name or keyword
           <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder={lang === "en" ? "e.g. indian, narrator, calm" : "e.g. Dr Joshi"} className={input} />
         </label>
         <button type="submit" disabled={busy} className="rounded-md bg-navy px-3 py-2 text-sm text-cream disabled:opacity-50">{busy ? "Searching…" : "Search"}</button>
-        {presets.map((p) => (
+        {(presets[provider] ?? []).map((p) => (
           <button key={p} type="button" disabled={busy} onClick={() => { setSearch(p); setSource("library"); void run(p, "library"); }}
             className="rounded-full border border-saffron px-3 py-1 text-sm text-navy hover:bg-parchment">{p}</button>
         ))}
@@ -72,10 +85,10 @@ export function VoiceFinder({ lang, provider, presets }: { lang: NarrationLang; 
                 <input type="hidden" name="library_owner_id" value={v.source === "library" ? v.ownerId ?? "" : ""} />
                 <label className="text-xs text-navy">Model
                   {forLang.length ? (
-                    <select name="model_id" defaultValue={forLang.some((m) => m.modelId === DEFAULT_MODEL[lang]) ? DEFAULT_MODEL[lang] : forLang[0].modelId} className={input}>
+                    <select name="model_id" defaultValue={forLang.some((m) => m.modelId === defaultModel) ? defaultModel : forLang[0].modelId} className={input}>
                       {forLang.map((m) => <option key={m.modelId} value={m.modelId}>{m.name}</option>)}
                     </select>
-                  ) : <input name="model_id" defaultValue={DEFAULT_MODEL[lang]} className={input} />}
+                  ) : <input name="model_id" defaultValue={defaultModel} className={input} />}
                 </label>
                 <Submit>Add as candidate</Submit>
               </form>

@@ -6,6 +6,7 @@
  *   npx tsx scripts/audition.ts --list                                     # only list candidates, no generation
  *   npx tsx scripts/audition.ts --voice mr:VOICE_ID:Name --voice en:VOICE_ID:Name   # explicit voices
  *   npx tsx scripts/audition.ts --shortlist content/voice-shortlist.json       # the saved shortlist
+ *   AZURE_SPEECH_KEY=… AZURE_SPEECH_REGION=centralindia npx tsx scripts/audition.ts --provider azure   # free Azure voices
  *   options: --ref 2.47  --max 4 (per language)  --names "Dr Joshi,Sharad"  --out audition-samples
  *
  * Nothing is generated twice: a sample whose text, voice, model and settings are unchanged is skipped.
@@ -14,6 +15,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { narrationHash, narrationText } from "../src/lib/audio/narration";
+import { azureSpeech } from "../src/lib/audio/providers/azure";
 import { elevenLabs } from "../src/lib/audio/providers/elevenlabs";
 import { withRetry } from "../src/lib/audio/retry";
 import { DEFAULT_SETTINGS, KIND_LABEL, ProviderError, type ModelInfo, type NarrationKind, type NarrationLang, type VoiceInfo } from "../src/lib/audio/types";
@@ -28,7 +30,8 @@ const OUT = opt("out", "audition-samples")!;
 const NAMES = (opt("names", "Dr Joshi,Sharad") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 const LIST_ONLY = args.includes("--list");
 
-const p = elevenLabs();
+const PROVIDER = opt("provider", "elevenlabs")!;
+const p = PROVIDER === "azure" ? azureSpeech() : elevenLabs();
 const KINDS: Record<NarrationLang, NarrationKind[]> = { mr: ["marathi", "marathi_bhavarth"], en: ["english", "english_explanation"] };
 const slug = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "voice";
 
@@ -41,6 +44,7 @@ async function candidates(lang: NarrationLang): Promise<VoiceInfo[]> {
   const explicit = [...all("voice"), ...fromFile].map((v) => v.split(":")).filter(([l]) => l === lang)
     .map(([, voiceId, ...name]): VoiceInfo => ({ provider: "elevenlabs", source: "account", voiceId, name: name.join(":") || voiceId, verifiedLanguages: [] }));
   if (explicit.length) return explicit;
+  if (PROVIDER === "azure") return tryOr(`Azure ${lang} male voices`, () => p.listVoices({ source: "account", lang, gender: "male" }), []);
   const found: VoiceInfo[] = [];
   if (lang === "mr") for (const n of NAMES) found.push(...await tryOr(`search "${n}"`, () => p.listVoices({ source: "library", search: n }), []));
   const lib = await tryOr(`library ${lang} male`, () => p.listVoices({ source: "library", lang, gender: "male", ...(lang === "en" ? { search: "indian" } : {}) }), []);
@@ -57,6 +61,7 @@ async function candidates(lang: NarrationLang): Promise<VoiceInfo[]> {
 }
 
 function pickModel(models: ModelInfo[], lang: NarrationLang): { modelId: string; verified: boolean } {
+  if (PROVIDER === "azure") return { modelId: "neural", verified: true };
   const prefs = lang === "mr" ? ["eleven_v3", "eleven_multilingual_v2", "eleven_flash_v2_5"] : ["eleven_multilingual_v2", "eleven_v3"];
   for (const id of prefs) {
     const m = models.find((x) => x.modelId === id);
@@ -70,9 +75,9 @@ function pickModel(models: ModelInfo[], lang: NarrationLang): { modelId: string;
 type Row = { lang: NarrationLang; voice: VoiceInfo; modelId: string; modelVerified: boolean; kind: NarrationKind; file?: string; error?: string; text: string; chars?: number };
 
 async function main() {
-  if (!process.env.ELEVENLABS_API_KEY) throw new Error("Set ELEVENLABS_API_KEY (any placeholder works if a proxy injects the real key).");
+  if (!p.configured()) throw new Error(`Set ${PROVIDER === "azure" ? "AZURE_SPEECH_KEY" : "ELEVENLABS_API_KEY"} (any placeholder works if a proxy injects the real key).`);
   const models = await tryOr("models", () => p.listModels(), []);
-  const manifestPath = join(OUT, "manifest.json");
+  const manifestPath = join(OUT, `manifest-${PROVIDER}.json`);
   const previous: Record<string, string> = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "utf8")).hashes ?? {} : {};
   const hashes: Record<string, string> = {};
   const rows: Row[] = [];
@@ -88,8 +93,8 @@ async function main() {
       for (const kind of KINDS[lang]) {
         const text = narrationText(REF, kind);
         if (!text) continue;
-        const hash = narrationHash({ text, provider: "elevenlabs", voiceId: voice.voiceId, modelId, settings: DEFAULT_SETTINGS });
-        const file = join(lang, `${slug(voice.name)}__${modelId}__${kind}.mp3`);
+        const hash = narrationHash({ text, provider: PROVIDER, voiceId: voice.voiceId, modelId, settings: DEFAULT_SETTINGS });
+        const file = join(lang, `${PROVIDER}__${slug(voice.name)}__${modelId}__${kind}.mp3`);
         const row: Row = { lang, voice, modelId, modelVerified: verified, kind, text };
         rows.push(row);
         hashes[file] = hash;
@@ -111,8 +116,8 @@ async function main() {
   if (LIST_ONLY) return;
   mkdirSync(OUT, { recursive: true });
   writeFileSync(manifestPath, JSON.stringify({ ref: REF, settings: DEFAULT_SETTINGS, hashes }, null, 1));
-  writeFileSync(join(OUT, "index.html"), page(rows));
-  console.log(`\nCharacters used this run: ${spent}. Open ${join(OUT, "index.html")} to compare.`);
+  writeFileSync(join(OUT, `${PROVIDER}-2.47.html`), page(rows));
+  console.log(`\nCharacters used this run: ${spent}. Open ${join(OUT, `${PROVIDER}-2.47.html`)} to compare.`);
 }
 
 const esc = (s = "") => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
@@ -125,7 +130,7 @@ function page(rows: Row[]) {
     return [...byVoice.values()].map((rs) => {
       const vo = rs[0].voice;
       return `<article><h3>${esc(vo.name)} <small>${esc([vo.gender, vo.age, vo.accent, vo.language].filter(Boolean).join(" · "))}</small></h3>
-<p class="meta">ElevenLabs voice <code>${esc(vo.voiceId)}</code> · model <code>${esc(rs[0].modelId)}</code>${rs[0].modelVerified ? "" : " (Marathi support not confirmed)"}${vo.description ? ` · ${esc(vo.description)}` : ""}</p>
+<p class="meta">${PROVIDER === "azure" ? "Azure" : "ElevenLabs"} voice <code>${esc(vo.voiceId)}</code> · model <code>${esc(rs[0].modelId)}</code>${rs[0].modelVerified ? "" : " (Marathi support not confirmed)"}${vo.description ? ` · ${esc(vo.description)}` : ""}</p>
 ${rs.map((r) => `<div class="row"><span>${KIND_LABEL[r.kind]}</span>${r.file ? `<audio controls preload="none" src="${esc(r.file)}"></audio>` : `<em class="err">${esc(r.error)}</em>`}</div>`).join("\n")}
 </article>`;
     }).join("\n") || "<p>No samples.</p>";

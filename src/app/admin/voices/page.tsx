@@ -14,9 +14,9 @@ import { decideVoice, deleteCandidate, generateSample, updateCandidate } from ".
 export const metadata: Metadata = { title: "Voice audition", robots: { index: false } };
 
 const REF = "2.47";
-const LANGS: { lang: NarrationLang; title: string; wanted: string; presets: string[] }[] = [
-  { lang: "mr", title: "Marathi narration", wanted: "Male · deep, warm, mature · authentic Marathi pronunciation (no Hindi influence) · peaceful devotional delivery", presets: ["Dr Joshi", "Sharad"] },
-  { lang: "en", title: "English narration", wanted: "Male · deep, calm, warm · natural Indian English · audiobook narration, expressive but not theatrical", presets: ["Indian", "Narrator"] },
+const LANGS: { lang: NarrationLang; title: string; wanted: string; presets: Record<string, string[]> }[] = [
+  { lang: "mr", title: "Marathi narration", wanted: "Male · deep, warm, mature · authentic Marathi pronunciation (no Hindi influence) · peaceful devotional delivery", presets: { elevenlabs: ["Dr Joshi", "Sharad"], azure: ["Manohar"] } },
+  { lang: "en", title: "English narration", wanted: "Male · deep, calm, warm · natural Indian English · audiobook narration, expressive but not theatrical", presets: { elevenlabs: ["Indian", "Narrator"], azure: [] } },
 ];
 
 type Profile = {
@@ -49,7 +49,6 @@ async function Voices({ searchParams }: { searchParams: Promise<Record<string, s
   const urlOf = new Map(signed.map((s) => [s.path, s.signedUrl]));
   const publicUrl = (p: string) => db.storage.from("audio").getPublicUrl(p).data.publicUrl;
   const verse = findVerse(REF);
-  const provider = providers.find((p) => p.configured)?.id ?? providers[0].id;
 
   return (
     <>
@@ -64,10 +63,11 @@ async function Voices({ searchParams }: { searchParams: Promise<Record<string, s
         </ol>
         <ul className="mt-3 space-y-1 text-sm">
           {providers.map((p) => (
-            <li key={p.id}><strong>{p.label}</strong>: {p.configured ? "API key configured on the server" : <span className="text-red-800">not configured — set <code>ELEVENLABS_API_KEY</code> in the server environment (never in client code)</span>}</li>
+            <li key={p.id}><strong>{p.label}</strong>: {p.configured ? "API key configured on the server" : <span className="text-red-800">not configured — set <code>{p.id === "azure" ? "AZURE_SPEECH_KEY and AZURE_SPEECH_REGION" : "ELEVENLABS_API_KEY"}</code> in the server environment (never in client code)</span>}</li>
           ))}
         </ul>
         <p className="mt-3 text-xs text-muted">
+          Azure: the free F0 tier includes about 0.5 million neural characters a month; only speed applies (the other sliders are ElevenLabs-only).
           Rights: the ElevenLabs free plan does not allow commercial use of generated audio; a paid plan (Starter or above) includes a commercial licence.
           Check your plan&apos;s current terms before approving a voice. Shared-library voices may carry their owner&apos;s own terms — read them on the voice&apos;s page.
         </p>
@@ -86,7 +86,7 @@ async function Voices({ searchParams }: { searchParams: Promise<Record<string, s
               <summary className="cursor-pointer text-navy">Text read in the samples ({REF})</summary>
               {kinds.map((k) => <p key={k} className="mt-2"><strong>{KIND_LABEL[k]}:</strong> {narrationText(REF, k) ?? "—"}</p>)}
             </details>
-            <VoiceFinder lang={lang} provider={provider} presets={presets} />
+            <VoiceFinder lang={lang} providers={providers} presets={presets} />
             <h3 className="font-serif text-lg text-navy">Candidates ({mine.length})</h3>
             {mine.length === 0 && <p className="text-sm text-muted">No candidates yet. Search above and add some.</p>}
             <div className="grid gap-4 lg:grid-cols-2">
