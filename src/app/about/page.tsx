@@ -51,9 +51,10 @@ export default function AboutPage() {
       <section id="audio" className="space-y-3">
         <h2 className="font-serif text-2xl text-navy">Audio</h2>
         <p>
-          Only recordings by identified reciters with a clear licence are published as recordings. Until such recordings exist, each verse offers
-          “Listen with your device’s voice”: your browser’s built-in text-to-speech reads the Sanskrit, English or Marathi text aloud. It is clearly
-          labelled as a device voice, its quality and pronunciation depend on the voices installed on your device, and it is not a recitation.
+          Sanskrit recitation is published only as a human recording by an identified reciter, with the reciter&apos;s permission.
+          Marathi and English narration may be generated with a premium AI voice that an administrator has auditioned and approved;
+          such recordings are labelled as AI narration, are checked by a reviewer before publication, and are never used for Sanskrit.
+          Until a verse&apos;s audio has been published, the page says that it is being prepared.
         </p>
       </section>
 

@@ -62,8 +62,7 @@ export function VerseReader({ verse, heading = "h1", published = null }: { verse
 
       <div className="mt-6">
         <Suspense fallback={<div className="h-24 rounded-xl border border-sand bg-cream" />}>
-          <AudioPlayer refLabel={verse.ref} title={`${chapter.nameIast}`} tracks={tracks} prevHref={prevHref} nextHref={nextHref}
-            speech={{ sanskrit: verse.sanskrit, marathi: trMr.value, english: trEn.value }} />
+          <AudioPlayer refLabel={verse.ref} title={`${chapter.nameIast}`} tracks={tracks} prevHref={prevHref} nextHref={nextHref} />
         </Suspense>
       </div>
 

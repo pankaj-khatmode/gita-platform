@@ -157,7 +157,7 @@ export async function registerAudio(input: Record<string, string>): Promise<{ ok
     const name = a.storage_path.slice(dir.length + 1);
     const { data: listing } = await db.storage.from("audio").list(dir, { search: name });
     if (!listing?.some((f) => f.name === name)) return { ok: false, message: "The uploaded file was not found in storage." };
-    const row: Record<string, unknown> = { kind: a.kind, storage_path: a.storage_path, artist: a.artist, license: a.license, duration_sec: a.duration_sec ?? null };
+    const row: Record<string, unknown> = { origin: "human", kind: a.kind, storage_path: a.storage_path, artist: a.artist, license: a.license, duration_sec: a.duration_sec ?? null };
     if (a.kind === "chapter") row.chapter = a.chapter;
     else {
       const id = await verseId(db, a.ref);

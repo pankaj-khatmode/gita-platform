@@ -16,7 +16,7 @@ export type VerseCuration = {
   wordMeanings: WordMeaning[];
 };
 
-export type AudioKind = "sanskrit" | "sanskrit_slow" | "marathi" | "english" | "chapter";
+export type AudioKind = "sanskrit" | "sanskrit_slow" | "marathi" | "english" | "marathi_bhavarth" | "english_explanation" | "chapter";
 export type AudioTrack = {
   kind: AudioKind;
   ref: string; // "2.47" or "chapter:2"

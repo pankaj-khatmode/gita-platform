@@ -85,8 +85,8 @@ export function WordMeaningsEditor({ verseRef, verseIast, editionId, initial, ac
 }
 
 /** Uploads directly from the browser to Supabase Storage (the user's session; RLS limits this to editors), then registers it. */
-export function AudioUploader() {
-  const [kind, setKind] = useState<string>("sanskrit");
+export function AudioUploader({ defaultRef = "", defaultKind = "sanskrit" }: { defaultRef?: string; defaultKind?: string } = {}) {
+  const [kind, setKind] = useState<string>(defaultKind);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const submit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -112,7 +112,7 @@ export function AudioUploader() {
     if (up.error) { setBusy(false); setMsg({ ok: false, text: up.error.message }); return; }
     const res = await registerAudio({
       ref: String(fd.get("ref") ?? ""), chapter: String(fd.get("chapter") ?? ""), kind, artist: String(fd.get("artist")),
-      license: String(fd.get("license")), storage_path: path, duration_sec: duration ? String(duration) : "",
+      license: String(fd.get("license")), rights_confirmed: fd.get("rights") === "on" ? "yes" : "", storage_path: path, duration_sec: duration ? String(duration) : "",
     });
     if (!res.ok) await db.storage.from("audio").remove([path]);
     setBusy(false);
@@ -128,11 +128,15 @@ export function AudioUploader() {
       </label>
       {kind === "chapter"
         ? <label className="text-sm font-medium text-navy">Chapter<input name="chapter" type="number" min={1} max={18} required className={input} /></label>
-        : <label className="text-sm font-medium text-navy">Verse (e.g. 2.47)<input name="ref" required pattern="\d{1,2}\.\d{1,2}" className={input} /></label>}
+        : <label className="text-sm font-medium text-navy">Verse (e.g. 2.47)<input name="ref" required pattern="\d{1,2}\.\d{1,2}" defaultValue={defaultRef} className={input} /></label>}
       <label className="text-sm font-medium text-navy">Reciter / narrator<input name="artist" required minLength={2} className={input} /></label>
       <label className="text-sm font-medium text-navy">Licence / permission<input name="license" required minLength={3} placeholder="e.g. CC BY 4.0, or written permission from …" className={input} /></label>
       <label className="text-sm font-medium text-navy sm:col-span-2">Audio file (MP3, M4A, OGG, OPUS, WAV, WEBM; max 25 MB)
         <input name="file" type="file" accept="audio/*" required className={input} />
+      </label>
+      <label className="flex items-start gap-2 text-sm text-navy sm:col-span-2">
+        <input name="rights" type="checkbox" required className="mt-1" />
+        <span>I made this recording or have the reciter&apos;s written permission to publish it on this website. It is not copied from YouTube or any other site.</span>
       </label>
       <div className="flex items-center gap-3 sm:col-span-2">
         <button type="submit" disabled={busy} className="rounded-md bg-navy px-3 py-1.5 text-sm text-cream disabled:opacity-50">{busy ? "Uploading…" : "Upload recording"}</button>

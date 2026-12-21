@@ -4,7 +4,7 @@ import { fold } from "@/lib/fold";
 const DEVANAGARI = /[\u0900-\u097F]/;
 const LATIN = /[A-Za-z]/;
 
-export const AUDIO_KINDS = ["sanskrit", "sanskrit_slow", "marathi", "english", "chapter"] as const;
+export const AUDIO_KINDS = ["sanskrit", "sanskrit_slow", "marathi", "english", "marathi_bhavarth", "english_explanation", "chapter"] as const;
 
 /** Checks the text is in the script expected for the edition's language. */
 export function scriptIssue(body: string, lang: string): string | null {

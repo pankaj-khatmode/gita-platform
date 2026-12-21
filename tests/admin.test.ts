@@ -29,8 +29,9 @@ describe("admin validation", () => {
   });
 
   it("validates audio metadata and files", () => {
-    const base = { kind: "sanskrit", artist: "Reciter", license: "CC BY 4.0", storage_path: "verses/2.47/sanskrit-1700000000000.mp3" };
+    const base = { kind: "sanskrit", artist: "Reciter", license: "CC BY 4.0", storage_path: "verses/2.47/sanskrit-1700000000000.mp3", rights_confirmed: "yes" };
     expect(audioInput.safeParse({ ...base, ref: "2.47" }).success).toBe(true);
+    expect(audioInput.safeParse({ ...base, ref: "2.47", rights_confirmed: "" }).success).toBe(false);
     expect(audioInput.safeParse({ ...base, ref: "2.99" }).success).toBe(false);
     expect(audioInput.safeParse({ ...base, ref: "2.47", license: "" }).success).toBe(false);
     expect(audioInput.safeParse({ ...base, ref: "2.47", storage_path: "../etc/passwd" }).success).toBe(false);

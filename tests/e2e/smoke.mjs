@@ -18,8 +18,8 @@ p.on("pageerror", (e) => errors.push(e.message));
 await p.goto(`${BASE}/chapters/2/47`);
 check("2.47 shows Devanagari", await seen(p.getByText("कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।")));
 check("2.47 shows draft badge", (await p.getByText("Draft · editorial review pending").count()) > 0);
-check("device-voice audio offered", await seen(p.getByRole("button", { name: "Listen" })));
-check("device voice labelled honestly", await seen(p.getByText(/not a human recitation/)));
+check("device voice removed", (await p.getByRole("button", { name: "Listen" }).count()) === 0);
+check("audio shown as in preparation", await seen(p.getByText(/is being prepared/)));
 
 // bookmark + favourite + note persist across reload
 await p.getByRole("button", { name: "Bookmark" }).click();
@@ -108,6 +108,8 @@ check("Arnold footnote resolves", await seen(p.locator("#arnold-fn-2")));
 // admin: without Supabase the dashboard explains setup instead of exposing anything
 await p.goto(`${BASE}/admin`);
 check("admin shows setup gate", await seen(p.getByText("The admin dashboard needs Supabase")));
+await p.goto(`${BASE}/admin/voices`);
+check("voice audition gated", await seen(p.getByText("The admin dashboard needs Supabase")) && (await p.getByText("Add as candidate").count()) === 0);
 await p.goto(`${BASE}/admin/verses?ref=2.47`);
 check("admin editor gated", await seen(p.getByText("The admin dashboard needs Supabase")));
 check("admin editor exposes no form", (await p.locator("textarea").count()) === 0);

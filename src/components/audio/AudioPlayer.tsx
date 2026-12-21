@@ -3,13 +3,14 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import type { AudioKind, AudioTrack } from "@/lib/content/types";
 import { getUserData, userActions } from "@/lib/user-store";
-import { SpeechPlayer } from "./SpeechPlayer";
 
 const KINDS: { kind: AudioKind; en: string; mr: string }[] = [
   { kind: "sanskrit", en: "Sanskrit recitation", mr: "संस्कृत पठण" },
   { kind: "sanskrit_slow", en: "Slow pronunciation", mr: "सावकाश उच्चार" },
   { kind: "marathi", en: "Marathi meaning", mr: "मराठी अर्थ" },
   { kind: "english", en: "English meaning", mr: "इंग्रजी अर्थ" },
+  { kind: "marathi_bhavarth", en: "Marathi bhāvārtha", mr: "मराठी भावार्थ" },
+  { kind: "english_explanation", en: "English explanation", mr: "इंग्रजी स्पष्टीकरण" },
 ];
 const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2];
 
@@ -22,10 +23,9 @@ type Props = {
   prevHref?: string;
   nextHref?: string;
   /** Texts for the device-voice fallback when no recording exists. */
-  speech?: { sanskrit: string[]; marathi?: string; english?: string };
 };
 
-export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref, speech }: Props) {
+export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref }: Props) {
   const router = useRouter();
   const params = useSearchParams();
   const audio = useRef<HTMLAudioElement>(null);
@@ -57,12 +57,10 @@ export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref, speec
   if (!tracks.length) {
     return (
       <section aria-label="Audio" className="rounded-xl border border-sand bg-white/80 p-4 shadow-sm">
-        <p className="mb-3 text-sm text-muted">
-          No human recording of verse {refLabel} has been published yet. You can listen with your device&apos;s voice:
-          <span lang="mr"> या श्लोकाचे ध्वनिमुद्रण अद्याप नाही; तुमच्या उपकरणाच्या आवाजात ऐका.</span>
+        <p className="text-sm text-muted">
+          Audio for verse {refLabel} is being prepared: Sanskrit chanting by a human reciter, and Marathi and English narration.
+          <span lang="mr" className="block"> या श्लोकाचे ध्वनिमुद्रण तयार केले जात आहे.</span>
         </p>
-        {speech ? <SpeechPlayer refLabel={refLabel} texts={speech} prevHref={prevHref} nextHref={nextHref} />
-          : <p className="text-sm text-muted">Audio is not available for this verse.</p>}
       </section>
     );
   }

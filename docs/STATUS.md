@@ -9,7 +9,9 @@ _Last updated: 2026-12-21_
 | Reproducible import with pinned source checksums and documented normalisations | `scripts/import-gita.ts` |
 | Home, chapter library, chapter pages (summaries EN/MR), 700 prerendered verse pages, prev/next across chapters | build + `tests/e2e/smoke.mjs` |
 | Verse page: English + Marathi translation and word-by-word meanings (EN/MR) for all 700 verses — 12 with full original study notes (bhāvārtha, explanation, lesson), 688 AI-assisted drafts written from the Sanskrit, all labelled "review pending" | `scripts/check-drafts.ts` (every verse present; every word checked against its Sanskrit, sandhi-aware), unit + e2e |
-| Device-voice listening (browser text-to-speech) for Sanskrit / English / Marathi on every verse, labelled as a device voice, not a recording | e2e |
+| Voice audition (admin): search ElevenLabs voices (account + shared library), add candidates, generate identical 2.47 samples (Marathi translation + bhāvārtha, English translation + explanation), compare, tune settings, approve/reject with commercial-rights confirmation; human Sanskrit upload with ownership/permission confirmation. Provider layer is swappable (`src/lib/audio/providers`). | `supabase/tests/voice_system_test.sql`, unit tests (mocked provider), build |
+| Command-line audition (`scripts/audition.ts`) writing samples + a comparison page, usable before Supabase is connected | run against ElevenLabs |
+| Browser device voice (Web Speech API) removed at the owner's request | e2e |
 | Base text: 9 documented typo corrections applied on import (e.g. misplaced ि in 26 verses, श्रृ→शृ, ॐ restored in 17.23) | re-import diff, `content/sources.json` |
 | Audio player: Sanskrit / slow / Marathi / English slots, play/pause, seek, time, speed, repeat, continue to next verse, resume position, Media Session (background/lock-screen) controls, availability indicators | checked with a temporary test tone (removed) |
 | Daily verse: IST days, 700-day non-repeating schedule, archive | `tests/lib.test.ts`, e2e |
@@ -32,7 +34,11 @@ _Last updated: 2026-12-21_
 - **Anthropic API key** to turn on AI answers (retrieval-only works now).
 - **Scholarly review of the translations**: the 688 AI-assisted drafts (and the 12 original notes) need a qualified
   Sanskrit/Marathi reviewer. Reviewers can correct and verify them in the admin dashboard once Supabase is connected.
-- **Audio recordings**: licensed recordings from an identified reciter (until then the device voice is offered).
+- **Audio**: (1) approve one Marathi and one English voice in `/admin/voices` (or from the command-line samples);
+  (2) human Sanskrit recordings from a reciter who gives written permission; (3) an ElevenLabs plan with a commercial
+  licence and enough characters (≈ 300k for translations of all 700 verses).
+- **Not built yet (waits for voice approval)**: pilot batch and bulk generation with job tracking, the upgraded
+  devotional player (tabs, volume, chapter listening) and the "AI narration" label on generated tracks.
 - **Illustrations**: commissioned or licensed Krishna–Arjuna artwork (an original SVG placeholder is used).
 
 ## Not verified against a live service

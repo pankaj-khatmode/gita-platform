@@ -131,18 +131,22 @@ describe("daily, editions, quizzes, roles", () => {
 });
 
 describe("registerAudio", () => {
-  const base = { ref: "2.47", kind: "sanskrit", artist: "Reciter", license: "CC BY 4.0", storage_path: "verses/2.47/sanskrit-1700000000000.mp3" };
+  const base = { ref: "2.47", kind: "sanskrit", artist: "Reciter", license: "CC BY 4.0", storage_path: "verses/2.47/sanskrit-1700000000000.mp3", rights_confirmed: "yes" };
   it("requires the uploaded file to exist and a licence", async () => {
     db = fakeDb({ verses: verse(3) }, []); staff();
     expect((await actions.registerAudio(base)).message).toMatch(/not found in storage/);
     expect((await actions.registerAudio({ ...base, license: "" })).ok).toBe(false);
+  });
+  it("requires confirmation of ownership or permission", async () => {
+    db = fakeDb({ verses: verse(3) }, ["sanskrit-1700000000000.mp3"]); staff();
+    expect((await actions.registerAudio({ ...base, rights_confirmed: "" })).message).toMatch(/own this recording/);
   });
   it("registers a draft recording for the verse", async () => {
     db = fakeDb({ verses: verse(3) }, ["sanskrit-1700000000000.mp3"]); staff();
     const r = await actions.registerAudio({ ...base, duration_sec: "12.5" });
     expect(r).toEqual({ ok: true, message: expect.stringMatching(/reviewer/) });
     const ins = op(db.calls.find((c) => c.table === "audio_files"), "insert")![1] as Record<string, unknown>;
-    expect(ins).toMatchObject({ verse_id: 3, kind: "sanskrit", artist: "Reciter", duration_sec: 12.5 });
+    expect(ins).toMatchObject({ origin: "human", verse_id: 3, kind: "sanskrit", artist: "Reciter", duration_sec: 12.5 });
     expect(ins).not.toHaveProperty("status");
   });
 });

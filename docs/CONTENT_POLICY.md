@@ -12,8 +12,11 @@
    and then shows a "Reviewed" badge with the edition's attribution (enforced in `0002_review_workflow.sql`).
 4. **Traditions are not silently mixed.** One edition per translation slot; comparing editions is a future feature.
 5. **Topics are editorial.** Every topic reference carries an IAST `check` substring that tests verify against the text.
-6. **Audio must be real.** `content/audio.json` lists only recordings that exist, with artist and licence. The browser
-   text-to-speech option is always labelled as a device voice and never presented as a recording.
+6. **Audio must be real and permitted.** `content/audio.json` and `audio_files` list only recordings that exist, with
+   artist and licence. Sanskrit is **only** a human recording, uploaded with the uploader's confirmation that they own
+   it or have written permission (never copied from YouTube or other sites); the database rejects AI Sanskrit audio.
+   Marathi/English narration may be AI-generated only with a voice an admin approved in `/admin/voices` after confirming
+   the provider plan grants commercial use. Published recordings can be replaced or deleted only by an admin.
 7. **AI output is interpretation.** The assistant may cite only retrieved verses; the server removes any other citation,
    and the UI always renders the Sanskrit from the database.
 8. **AI-assisted drafts are labelled.** `content/drafts/NN.json` holds English and Marathi translations and word meanings

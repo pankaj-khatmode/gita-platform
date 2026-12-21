@@ -35,6 +35,7 @@ export const audioInput = z.object({
   license: z.string().trim().min(3, "State the licence or permission for this recording"),
   storage_path: z.string().regex(/^(verses\/\d{1,2}\.\d{1,2}|chapters\/\d{1,2})\/[a-z_]+-\d+\.(mp3|m4a|ogg|opus|wav|webm)$/, "Unexpected storage path"),
   duration_sec: z.coerce.number().positive().max(36000).optional(),
+  rights_confirmed: z.literal("yes", { error: "Confirm that you own this recording or have written permission to publish it" }),
 }).superRefine((v, ctx) => {
   if (v.kind === "chapter") {
     if (!v.chapter) ctx.addIssue({ code: "custom", message: "Chapter audio needs a chapter number" });
