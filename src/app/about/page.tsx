@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CURATED_REFS, SOURCES } from "@/lib/content";
+import { AI_DRAFT_REFS, CURATED_REFS, SOURCES } from "@/lib/content";
 import editions from "../../../content/editions.json";
 
 export const metadata: Metadata = { title: "Sources, licences and policies" };
@@ -17,6 +17,11 @@ export default function AboutPage() {
         <p>Transliteration: IAST, generated automatically from the Devanagari with {SOURCES.transliteration.tool}, so it always matches the Sanskrit exactly.</p>
         <p>Orthographic normalisations applied on import: {base.normalizations.join("; ")}.</p>
         <details className="rounded-lg border border-sand bg-white/70 p-3 text-sm">
+          <summary className="cursor-pointer">Typographical corrections to the source ({base.corrections.length})</summary>
+          <p className="mt-2">The source file contains a few typing errors (for example a vowel sign placed before the wrong letter, or a dropped ॐ in 17.23). Each correction is listed here and applied by the import script, which fails if the source changes.</p>
+          <ul className="mt-2 list-disc space-y-1 pl-5">{base.corrections.map((c: string) => <li key={c}>{c}</li>)}</ul>
+        </details>
+        <details className="rounded-lg border border-sand bg-white/70 p-3 text-sm">
           <summary className="cursor-pointer">Pinned source files and checksums</summary>
           <ul className="mt-2 space-y-1 break-all">{Object.entries(base.files).map(([u, f]) => <li key={u}>{u}<br /><code>sha256 {(f as { sha256: string }).sha256}</code></li>)}</ul>
           <p className="mt-2">Imported {base.imported}. {base.notImported}</p>
@@ -28,9 +33,11 @@ export default function AboutPage() {
         <h2 className="font-serif text-2xl text-navy">Translations and explanations</h2>
         <p>
           We do not copy published translations. A translation edition is shown only when it is public domain, licensed, or original to this
-          platform, and its status is always visible. Currently {CURATED_REFS.length} verses carry original draft study notes (Marathi and English
-          translation, bhāvārtha, explanation, word meanings) marked “editorial review pending”. For other verses the page shows the verified Sanskrit
-          and says plainly that a translation is not yet available. Every chapter can also be read in full in Sir Edwin Arnold&apos;s
+          platform, and its status is always visible. {CURATED_REFS.length} verses carry original study notes written for this platform (Marathi and English
+          translation, bhāvārtha, explanation, word meanings), marked “editorial review pending”. The other {AI_DRAFT_REFS.length} verses have
+          English and Marathi translations and word-by-word meanings drafted with AI assistance directly from the Sanskrit shown on the page, labelled
+          “AI-assisted draft · review pending”. Every word in those word lists is checked automatically against the Sanskrit of its verse, but the
+          drafts have not yet been reviewed by a scholar: please treat them as a study aid and consult a traditional commentary for anything that matters. Every chapter can also be read in full in Sir Edwin Arnold&apos;s
           public-domain poetic translation <em>The Song Celestial</em> (1885, from Project Gutenberg eBook #2388); because it is a free verse
           rendering, it is shown per chapter and never attached to an individual shloka. Translations added through the editorial dashboard
           appear only after a second person has reviewed them, with the edition and licence named on the page.
@@ -43,7 +50,11 @@ export default function AboutPage() {
 
       <section id="audio" className="space-y-3">
         <h2 className="font-serif text-2xl text-navy">Audio</h2>
-        <p>Only recordings by identified reciters with a clear licence are published. Where none exists, the page says so — we never generate or simulate a recitation.</p>
+        <p>
+          Only recordings by identified reciters with a clear licence are published as recordings. Until such recordings exist, each verse offers
+          “Listen with your device’s voice”: your browser’s built-in text-to-speech reads the Sanskrit, English or Marathi text aloud. It is clearly
+          labelled as a device voice, its quality and pronunciation depend on the voices installed on your device, and it is not a recitation.
+        </p>
       </section>
 
       <section id="ai" className="space-y-3">

@@ -108,8 +108,8 @@ kiṃ no rājyena govinda kiṃ bhogairjīvitena vā||', 'gita-gita', '1.32'),
 त इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च॥', 'yeṣāmarthe kāṅkṣitaṃ no rājyaṃ bhogāḥ sukhāni ca|
 ta ime''vasthitā yuddhe prāṇāṃstyaktvā dhanāni ca||', 'gita-gita', '1.33'),
   (1, 34, false, 'Arjuna', 'अर्जुन उवाच', 'आचार्याः पितरः पुत्रास्तथैव च पितामहाः।
-मातुलाः श्चशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा॥', 'ācāryāḥ pitaraḥ putrāstathaiva ca pitāmahāḥ|
-mātulāḥ ścaśurāḥ pautrāḥ śyālāḥ sambandhinastathā||', 'gita-gita', '1.34'),
+मातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा॥', 'ācāryāḥ pitaraḥ putrāstathaiva ca pitāmahāḥ|
+mātulāḥ śvaśurāḥ pautrāḥ śyālāḥ sambandhinastathā||', 'gita-gita', '1.34'),
   (1, 35, false, 'Arjuna', 'अर्जुन उवाच', 'एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन।
 अपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते॥', 'etānna hantumicchāmi ghnato''pi madhusūdana|
 api trailokyarājyasya hetoḥ kiṃ nu mahīkṛte||', 'gita-gita', '1.35'),
@@ -173,8 +173,8 @@ hatvārthakāmāṃstu gurūnihaiva bhuñjīya bhogān rudhirapradigdhān||', 'g
 यानेव हत्वा न जिजीविषाम स्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः॥', 'na caitadvidmaḥ kataranno garīyo yadvā jayema yadi vā no jayeyuḥ|
 yāneva hatvā na jijīviṣāma ste''vasthitāḥ pramukhe dhārtarāṣṭrāḥ||', 'gita-gita', '2.6'),
   (2, 7, false, 'Arjuna', 'अर्जुन उवाच', 'कार्पण्यदोषोपहतस्वभावः पृच्छामि त्वां धर्मसंमूढचेताः।
-यच्छ्रेयः स्यान्निश्िचतं ब्रूहि तन्मे शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्॥', 'kārpaṇyadoṣopahatasvabhāvaḥ pṛcchāmi tvāṃ dharmasaṃmūḍhacetāḥ|
-yacchreyaḥ syānniśicataṃ brūhi tanme śiṣyaste''haṃ śādhi māṃ tvāṃ prapannam||', 'gita-gita', '2.7'),
+यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम्॥', 'kārpaṇyadoṣopahatasvabhāvaḥ pṛcchāmi tvāṃ dharmasaṃmūḍhacetāḥ|
+yacchreyaḥ syānniścitaṃ brūhi tanme śiṣyaste''haṃ śādhi māṃ tvāṃ prapannam||', 'gita-gita', '2.7'),
   (2, 8, false, 'Arjuna', 'अर्जुन उवाच', 'न हि प्रपश्यामि ममापनुद्या द्यच्छोकमुच्छोषणमिन्द्रियाणाम्।
 अवाप्य भूमावसपत्नमृद्धम् राज्यं सुराणामपि चाधिपत्यम्॥', 'na hi prapaśyāmi mamāpanudyā dyacchokamucchoṣaṇamindriyāṇām|
 avāpya bhūmāvasapatnamṛddham rājyaṃ surāṇāmapi cādhipatyam||', 'gita-gita', '2.8'),
@@ -239,8 +239,8 @@ tasmādaparihārye''rthe na tvaṃ śocitumarhasi||', 'gita-gita', '2.27'),
 अव्यक्तनिधनान्येव तत्र का परिदेवना॥', 'avyaktādīni bhūtāni vyaktamadhyāni bhārata|
 avyaktanidhanānyeva tatra kā paridevanā||', 'gita-gita', '2.28'),
   (2, 29, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'आश्चर्यवत्पश्यति कश्चिदेन माश्चर्यवद्वदति तथैव चान्यः।
-आश्चर्यवच्चैनमन्यः श्रृणोति श्रुत्वाप्येनं वेद न चैव कश्चित्॥', 'āścaryavatpaśyati kaścidena māścaryavadvadati tathaiva cānyaḥ|
-āścaryavaccainamanyaḥ śrṛṇoti śrutvāpyenaṃ veda na caiva kaścit||', 'gita-gita', '2.29'),
+आश्चर्यवच्चैनमन्यः शृणोति श्रुत्वाप्येनं वेद न चैव कश्चित्॥', 'āścaryavatpaśyati kaścidena māścaryavadvadati tathaiva cānyaḥ|
+āścaryavaccainamanyaḥ śṛṇoti śrutvāpyenaṃ veda na caiva kaścit||', 'gita-gita', '2.29'),
   (2, 30, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'देही नित्यमवध्योऽयं देहे सर्वस्य भारत।
 तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि॥', 'dehī nityamavadhyo''yaṃ dehe sarvasya bhārata|
 tasmātsarvāṇi bhūtāni na tvaṃ śocitumarhasi||', 'gita-gita', '2.30'),
@@ -268,8 +268,8 @@ tasmāduttiṣṭha kaunteya yuddhāya kṛtaniścayaḥ||', 'gita-gita', '2.37'
   (2, 38, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ।
 ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि॥', 'sukhaduḥkhe same kṛtvā lābhālābhau jayājayau|
 tato yuddhāya yujyasva naivaṃ pāpamavāpsyasi||', 'gita-gita', '2.38'),
-  (2, 39, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां श्रृणु।
-बुद्ध्यायुक्तो यया पार्थ कर्मबन्धं प्रहास्यसि॥', 'eṣā te''bhihitā sāṃkhye buddhiryoge tvimāṃ śrṛṇu|
+  (2, 39, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां शृणु।
+बुद्ध्यायुक्तो यया पार्थ कर्मबन्धं प्रहास्यसि॥', 'eṣā te''bhihitā sāṃkhye buddhiryoge tvimāṃ śṛṇu|
 buddhyāyukto yayā pārtha karmabandhaṃ prahāsyasi||', 'gita-gita', '2.39'),
   (2, 40, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते।
 स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात्॥', 'nehābhikramanāśo''sti pratyavāyo na vidyate|
@@ -379,16 +379,16 @@ insert into public.verses (chapter, verse, is_supplementary, speaker_en, speaker
 तत्किं कर्मणि घोरे मां नियोजयसि केशव॥', 'jyāyasī cetkarmaṇaste matā buddhirjanārdana|
 tatkiṃ karmaṇi ghore māṃ niyojayasi keśava||', 'gita-gita', '3.1'),
   (3, 2, false, 'Arjuna', 'अर्जुन उवाच', 'व्यामिश्रेणेव वाक्येन बुद्धिं मोहयसीव मे।
-तदेकं वद निश्िचत्य येन श्रेयोऽहमाप्नुयाम्॥', 'vyāmiśreṇeva vākyena buddhiṃ mohayasīva me|
-tadekaṃ vada niśicatya yena śreyo''hamāpnuyām||', 'gita-gita', '3.2'),
+तदेकं वद निश्चित्य येन श्रेयोऽहमाप्नुयाम्॥', 'vyāmiśreṇeva vākyena buddhiṃ mohayasīva me|
+tadekaṃ vada niścitya yena śreyo''hamāpnuyām||', 'gita-gita', '3.2'),
   (3, 3, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'लोकेऽस्मिन्द्विविधा निष्ठा पुरा प्रोक्ता मयानघ।
 ज्ञानयोगेन सांख्यानां कर्मयोगेन योगिनाम्॥', 'loke''smindvividhā niṣṭhā purā proktā mayānagha|
 jñānayogena sāṃkhyānāṃ karmayogena yoginām||', 'gita-gita', '3.3'),
   (3, 4, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न कर्मणामनारम्भान्नैष्कर्म्यं पुरुषोऽश्नुते।
 न च संन्यसनादेव सिद्धिं समधिगच्छति॥', 'na karmaṇāmanārambhānnaiṣkarmyaṃ puruṣo''śnute|
 na ca saṃnyasanādeva siddhiṃ samadhigacchati||', 'gita-gita', '3.4'),
-  (3, 5, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न हि कश्िचत्क्षणमपि जातु तिष्ठत्यकर्मकृत्।
-कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः॥', 'na hi kaśicatkṣaṇamapi jātu tiṣṭhatyakarmakṛt|
+  (3, 5, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न हि कश्चित्क्षणमपि जातु तिष्ठत्यकर्मकृत्।
+कार्यते ह्यवशः कर्म सर्वः प्रकृतिजैर्गुणैः॥', 'na hi kaścitkṣaṇamapi jātu tiṣṭhatyakarmakṛt|
 kāryate hyavaśaḥ karma sarvaḥ prakṛtijairguṇaiḥ||', 'gita-gita', '3.5'),
   (3, 6, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'कर्मेन्द्रियाणि संयम्य य आस्ते मनसा स्मरन्।
 इन्द्रियार्थान्विमूढात्मा मिथ्याचारः स उच्यते॥', 'karmendriyāṇi saṃyamya ya āste manasā smaran|
@@ -427,8 +427,8 @@ aghāyurindriyārāmo moghaṃ pārtha sa jīvati||', 'gita-gita', '3.16'),
 आत्मन्येव च सन्तुष्टस्तस्य कार्यं न विद्यते॥', 'yastvātmaratireva syādātmatṛptaśca mānavaḥ|
 ātmanyeva ca santuṣṭastasya kāryaṃ na vidyate||', 'gita-gita', '3.17'),
   (3, 18, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'नैव तस्य कृतेनार्थो नाकृतेनेह कश्चन।
-न चास्य सर्वभूतेषु कश्िचदर्थव्यपाश्रयः॥', 'naiva tasya kṛtenārtho nākṛteneha kaścana|
-na cāsya sarvabhūteṣu kaśicadarthavyapāśrayaḥ||', 'gita-gita', '3.18'),
+न चास्य सर्वभूतेषु कश्चिदर्थव्यपाश्रयः॥', 'naiva tasya kṛtenārtho nākṛteneha kaścana|
+na cāsya sarvabhūteṣu kaścidarthavyapāśrayaḥ||', 'gita-gita', '3.18'),
   (3, 19, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तस्मादसक्तः सततं कार्यं कर्म समाचर।
 असक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥', 'tasmādasaktaḥ satataṃ kāryaṃ karma samācara|
 asakto hyācarankarma paramāpnoti pūruṣaḥ||', 'gita-gita', '3.19'),
@@ -448,8 +448,8 @@ mama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ||', 'gita-gita', '3.23'
 सङ्करस्य च कर्ता स्यामुपहन्यामिमाः प्रजाः॥', 'utsīdeyurime lokā na kuryāṃ karma cedaham|
 saṅkarasya ca kartā syāmupahanyāmimāḥ prajāḥ||', 'gita-gita', '3.24'),
   (3, 25, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सक्ताः कर्मण्यविद्वांसो यथा कुर्वन्ति भारत।
-कुर्याद्विद्वांस्तथासक्तश्िचकीर्षुर्लोकसंग्रहम्॥', 'saktāḥ karmaṇyavidvāṃso yathā kurvanti bhārata|
-kuryādvidvāṃstathāsaktaśicakīrṣurlokasaṃgraham||', 'gita-gita', '3.25'),
+कुर्याद्विद्वांस्तथासक्तश्चिकीर्षुर्लोकसंग्रहम्॥', 'saktāḥ karmaṇyavidvāṃso yathā kurvanti bhārata|
+kuryādvidvāṃstathāsaktaścikīrṣurlokasaṃgraham||', 'gita-gita', '3.25'),
   (3, 26, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न बुद्धिभेदं जनयेदज्ञानां कर्मसङ्गिनाम्।
 जोषयेत्सर्वकर्माणि विद्वान् युक्तः समाचरन्॥', 'na buddhibhedaṃ janayedajñānāṃ karmasaṅginām|
 joṣayetsarvakarmāṇi vidvān yuktaḥ samācaran||', 'gita-gita', '3.26'),
@@ -624,7 +624,7 @@ jñānāgniḥ sarvakarmāṇi bhasmasātkurute tathā||', 'gita-gita', '4.37'),
 तत्स्वयं योगसंसिद्धः कालेनात्मनि विन्दति॥', 'na hi jñānena sadṛśaṃ pavitramiha vidyate|
 tatsvayaṃ yogasaṃsiddhaḥ kālenātmani vindati||', 'gita-gita', '4.38'),
   (4, 39, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'श्रद्धावाँल्लभते ज्ञानं तत्परः संयतेन्द्रियः।
-ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति॥', 'śraddhāvā~llabhate jñānaṃ tatparaḥ saṃyatendriyaḥ|
+ज्ञानं लब्ध्वा परां शान्तिमचिरेणाधिगच्छति॥', 'śraddhāvām̐llabhate jñānaṃ tatparaḥ saṃyatendriyaḥ|
 jñānaṃ labdhvā parāṃ śāntimacireṇādhigacchati||', 'gita-gita', '4.39'),
   (4, 40, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अज्ञश्चाश्रद्दधानश्च संशयात्मा विनश्यति।
 नायं लोकोऽस्ति न परो न सुखं संशयात्मनः॥', 'ajñaścāśraddadhānaśca saṃśayātmā vinaśyati|
@@ -641,8 +641,8 @@ insert into public.chapters (number, name_sanskrit, name_iast, title_english, ti
   on conflict (number) do update set name_sanskrit = excluded.name_sanskrit, name_iast = excluded.name_iast, verse_count = excluded.verse_count;
 insert into public.verses (chapter, verse, is_supplementary, speaker_en, speaker_sa, sanskrit, iast, source_id, source_ref) values
   (5, 1, false, 'Arjuna', 'अर्जुन उवाच', 'संन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि।
-यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्िचतम्॥', 'saṃnyāsaṃ karmaṇāṃ kṛṣṇa punaryogaṃ ca śaṃsasi|
-yacchreya etayorekaṃ tanme brūhi suniśicatam||', 'gita-gita', '5.1'),
+यच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम्॥', 'saṃnyāsaṃ karmaṇāṃ kṛṣṇa punaryogaṃ ca śaṃsasi|
+yacchreya etayorekaṃ tanme brūhi suniścitam||', 'gita-gita', '5.1'),
   (5, 2, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'संन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ।
 तयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते॥', 'saṃnyāsaḥ karmayogaśca niḥśreyasakarāvubhau|
 tayostu karmasaṃnyāsātkarmayogo viśiṣyate||', 'gita-gita', '5.2'),
@@ -662,8 +662,8 @@ yogayukto munirbrahma nacireṇādhigacchati||', 'gita-gita', '5.6'),
 सर्वभूतात्मभूतात्मा कुर्वन्नपि न लिप्यते॥', 'yogayukto viśuddhātmā vijitātmā jitendriyaḥ|
 sarvabhūtātmabhūtātmā kurvannapi na lipyate||', 'gita-gita', '5.7'),
   (5, 8, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'नैव किंचित्करोमीति युक्तो मन्येत तत्त्ववित्।
-पश्यन् श्रृणवन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपन् श्वसन्॥', 'naiva kiṃcitkaromīti yukto manyeta tattvavit|
-paśyan śrṛṇavanspṛśañjighrannaśnangacchansvapan śvasan||', 'gita-gita', '5.8'),
+पश्यन् शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपन् श्वसन्॥', 'naiva kiṃcitkaromīti yukto manyeta tattvavit|
+paśyan śṛṇvanspṛśañjighrannaśnangacchansvapan śvasan||', 'gita-gita', '5.8'),
   (5, 9, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि।
 इन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन्॥', 'pralapanvisṛjangṛhṇannunmiṣannimiṣannapi|
 indriyāṇīndriyārtheṣu vartanta iti dhārayan||', 'gita-gita', '5.9'),
@@ -850,8 +850,8 @@ apratiṣṭho mahābāho vimūḍho brahmaṇaḥ pathi||', 'gita-gita', '6.38'
 त्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते॥', 'etanme saṃśayaṃ kṛṣṇa chettumarhasyaśeṣataḥ|
 tvadanyaḥ saṃśayasyāsya chettā na hyupapadyate||', 'gita-gita', '6.39'),
   (6, 40, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते।
-नहि कल्याणकृत्कश्िचद्दुर्गतिं तात गच्छति॥', 'pārtha naiveha nāmutra vināśastasya vidyate|
-nahi kalyāṇakṛtkaśicaddurgatiṃ tāta gacchati||', 'gita-gita', '6.40'),
+नहि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति॥', 'pārtha naiveha nāmutra vināśastasya vidyate|
+nahi kalyāṇakṛtkaściddurgatiṃ tāta gacchati||', 'gita-gita', '6.40'),
   (6, 41, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः।
 शुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते॥', 'prāpya puṇyakṛtāṃ lokānuṣitvā śāśvatīḥ samāḥ|
 śucīnāṃ śrīmatāṃ gehe yogabhraṣṭo''bhijāyate||', 'gita-gita', '6.41'),
@@ -884,9 +884,9 @@ asaṃśayaṃ samagraṃ māṃ yathā jñāsyasi tacchṛṇu||', 'gita-gita',
   (7, 2, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ज्ञानं तेऽहं सविज्ञानमिदं वक्ष्याम्यशेषतः।
 यज्ज्ञात्वा नेह भूयोऽन्यज्ज्ञातव्यमवशिष्यते॥', 'jñānaṃ te''haṃ savijñānamidaṃ vakṣyāmyaśeṣataḥ|
 yajjñātvā neha bhūyo''nyajjñātavyamavaśiṣyate||', 'gita-gita', '7.2'),
-  (7, 3, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मनुष्याणां सहस्रेषु कश्िचद्यतति सिद्धये।
-यततामपि सिद्धानां कश्िचन्मां वेत्ति तत्त्वतः॥', 'manuṣyāṇāṃ sahasreṣu kaśicadyatati siddhaye|
-yatatāmapi siddhānāṃ kaśicanmāṃ vetti tattvataḥ||', 'gita-gita', '7.3'),
+  (7, 3, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मनुष्याणां सहस्रेषु कश्चिद्यतति सिद्धये।
+यततामपि सिद्धानां कश्चिन्मां वेत्ति तत्त्वतः॥', 'manuṣyāṇāṃ sahasreṣu kaścidyatati siddhaye|
+yatatāmapi siddhānāṃ kaścinmāṃ vetti tattvataḥ||', 'gita-gita', '7.3'),
   (7, 4, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च।
 अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा॥', 'bhūmirāpo''nalo vāyuḥ khaṃ mano buddhireva ca|
 ahaṅkāra itīyaṃ me bhinnā prakṛtiraṣṭadhā||', 'gita-gita', '7.4'),
@@ -926,8 +926,8 @@ māyayāpahṛtajñānā āsuraṃ bhāvamāśritāḥ||', 'gita-gita', '7.15'),
   (7, 16, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'चतुर्विधा भजन्ते मां जनाः सुकृतिनोऽर्जुन।
 आर्तो जिज्ञासुरर्थार्थी ज्ञानी च भरतर्षभ॥', 'caturvidhā bhajante māṃ janāḥ sukṛtino''rjuna|
 ārto jijñāsurarthārthī jñānī ca bharatarṣabha||', 'gita-gita', '7.16'),
-  (7, 17, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तेषां ज्ञानी नित्ययुक्त एकभक्ितर्विशिष्यते।
-प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः॥', 'teṣāṃ jñānī nityayukta ekabhakitarviśiṣyate|
+  (7, 17, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तेषां ज्ञानी नित्ययुक्त एकभक्तिर्विशिष्यते।
+प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः॥', 'teṣāṃ jñānī nityayukta ekabhaktirviśiṣyate|
 priyo hi jñānino''tyarthamahaṃ sa ca mama priyaḥ||', 'gita-gita', '7.17'),
   (7, 18, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'उदाराः सर्व एवैते ज्ञानी त्वात्मैव मे मतम्।
 आस्थितः स हि युक्तात्मा मामेवानुत्तमां गतिम्॥', 'udārāḥ sarva evaite jñānī tvātmaiva me matam|
@@ -947,8 +947,8 @@ labhate ca tataḥ kāmānmayaiva vihitān hi tān||', 'gita-gita', '7.22'),
   (7, 23, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अन्तवत्तु फलं तेषां तद्भवत्यल्पमेधसाम्।
 देवान्देवयजो यान्ति मद्भक्ता यान्ति मामपि॥', 'antavattu phalaṃ teṣāṃ tadbhavatyalpamedhasām|
 devāndevayajo yānti madbhaktā yānti māmapi||', 'gita-gita', '7.23'),
-  (7, 24, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अव्यक्तं व्यक्ितमापन्नं मन्यन्ते मामबुद्धयः।
-परं भावमजानन्तो ममाव्ययमनुत्तमम्॥', 'avyaktaṃ vyakitamāpannaṃ manyante māmabuddhayaḥ|
+  (7, 24, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अव्यक्तं व्यक्तिमापन्नं मन्यन्ते मामबुद्धयः।
+परं भावमजानन्तो ममाव्ययमनुत्तमम्॥', 'avyaktaṃ vyaktimāpannaṃ manyante māmabuddhayaḥ|
 paraṃ bhāvamajānanto mamāvyayamanuttamam||', 'gita-gita', '7.24'),
   (7, 25, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'नाहं प्रकाशः सर्वस्य योगमायासमावृतः।
 मूढोऽयं नाभिजानाति लोको मामजमव्ययम्॥', 'nāhaṃ prakāśaḥ sarvasya yogamāyāsamāvṛtaḥ|
@@ -1123,8 +1123,8 @@ amṛtaṃ caiva mṛtyuśca sadasaccāhamarjuna||', 'gita-gita', '9.19'),
 ते पुण्यमासाद्य सुरेन्द्रलोक मश्नन्ति दिव्यान्दिवि देवभोगान्॥', 'traividyā māṃ somapāḥ pūtapāpā yajñairiṣṭvā svargatiṃ prārthayante|
 te puṇyamāsādya surendraloka maśnanti divyāndivi devabhogān||', 'gita-gita', '9.20'),
   (9, 21, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ते तं भुक्त्वा स्वर्गलोकं विशालं क्षीणे पुण्ये मर्त्यलोकं विशन्ति।
-एव त्रयीधर्ममनुप्रपन्ना गतागतं कामकामा लभन्ते॥', 'te taṃ bhuktvā svargalokaṃ viśālaṃ kṣīṇe puṇye martyalokaṃ viśanti|
-eva trayīdharmamanuprapannā gatāgataṃ kāmakāmā labhante||', 'gita-gita', '9.21'),
+एवं त्रयीधर्ममनुप्रपन्ना गतागतं कामकामा लभन्ते॥', 'te taṃ bhuktvā svargalokaṃ viśālaṃ kṣīṇe puṇye martyalokaṃ viśanti|
+evaṃ trayīdharmamanuprapannā gatāgataṃ kāmakāmā labhante||', 'gita-gita', '9.21'),
   (9, 22, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।
 तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥', 'ananyāścintayanto māṃ ye janāḥ paryupāsate|
 teṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmyaham||', 'gita-gita', '9.22'),
@@ -1169,8 +1169,8 @@ insert into public.chapters (number, name_sanskrit, name_iast, title_english, ti
   (10, 'विभूतियोग', 'vibhūtiyoga', 'The Yoga of Divine Manifestations', 'दिव्य विभूतींचा योग', 'Kṛṣṇa describes himself as the source of all, and at Arjuna''s request names his foremost manifestations (vibhūti) among gods, sages, rivers, mountains and more, concluding that the whole universe rests in a fraction of him.', 'श्रीकृष्ण स्वतःला सर्वांचे उगमस्थान म्हणून वर्णन करतात आणि अर्जुनाच्या विनंतीवरून देव, ऋषी, नद्या, पर्वत इत्यादींतील आपल्या प्रमुख विभूती सांगतात. संपूर्ण विश्व त्यांच्या एका अंशात स्थित आहे, असा समारोप होतो.', 42)
   on conflict (number) do update set name_sanskrit = excluded.name_sanskrit, name_iast = excluded.name_iast, verse_count = excluded.verse_count;
 insert into public.verses (chapter, verse, is_supplementary, speaker_en, speaker_sa, sanskrit, iast, source_id, source_ref) values
-  (10, 1, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'भूय एव महाबाहो श्रृणु मे परमं वचः।
-यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया॥', 'bhūya eva mahābāho śrṛṇu me paramaṃ vacaḥ|
+  (10, 1, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'भूय एव महाबाहो शृणु मे परमं वचः।
+यत्तेऽहं प्रीयमाणाय वक्ष्यामि हितकाम्यया॥', 'bhūya eva mahābāho śṛṇu me paramaṃ vacaḥ|
 yatte''haṃ prīyamāṇāya vakṣyāmi hitakāmyayā||', 'gita-gita', '10.1'),
   (10, 2, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न मे विदुः सुरगणाः प्रभवं न महर्षयः।
 अहमादिर्हि देवानां महर्षीणां च सर्वशः॥', 'na me viduḥ suragaṇāḥ prabhavaṃ na maharṣayaḥ|
@@ -1209,8 +1209,8 @@ puruṣaṃ śāśvataṃ divyamādidevamajaṃ vibhum||', 'gita-gita', '10.12')
 असितो देवलो व्यासः स्वयं चैव ब्रवीषि मे॥', 'āhustvāmṛṣayaḥ sarve devarṣirnāradastathā|
 asito devalo vyāsaḥ svayaṃ caiva bravīṣi me||', 'gita-gita', '10.13'),
   (10, 14, false, 'Arjuna', 'अर्जुन उवाच', 'सर्वमेतदृतं मन्ये यन्मां वदसि केशव।
-न हि ते भगवन् व्यक्ितं विदुर्देवा न दानवाः॥', 'sarvametadṛtaṃ manye yanmāṃ vadasi keśava|
-na hi te bhagavan vyakitaṃ vidurdevā na dānavāḥ||', 'gita-gita', '10.14'),
+न हि ते भगवन् व्यक्तिं विदुर्देवा न दानवाः॥', 'sarvametadṛtaṃ manye yanmāṃ vadasi keśava|
+na hi te bhagavan vyaktiṃ vidurdevā na dānavāḥ||', 'gita-gita', '10.14'),
   (10, 15, false, 'Arjuna', 'अर्जुन उवाच', 'स्वयमेवात्मनाऽत्मानं वेत्थ त्वं पुरुषोत्तम।
 भूतभावन भूतेश देवदेव जगत्पते॥', 'svayamevātmanā''tmānaṃ vettha tvaṃ puruṣottama|
 bhūtabhāvana bhūteśa devadeva jagatpate||', 'gita-gita', '10.15'),
@@ -1221,8 +1221,8 @@ yābhirvibhūtibhirlokānimāṃstvaṃ vyāpya tiṣṭhasi||', 'gita-gita', '1
 केषु केषु च भावेषु चिन्त्योऽसि भगवन्मया॥', 'kathaṃ vidyāmahaṃ yogiṃstvāṃ sadā paricintayan|
 keṣu keṣu ca bhāveṣu cintyo''si bhagavanmayā||', 'gita-gita', '10.17'),
   (10, 18, false, 'Arjuna', 'अर्जुन उवाच', 'विस्तरेणात्मनो योगं विभूतिं च जनार्दन।
-भूयः कथय तृप्तिर्हि श्रृण्वतो नास्ति मेऽमृतम्॥', 'vistareṇātmano yogaṃ vibhūtiṃ ca janārdana|
-bhūyaḥ kathaya tṛptirhi śrṛṇvato nāsti me''mṛtam||', 'gita-gita', '10.18'),
+भूयः कथय तृप्तिर्हि शृण्वतो नास्ति मेऽमृतम्॥', 'vistareṇātmano yogaṃ vibhūtiṃ ca janārdana|
+bhūyaḥ kathaya tṛptirhi śṛṇvato nāsti me''mṛtam||', 'gita-gita', '10.18'),
   (10, 19, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'हन्त ते कथयिष्यामि दिव्या ह्यात्मविभूतयः।
 प्राधान्यतः कुरुश्रेष्ठ नास्त्यन्तो विस्तरस्य मे॥', 'hanta te kathayiṣyāmi divyā hyātmavibhūtayaḥ|
 prādhānyataḥ kuruśreṣṭha nāstyanto vistarasya me||', 'gita-gita', '10.19'),
@@ -1315,8 +1315,8 @@ yogeśvara tato me tvaṃ darśayā''tmānamavyayam||', 'gita-gita', '11.4'),
   (11, 5, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'पश्य मे पार्थ रूपाणि शतशोऽथ सहस्रशः।
 नानाविधानि दिव्यानि नानावर्णाकृतीनि च॥', 'paśya me pārtha rūpāṇi śataśo''tha sahasraśaḥ|
 nānāvidhāni divyāni nānāvarṇākṛtīni ca||', 'gita-gita', '11.5'),
-  (11, 6, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'पश्यादित्यान्वसून्रुद्रानश्िवनौ मरुतस्तथा।
-बहून्यदृष्टपूर्वाणि पश्याऽश्चर्याणि भारत॥', 'paśyādityānvasūnrudrānaśivanau marutastathā|
+  (11, 6, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'पश्यादित्यान्वसून्रुद्रानश्विनौ मरुतस्तथा।
+बहून्यदृष्टपूर्वाणि पश्याऽश्चर्याणि भारत॥', 'paśyādityānvasūnrudrānaśvinau marutastathā|
 bahūnyadṛṣṭapūrvāṇi paśyā''ścaryāṇi bhārata||', 'gita-gita', '11.6'),
   (11, 7, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'इहैकस्थं जगत्कृत्स्नं पश्याद्य सचराचरम्।
 मम देहे गुडाकेश यच्चान्यद्द्रष्टुमिच्छसि॥', 'ihaikasthaṃ jagatkṛtsnaṃ paśyādya sacarācaram|
@@ -1363,8 +1363,8 @@ dṛṣṭvā''dbhutaṃ rūpamugraṃ tavedaṃ lokatrayaṃ pravyathitaṃ mah
   (11, 21, false, 'Arjuna', 'अर्जुन उवाच', 'अमी हि त्वां सुरसङ्घाः विशन्ति केचिद्भीताः प्राञ्जलयो गृणन्ति।
 स्वस्तीत्युक्त्वा महर्षिसिद्धसङ्घाः स्तुवन्ति त्वां स्तुतिभिः पुष्कलाभिः॥', 'amī hi tvāṃ surasaṅghāḥ viśanti kecidbhītāḥ prāñjalayo gṛṇanti|
 svastītyuktvā maharṣisiddhasaṅghāḥ stuvanti tvāṃ stutibhiḥ puṣkalābhiḥ||', 'gita-gita', '11.21'),
-  (11, 22, false, 'Arjuna', 'अर्जुन उवाच', 'रुद्रादित्या वसवो ये च साध्या विश्वेऽश्िवनौ मरुतश्चोष्मपाश्च।
-गन्धर्वयक्षासुरसिद्धसङ्घा वीक्षन्ते त्वां विस्मिताश्चैव सर्वे॥', 'rudrādityā vasavo ye ca sādhyā viśve''śivanau marutaścoṣmapāśca|
+  (11, 22, false, 'Arjuna', 'अर्जुन उवाच', 'रुद्रादित्या वसवो ये च साध्या विश्वेऽश्विनौ मरुतश्चोष्मपाश्च।
+गन्धर्वयक्षासुरसिद्धसङ्घा वीक्षन्ते त्वां विस्मिताश्चैव सर्वे॥', 'rudrādityā vasavo ye ca sādhyā viśve''śvinau marutaścoṣmapāśca|
 gandharvayakṣāsurasiddhasaṅghā vīkṣante tvāṃ vismitāścaiva sarve||', 'gita-gita', '11.22'),
   (11, 23, false, 'Arjuna', 'अर्जुन उवाच', 'रूपं महत्ते बहुवक्त्रनेत्रं महाबाहो बहुबाहूरुपादम्।
 बहूदरं बहुदंष्ट्राकरालं दृष्ट्वा लोकाः प्रव्यथितास्तथाऽहम्॥', 'rūpaṃ mahatte bahuvaktranetraṃ mahābāho bahubāhūrupādam|
@@ -1460,8 +1460,8 @@ devā apyasya rūpasya nityaṃ darśanakāṅkṣiṇaḥ||', 'gita-gita', '11.
 शक्य एवंविधो द्रष्टुं दृष्टवानसि मां यथा॥', 'nāhaṃ vedairna tapasā na dānena na cejyayā|
 śakya evaṃvidho draṣṭuṃ dṛṣṭavānasi māṃ yathā||', 'gita-gita', '11.53'),
   (11, 54, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'भक्त्या त्वनन्यया शक्यमहमेवंविधोऽर्जुन।
-ज्ञातुं दृष्टुं च तत्त्वेन प्रवेष्टुं च परंतप॥', 'bhaktyā tvananyayā śakyamahamevaṃvidho''rjuna|
-jñātuṃ dṛṣṭuṃ ca tattvena praveṣṭuṃ ca paraṃtapa||', 'gita-gita', '11.54'),
+ज्ञातुं द्रष्टुं च तत्त्वेन प्रवेष्टुं च परंतप॥', 'bhaktyā tvananyayā śakyamahamevaṃvidho''rjuna|
+jñātuṃ draṣṭuṃ ca tattvena praveṣṭuṃ ca paraṃtapa||', 'gita-gita', '11.54'),
   (11, 55, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मत्कर्मकृन्मत्परमो मद्भक्तः सङ्गवर्जितः।
 निर्वैरः सर्वभूतेषु यः स मामेति पाण्डव॥', 'matkarmakṛnmatparamo madbhaktaḥ saṅgavarjitaḥ|
 nirvairaḥ sarvabhūteṣu yaḥ sa māmeti pāṇḍava||', 'gita-gita', '11.55')
@@ -1519,14 +1519,14 @@ harṣāmarṣabhayodvegairmukto yaḥ sa ca me priyaḥ||', 'gita-gita', '12.15
 सर्वारम्भपरित्यागी यो मद्भक्तः स मे प्रियः॥', 'anapekṣaḥ śucirdakṣa udāsīno gatavyathaḥ|
 sarvārambhaparityāgī yo madbhaktaḥ sa me priyaḥ||', 'gita-gita', '12.16'),
   (12, 17, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'यो न हृष्यति न द्वेष्टि न शोचति न काङ्क्षति।
-शुभाशुभपरित्यागी भक्ितमान्यः स मे प्रियः॥', 'yo na hṛṣyati na dveṣṭi na śocati na kāṅkṣati|
-śubhāśubhaparityāgī bhakitamānyaḥ sa me priyaḥ||', 'gita-gita', '12.17'),
+शुभाशुभपरित्यागी भक्तिमान्यः स मे प्रियः॥', 'yo na hṛṣyati na dveṣṭi na śocati na kāṅkṣati|
+śubhāśubhaparityāgī bhaktimānyaḥ sa me priyaḥ||', 'gita-gita', '12.17'),
   (12, 18, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'समः शत्रौ च मित्रे च तथा मानापमानयोः।
 शीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः॥', 'samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ|
 śītoṣṇasukhaduḥkheṣu samaḥ saṅgavivarjitaḥ||', 'gita-gita', '12.18'),
   (12, 19, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तुल्यनिन्दास्तुतिर्मौनी सन्तुष्टो येनकेनचित्।
-अनिकेतः स्थिरमतिर्भक्ितमान्मे प्रियो नरः॥', 'tulyanindāstutirmaunī santuṣṭo yenakenacit|
-aniketaḥ sthiramatirbhakitamānme priyo naraḥ||', 'gita-gita', '12.19'),
+अनिकेतः स्थिरमतिर्भक्तिमान्मे प्रियो नरः॥', 'tulyanindāstutirmaunī santuṣṭo yenakenacit|
+aniketaḥ sthiramatirbhaktimānme priyo naraḥ||', 'gita-gita', '12.19'),
   (12, 20, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ये तु धर्म्यामृतमिदं यथोक्तं पर्युपासते।
 श्रद्दधाना मत्परमा भक्तास्तेऽतीव मे प्रियाः॥', 'ye tu dharmyāmṛtamidaṃ yathoktaṃ paryupāsate|
 śraddadhānā matparamā bhaktāste''tīva me priyāḥ||', 'gita-gita', '12.20')
@@ -1545,11 +1545,11 @@ etadyo vetti taṃ prāhuḥ kṣetrajña iti tadvidaḥ||', 'gita-gita', '13.2'
 क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम॥', 'kṣetrajñaṃ cāpi māṃ viddhi sarvakṣetreṣu bhārata|
 kṣetrakṣetrajñayorjñānaṃ yattajjñānaṃ mataṃ mama||', 'gita-gita', '13.3'),
   (13, 3, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तत्क्षेत्रं यच्च यादृक् च यद्विकारि यतश्च यत्।
-स च यो यत्प्रभावश्च तत्समासेन मे श्रृणु॥', 'tatkṣetraṃ yacca yādṛk ca yadvikāri yataśca yat|
-sa ca yo yatprabhāvaśca tatsamāsena me śrṛṇu||', 'gita-gita', '13.4'),
+स च यो यत्प्रभावश्च तत्समासेन मे शृणु॥', 'tatkṣetraṃ yacca yādṛk ca yadvikāri yataśca yat|
+sa ca yo yatprabhāvaśca tatsamāsena me śṛṇu||', 'gita-gita', '13.4'),
   (13, 4, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक्।
-ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्िचतैः॥', 'ṛṣibhirbahudhā gītaṃ chandobhirvividhaiḥ pṛthak|
-brahmasūtrapadaiścaiva hetumadbhirviniśicataiḥ||', 'gita-gita', '13.5'),
+ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः॥', 'ṛṣibhirbahudhā gītaṃ chandobhirvividhaiḥ pṛthak|
+brahmasūtrapadaiścaiva hetumadbhirviniścitaiḥ||', 'gita-gita', '13.5'),
   (13, 5, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'महाभूतान्यहङ्कारो बुद्धिरव्यक्तमेव च।
 इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः॥', 'mahābhūtānyahaṅkāro buddhiravyaktameva ca|
 indriyāṇi daśaikaṃ ca pañca cendriyagocarāḥ||', 'gita-gita', '13.6'),
@@ -1562,11 +1562,11 @@ etatkṣetraṃ samāsena savikāramudāhṛtam||', 'gita-gita', '13.7'),
   (13, 8, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'इन्द्रियार्थेषु वैराग्यमनहङ्कार एव च।
 जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम्॥', 'indriyārtheṣu vairāgyamanahaṅkāra eva ca|
 janmamṛtyujarāvyādhiduḥkhadoṣānudarśanam||', 'gita-gita', '13.9'),
-  (13, 9, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'असक्ितरनभिष्वङ्गः पुत्रदारगृहादिषु।
-नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु॥', 'asakitaranabhiṣvaṅgaḥ putradāragṛhādiṣu|
+  (13, 9, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु।
+नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु॥', 'asaktiranabhiṣvaṅgaḥ putradāragṛhādiṣu|
 nityaṃ ca samacittatvamiṣṭāniṣṭopapattiṣu||', 'gita-gita', '13.10'),
-  (13, 10, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मयि चानन्ययोगेन भक्ितरव्यभिचारिणी।
-विविक्तदेशसेवित्वमरतिर्जनसंसदि॥', 'mayi cānanyayogena bhakitaravyabhicāriṇī|
+  (13, 10, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मयि चानन्ययोगेन भक्तिरव्यभिचारिणी।
+विविक्तदेशसेवित्वमरतिर्जनसंसदि॥', 'mayi cānanyayogena bhaktiravyabhicāriṇī|
 viviktadeśasevitvamaratirjanasaṃsadi||', 'gita-gita', '13.11'),
   (13, 11, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम्।
 एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोन्यथा॥', 'adhyātmajñānanityatvaṃ tattvajñānārthadarśanam|
@@ -1720,8 +1720,8 @@ tulyapriyāpriyo dhīrastulyanindātmasaṃstutiḥ||', 'gita-gita', '14.24'),
   (14, 25, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मानापमानयोस्तुल्यस्तुल्यो मित्रारिपक्षयोः।
 सर्वारम्भपरित्यागी गुणातीतः स उच्यते॥', 'mānāpamānayostulyastulyo mitrāripakṣayoḥ|
 sarvārambhaparityāgī guṇātītaḥ sa ucyate||', 'gita-gita', '14.25'),
-  (14, 26, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मां च योऽव्यभिचारेण भक्ितयोगेन सेवते।
-स गुणान्समतीत्यैतान् ब्रह्मभूयाय कल्पते॥', 'māṃ ca yo''vyabhicāreṇa bhakitayogena sevate|
+  (14, 26, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मां च योऽव्यभिचारेण भक्तियोगेन सेवते।
+स गुणान्समतीत्यैतान् ब्रह्मभूयाय कल्पते॥', 'māṃ ca yo''vyabhicāreṇa bhaktiyogena sevate|
 sa guṇānsamatītyaitān brahmabhūyāya kalpate||', 'gita-gita', '14.26'),
   (14, 27, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ब्रह्मणो हि प्रतिष्ठाऽहममृतस्याव्ययस्य च।
 शाश्वतस्य च धर्मस्य सुखस्यैकान्तिकस्य च॥', 'brahmaṇo hi pratiṣṭhā''hamamṛtasyāvyayasya ca|
@@ -1812,8 +1812,8 @@ ajñānaṃ cābhijātasya pārtha sampadamāsurīm||', 'gita-gita', '16.4'),
 मा शुचः सम्पदं दैवीमभिजातोऽसि पाण्डव॥', 'daivī sampadvimokṣāya nibandhāyāsurī matā|
 mā śucaḥ sampadaṃ daivīmabhijāto''si pāṇḍava||', 'gita-gita', '16.5'),
   (16, 6, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'द्वौ भूतसर्गौ लोकेऽस्मिन् दैव आसुर एव च।
-दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे श्रृणु॥', 'dvau bhūtasargau loke''smin daiva āsura eva ca|
-daivo vistaraśaḥ prokta āsuraṃ pārtha me śrṛṇu||', 'gita-gita', '16.6'),
+दैवो विस्तरशः प्रोक्त आसुरं पार्थ मे शृणु॥', 'dvau bhūtasargau loke''smin daiva āsura eva ca|
+daivo vistaraśaḥ prokta āsuraṃ pārtha me śṛṇu||', 'gita-gita', '16.6'),
   (16, 7, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'प्रवृत्तिं च निवृत्तिं च जना न विदुरासुराः।
 न शौचं नापि चाचारो न सत्यं तेषु विद्यते॥', 'pravṛttiṃ ca nivṛttiṃ ca janā na vidurāsurāḥ|
 na śaucaṃ nāpi cācāro na satyaṃ teṣu vidyate||', 'gita-gita', '16.7'),
@@ -1827,8 +1827,8 @@ prabhavantyugrakarmāṇaḥ kṣayāya jagato''hitāḥ||', 'gita-gita', '16.9'
 मोहाद्गृहीत्वासद्ग्राहान्प्रवर्तन्तेऽशुचिव्रताः॥', 'kāmamāśritya duṣpūraṃ dambhamānamadānvitāḥ|
 mohādgṛhītvāsadgrāhānpravartante''śucivratāḥ||', 'gita-gita', '16.10'),
   (16, 11, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'चिन्तामपरिमेयां च प्रलयान्तामुपाश्रिताः।
-कामोपभोगपरमा एतावदिति निश्िचताः॥', 'cintāmaparimeyāṃ ca pralayāntāmupāśritāḥ|
-kāmopabhogaparamā etāvaditi niśicatāḥ||', 'gita-gita', '16.11'),
+कामोपभोगपरमा एतावदिति निश्चिताः॥', 'cintāmaparimeyāṃ ca pralayāntāmupāśritāḥ|
+kāmopabhogaparamā etāvaditi niścitāḥ||', 'gita-gita', '16.11'),
   (16, 12, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'आशापाशशतैर्बद्धाः कामक्रोधपरायणाः।
 ईहन्ते कामभोगार्थमन्यायेनार्थसञ्चयान्॥', 'āśāpāśaśatairbaddhāḥ kāmakrodhaparāyaṇāḥ|
 īhante kāmabhogārthamanyāyenārthasañcayān||', 'gita-gita', '16.12'),
@@ -1853,8 +1853,8 @@ māmātmaparadeheṣu pradviṣanto''bhyasūyakāḥ||', 'gita-gita', '16.18'),
   (16, 19, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तानहं द्विषतः क्रूरान्संसारेषु नराधमान्।
 क्षिपाम्यजस्रमशुभानासुरीष्वेव योनिषु॥', 'tānahaṃ dviṣataḥ krūrānsaṃsāreṣu narādhamān|
 kṣipāmyajasramaśubhānāsurīṣveva yoniṣu||', 'gita-gita', '16.19'),
-  (16, 20, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'असुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।
-मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम्॥', 'asurīṃ yonimāpannā mūḍhā janmani janmani|
+  (16, 20, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'आसुरीं योनिमापन्ना मूढा जन्मनि जन्मनि।
+मामप्राप्यैव कौन्तेय ततो यान्त्यधमां गतिम्॥', 'āsurīṃ yonimāpannā mūḍhā janmani janmani|
 māmaprāpyaiva kaunteya tato yāntyadhamāṃ gatim||', 'gita-gita', '16.20'),
   (16, 21, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'त्रिविधं नरकस्येदं द्वारं नाशनमात्मनः।
 कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्॥', 'trividhaṃ narakasyedaṃ dvāraṃ nāśanamātmanaḥ|
@@ -1877,8 +1877,8 @@ insert into public.verses (chapter, verse, is_supplementary, speaker_en, speaker
 तेषां निष्ठा तु का कृष्ण सत्त्वमाहो रजस्तमः॥', 'ye śāstravidhimutsṛjya yajante śraddhayā''nvitāḥ|
 teṣāṃ niṣṭhā tu kā kṛṣṇa sattvamāho rajastamaḥ||', 'gita-gita', '17.1'),
   (17, 2, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'त्रिविधा भवति श्रद्धा देहिनां सा स्वभावजा।
-सात्त्विकी राजसी चैव तामसी चेति तां श्रृणु॥', 'trividhā bhavati śraddhā dehināṃ sā svabhāvajā|
-sāttvikī rājasī caiva tāmasī ceti tāṃ śrṛṇu||', 'gita-gita', '17.2'),
+सात्त्विकी राजसी चैव तामसी चेति तां शृणु॥', 'trividhā bhavati śraddhā dehināṃ sā svabhāvajā|
+sāttvikī rājasī caiva tāmasī ceti tāṃ śṛṇu||', 'gita-gita', '17.2'),
   (17, 3, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सत्त्वानुरूपा सर्वस्य श्रद्धा भवति भारत।
 श्रद्धामयोऽयं पुरुषो यो यच्छ्रद्धः स एव सः॥', 'sattvānurūpā sarvasya śraddhā bhavati bhārata|
 śraddhāmayo''yaṃ puruṣo yo yacchraddhaḥ sa eva saḥ||', 'gita-gita', '17.3'),
@@ -1892,8 +1892,8 @@ dambhāhaṅkārasaṃyuktāḥ kāmarāgabalānvitāḥ||', 'gita-gita', '17.5'
 मां चैवान्तःशरीरस्थं तान्विद्ध्यासुरनिश्चयान्॥', 'karṣayantaḥ śarīrasthaṃ bhūtagrāmamacetasaḥ|
 māṃ caivāntaḥśarīrasthaṃ tānviddhyāsuraniścayān||', 'gita-gita', '17.6'),
   (17, 7, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'आहारस्त्वपि सर्वस्य त्रिविधो भवति प्रियः।
-यज्ञस्तपस्तथा दानं तेषां भेदमिमं श्रृणु॥', 'āhārastvapi sarvasya trividho bhavati priyaḥ|
-yajñastapastathā dānaṃ teṣāṃ bhedamimaṃ śrṛṇu||', 'gita-gita', '17.7'),
+यज्ञस्तपस्तथा दानं तेषां भेदमिमं शृणु॥', 'āhārastvapi sarvasya trividho bhavati priyaḥ|
+yajñastapastathā dānaṃ teṣāṃ bhedamimaṃ śṛṇu||', 'gita-gita', '17.7'),
   (17, 8, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः।
 रस्याः स्निग्धाः स्थिरा हृद्या आहाराः सात्त्विकप्रियाः॥', 'āyuḥsattvabalārogyasukhaprītivivardhanāḥ|
 rasyāḥ snigdhāḥ sthirā hṛdyā āhārāḥ sāttvikapriyāḥ||', 'gita-gita', '17.8'),
@@ -1921,8 +1921,8 @@ svādhyāyābhyasanaṃ caiva vāṅmayaṃ tapa ucyate||', 'gita-gita', '17.15'
   (17, 16, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मनःप्रसादः सौम्यत्वं मौनमात्मविनिग्रहः।
 भावसंशुद्धिरित्येतत्तपो मानसमुच्यते॥', 'manaḥprasādaḥ saumyatvaṃ maunamātmavinigrahaḥ|
 bhāvasaṃśuddhirityetattapo mānasamucyate||', 'gita-gita', '17.16'),
-  (17, 17, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'श्रद्धया परया तप्तं तपस्तत्ित्रविधं नरैः।
-अफलाकाङ्क्षिभिर्युक्तैः सात्त्विकं परिचक्षते॥', 'śraddhayā parayā taptaṃ tapastatitravidhaṃ naraiḥ|
+  (17, 17, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'श्रद्धया परया तप्तं तपस्तत्त्रिविधं नरैः।
+अफलाकाङ्क्षिभिर्युक्तैः सात्त्विकं परिचक्षते॥', 'śraddhayā parayā taptaṃ tapastattrividhaṃ naraiḥ|
 aphalākāṅkṣibhiryuktaiḥ sāttvikaṃ paricakṣate||', 'gita-gita', '17.17'),
   (17, 18, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सत्कारमानपूजार्थं तपो दम्भेन चैव यत्।
 क्रियते तदिह प्रोक्तं राजसं चलमध्रुवम्॥', 'satkāramānapūjārthaṃ tapo dambhena caiva yat|
@@ -1939,15 +1939,15 @@ dīyate ca parikliṣṭaṃ taddānaṃ rājasaṃ smṛtam||', 'gita-gita', '1
   (17, 22, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अदेशकाले यद्दानमपात्रेभ्यश्च दीयते।
 असत्कृतमवज्ञातं तत्तामसमुदाहृतम्॥', 'adeśakāle yaddānamapātrebhyaśca dīyate|
 asatkṛtamavajñātaṃ tattāmasamudāhṛtam||', 'gita-gita', '17.22'),
-  (17, 23, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।
-ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा॥', 'tatsaditi nirdeśo brahmaṇastrividhaḥ smṛtaḥ|
+  (17, 23, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ॐ तत्सदिति निर्देशो ब्रह्मणस्त्रिविधः स्मृतः।
+ब्राह्मणास्तेन वेदाश्च यज्ञाश्च विहिताः पुरा॥', 'oṃ tatsaditi nirdeśo brahmaṇastrividhaḥ smṛtaḥ|
 brāhmaṇāstena vedāśca yajñāśca vihitāḥ purā||', 'gita-gita', '17.23'),
   (17, 24, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तस्मादोमित्युदाहृत्य यज्ञदानतपःक्रियाः।
 प्रवर्तन्ते विधानोक्ताः सततं ब्रह्मवादिनाम्॥', 'tasmādomityudāhṛtya yajñadānatapaḥkriyāḥ|
 pravartante vidhānoktāḥ satataṃ brahmavādinām||', 'gita-gita', '17.24'),
   (17, 25, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'तदित्यनभिसन्धाय फलं यज्ञतपःक्रियाः।
-दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षि॥', 'tadityanabhisandhāya phalaṃ yajñatapaḥkriyāḥ|
-dānakriyāśca vividhāḥ kriyante mokṣakāṅkṣi||', 'gita-gita', '17.25'),
+दानक्रियाश्च विविधाः क्रियन्ते मोक्षकाङ्क्षिभिः॥', 'tadityanabhisandhāya phalaṃ yajñatapaḥkriyāḥ|
+dānakriyāśca vividhāḥ kriyante mokṣakāṅkṣibhiḥ||', 'gita-gita', '17.25'),
   (17, 26, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सद्भावे साधुभावे च सदित्येतत्प्रयुज्यते।
 प्रशस्ते कर्मणि तथा सच्छब्दः पार्थ युज्यते॥', 'sadbhāve sādhubhāve ca sadityetatprayujyate|
 praśaste karmaṇi tathā sacchabdaḥ pārtha yujyate||', 'gita-gita', '17.26'),
@@ -1971,15 +1971,15 @@ sarvakarmaphalatyāgaṃ prāhustyāgaṃ vicakṣaṇāḥ||', 'gita-gita', '18
   (18, 3, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'त्याज्यं दोषवदित्येके कर्म प्राहुर्मनीषिणः।
 यज्ञदानतपःकर्म न त्याज्यमिति चापरे॥', 'tyājyaṃ doṣavadityeke karma prāhurmanīṣiṇaḥ|
 yajñadānatapaḥkarma na tyājyamiti cāpare||', 'gita-gita', '18.3'),
-  (18, 4, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'निश्चयं श्रृणु मे तत्र त्यागे भरतसत्तम।
-त्यागो हि पुरुषव्याघ्र त्रिविधः संप्रकीर्तितः॥', 'niścayaṃ śrṛṇu me tatra tyāge bharatasattama|
+  (18, 4, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'निश्चयं शृणु मे तत्र त्यागे भरतसत्तम।
+त्यागो हि पुरुषव्याघ्र त्रिविधः संप्रकीर्तितः॥', 'niścayaṃ śṛṇu me tatra tyāge bharatasattama|
 tyāgo hi puruṣavyāghra trividhaḥ saṃprakīrtitaḥ||', 'gita-gita', '18.4'),
   (18, 5, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत्।
 यज्ञो दानं तपश्चैव पावनानि मनीषिणाम्॥', 'yajñadānatapaḥkarma na tyājyaṃ kāryameva tat|
 yajño dānaṃ tapaścaiva pāvanāni manīṣiṇām||', 'gita-gita', '18.5'),
   (18, 6, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च।
-कर्तव्यानीति मे पार्थ निश्िचतं मतमुत्तमम्॥', 'etānyapi tu karmāṇi saṅgaṃ tyaktvā phalāni ca|
-kartavyānīti me pārtha niśicataṃ matamuttamam||', 'gita-gita', '18.6'),
+कर्तव्यानीति मे पार्थ निश्चितं मतमुत्तमम्॥', 'etānyapi tu karmāṇi saṅgaṃ tyaktvā phalāni ca|
+kartavyānīti me pārtha niścitaṃ matamuttamam||', 'gita-gita', '18.6'),
   (18, 7, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'नियतस्य तु संन्यासः कर्मणो नोपपद्यते।
 मोहात्तस्य परित्यागस्तामसः परिकीर्तितः॥', 'niyatasya tu saṃnyāsaḥ karmaṇo nopapadyate|
 mohāttasya parityāgastāmasaḥ parikīrtitaḥ||', 'gita-gita', '18.7'),
@@ -2012,7 +2012,7 @@ nyāyyaṃ vā viparītaṃ vā pañcaite tasya hetavaḥ||', 'gita-gita', '18.1
 paśyatyakṛtabuddhitvānna sa paśyati durmatiḥ||', 'gita-gita', '18.16'),
   (18, 17, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते।
 हत्वापि स इमाँल्लोकान्न हन्ति न निबध्यते॥', 'yasya nāhaṃkṛto bhāvo buddhiryasya na lipyate|
-hatvāpi sa imā~llokānna hanti na nibadhyate||', 'gita-gita', '18.17'),
+hatvāpi sa imām̐llokānna hanti na nibadhyate||', 'gita-gita', '18.17'),
   (18, 18, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ज्ञानं ज्ञेयं परिज्ञाता त्रिविधा कर्मचोदना।
 करणं कर्म कर्तेति त्रिविधः कर्मसंग्रहः॥', 'jñānaṃ jñeyaṃ parijñātā trividhā karmacodanā|
 karaṇaṃ karma karteti trividhaḥ karmasaṃgrahaḥ||', 'gita-gita', '18.18'),
@@ -2046,8 +2046,8 @@ harṣaśokānvitaḥ kartā rājasaḥ parikīrtitaḥ||', 'gita-gita', '18.27'
   (18, 28, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अयुक्तः प्राकृतः स्तब्धः शठो नैष्कृतिकोऽलसः।
 विषादी दीर्घसूत्री च कर्ता तामस उच्यते॥', 'ayuktaḥ prākṛtaḥ stabdhaḥ śaṭho naiṣkṛtiko''lasaḥ|
 viṣādī dīrghasūtrī ca kartā tāmasa ucyate||', 'gita-gita', '18.28'),
-  (18, 29, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं श्रृणु।
-प्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय॥', 'buddherbhedaṃ dhṛteścaiva guṇatastrividhaṃ śrṛṇu|
+  (18, 29, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं शृणु।
+प्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय॥', 'buddherbhedaṃ dhṛteścaiva guṇatastrividhaṃ śṛṇu|
 procyamānamaśeṣeṇa pṛthaktvena dhanañjaya||', 'gita-gita', '18.29'),
   (18, 30, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'प्रवृत्तिं च निवृत्तिं च कार्याकार्ये भयाभये।
 बन्धं मोक्षं च या वेत्ति बुद्धिः सा पार्थ सात्त्विकी॥', 'pravṛttiṃ ca nivṛttiṃ ca kāryākārye bhayābhaye|
@@ -2067,8 +2067,8 @@ prasaṅgena phalākāṅkṣī dhṛtiḥ sā pārtha rājasī||', 'gita-gita',
   (18, 35, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'यया स्वप्नं भयं शोकं विषादं मदमेव च।
 न विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी॥', 'yayā svapnaṃ bhayaṃ śokaṃ viṣādaṃ madameva ca|
 na vimuñcati durmedhā dhṛtiḥ sā pārtha tāmasī||', 'gita-gita', '18.35'),
-  (18, 36, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सुखं त्विदानीं त्रिविधं श्रृणु मे भरतर्षभ।
-अभ्यासाद्रमते यत्र दुःखान्तं च निगच्छति॥', 'sukhaṃ tvidānīṃ trividhaṃ śrṛṇu me bharatarṣabha|
+  (18, 36, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सुखं त्विदानीं त्रिविधं शृणु मे भरतर्षभ।
+अभ्यासाद्रमते यत्र दुःखान्तं च निगच्छति॥', 'sukhaṃ tvidānīṃ trividhaṃ śṛṇu me bharatarṣabha|
 abhyāsādramate yatra duḥkhāntaṃ ca nigacchati||', 'gita-gita', '18.36'),
   (18, 37, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'यत्तदग्रे विषमिव परिणामेऽमृतोपमम्।
 तत्सुखं सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम्॥', 'yattadagre viṣamiva pariṇāme''mṛtopamam|
@@ -2080,8 +2080,8 @@ pariṇāme viṣamiva tatsukhaṃ rājasaṃ smṛtam||', 'gita-gita', '18.38')
 निद्रालस्यप्रमादोत्थं तत्तामसमुदाहृतम्॥', 'yadagre cānubandhe ca sukhaṃ mohanamātmanaḥ|
 nidrālasyapramādotthaṃ tattāmasamudāhṛtam||', 'gita-gita', '18.39'),
   (18, 40, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न तदस्ति पृथिव्यां वा दिवि देवेषु वा पुनः।
-सत्त्वं प्रकृतिजैर्मुक्तं यदेभिः स्यात्ित्रभिर्गुणैः॥', 'na tadasti pṛthivyāṃ vā divi deveṣu vā punaḥ|
-sattvaṃ prakṛtijairmuktaṃ yadebhiḥ syātitrabhirguṇaiḥ||', 'gita-gita', '18.40'),
+सत्त्वं प्रकृतिजैर्मुक्तं यदेभिः स्यात्त्रिभिर्गुणैः॥', 'na tadasti pṛthivyāṃ vā divi deveṣu vā punaḥ|
+sattvaṃ prakṛtijairmuktaṃ yadebhiḥ syāttribhirguṇaiḥ||', 'gita-gita', '18.40'),
   (18, 41, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'ब्राह्मणक्षत्रियविशां शूद्राणां च परंतप।
 कर्माणि प्रविभक्तानि स्वभावप्रभवैर्गुणैः॥', 'brāhmaṇakṣatriyaviśāṃ śūdrāṇāṃ ca paraṃtapa|
 karmāṇi pravibhaktāni svabhāvaprabhavairguṇaiḥ||', 'gita-gita', '18.41'),
@@ -2151,8 +2151,8 @@ tatprasādātparāṃ śāntiṃ sthānaṃ prāpsyasi śāśvatam||', 'gita-git
   (18, 63, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया।
 विमृश्यैतदशेषेण यथेच्छसि तथा कुरु॥', 'iti te jñānamākhyātaṃ guhyādguhyataraṃ mayā|
 vimṛśyaitadaśeṣeṇa yathecchasi tathā kuru||', 'gita-gita', '18.63'),
-  (18, 64, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सर्वगुह्यतमं भूयः श्रृणु मे परमं वचः।
-इष्टोऽसि मे दृढमिति ततो वक्ष्यामि ते हितम्॥', 'sarvaguhyatamaṃ bhūyaḥ śrṛṇu me paramaṃ vacaḥ|
+  (18, 64, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'सर्वगुह्यतमं भूयः शृणु मे परमं वचः।
+इष्टोऽसि मे दृढमिति ततो वक्ष्यामि ते हितम्॥', 'sarvaguhyatamaṃ bhūyaḥ śṛṇu me paramaṃ vacaḥ|
 iṣṭo''si me dṛḍhamiti tato vakṣyāmi te hitam||', 'gita-gita', '18.64'),
   (18, 65, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।
 मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे॥', 'manmanā bhava madbhakto madyājī māṃ namaskuru|
@@ -2164,17 +2164,17 @@ ahaṃ tvā sarvapāpebhyo mokṣayiṣyāmi mā śucaḥ||', 'gita-gita', '18.6
 न चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति॥', 'idaṃ te nātapaskāya nābhaktāya kadācana|
 na cāśuśrūṣave vācyaṃ na ca māṃ yo''bhyasūyati||', 'gita-gita', '18.67'),
   (18, 68, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति।
-भक्ितं मयि परां कृत्वा मामेवैष्यत्यसंशयः॥', 'ya imaṃ paramaṃ guhyaṃ madbhakteṣvabhidhāsyati|
-bhakitaṃ mayi parāṃ kṛtvā māmevaiṣyatyasaṃśayaḥ||', 'gita-gita', '18.68'),
-  (18, 69, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न च तस्मान्मनुष्येषु कश्िचन्मे प्रियकृत्तमः।
-भविता न च मे तस्मादन्यः प्रियतरो भुवि॥', 'na ca tasmānmanuṣyeṣu kaśicanme priyakṛttamaḥ|
+भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः॥', 'ya imaṃ paramaṃ guhyaṃ madbhakteṣvabhidhāsyati|
+bhaktiṃ mayi parāṃ kṛtvā māmevaiṣyatyasaṃśayaḥ||', 'gita-gita', '18.68'),
+  (18, 69, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'न च तस्मान्मनुष्येषु कश्चिन्मे प्रियकृत्तमः।
+भविता न च मे तस्मादन्यः प्रियतरो भुवि॥', 'na ca tasmānmanuṣyeṣu kaścinme priyakṛttamaḥ|
 bhavitā na ca me tasmādanyaḥ priyataro bhuvi||', 'gita-gita', '18.69'),
   (18, 70, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'अध्येष्यते च य इमं धर्म्यं संवादमावयोः।
 ज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः॥', 'adhyeṣyate ca ya imaṃ dharmyaṃ saṃvādamāvayoḥ|
 jñānayajñena tenāhamiṣṭaḥ syāmiti me matiḥ||', 'gita-gita', '18.70'),
-  (18, 71, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'श्रद्धावाननसूयश्च श्रृणुयादपि यो नरः।
-सोऽपि मुक्तः शुभाँल्लोकान्प्राप्नुयात्पुण्यकर्मणाम्॥', 'śraddhāvānanasūyaśca śrṛṇuyādapi yo naraḥ|
-so''pi muktaḥ śubhā~llokānprāpnuyātpuṇyakarmaṇām||', 'gita-gita', '18.71'),
+  (18, 71, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'श्रद्धावाननसूयश्च शृणुयादपि यो नरः।
+सोऽपि मुक्तः शुभाँल्लोकान्प्राप्नुयात्पुण्यकर्मणाम्॥', 'śraddhāvānanasūyaśca śṛṇuyādapi yo naraḥ|
+so''pi muktaḥ śubhām̐llokānprāpnuyātpuṇyakarmaṇām||', 'gita-gita', '18.71'),
   (18, 72, false, 'Śrī Bhagavān (Kṛṣṇa)', 'श्रीभगवानुवाच', 'कच्चिदेतच्छ्रुतं पार्थ त्वयैकाग्रेण चेतसा।
 कच्चिदज्ञानसंमोहः प्रनष्टस्ते धनञ्जय॥', 'kaccidetacchrutaṃ pārtha tvayaikāgreṇa cetasā|
 kaccidajñānasaṃmohaḥ pranaṣṭaste dhanañjaya||', 'gita-gita', '18.72'),
@@ -2202,6 +2202,9 @@ insert into public.translation_editions (id, title, author, lang, license, licen
   on conflict (id) do nothing;
 insert into public.translation_editions (id, title, author, lang, license, license_status, source_id, is_published) values
   ('platform-draft-mr', 'Platform editorial translation (draft)', 'Digital Gita Platform editorial team', 'mr', 'Original work of this platform. Owner to choose a license (e.g. CC BY-SA 4.0).', 'original', 'platform', true)
+  on conflict (id) do nothing;
+insert into public.translation_editions (id, title, author, lang, license, license_status, source_id, is_published) values
+  ('arnold-1885-en', 'The Song Celestial (1885)', 'Sir Edwin Arnold (1832–1904)', 'en', 'Public domain worldwide (author died 1904).', 'original', 'platform', true)
   on conflict (id) do nothing;
 insert into public.translations (verse_id, edition_id, kind, body, status) values ((select id from public.verses where chapter = 2 and verse = 14), 'platform-draft-en', 'translation', 'O son of Kuntī, the contacts of the senses with their objects give rise to cold and heat, pleasure and pain. They come and go and are impermanent; bear them patiently, O Bhārata.', 'draft_review_pending') on conflict (verse_id, edition_id, kind) do nothing;
 insert into public.translations (verse_id, edition_id, kind, body, status) values ((select id from public.verses where chapter = 2 and verse = 14), 'platform-draft-mr', 'translation', 'हे कौंतेया, इंद्रियांचे विषयांशी होणारे संयोग शीत-उष्ण आणि सुख-दुःख देणारे असतात. ते येणारे-जाणारे आणि अनित्य आहेत; हे भारता, ते धैर्याने सहन कर.', 'draft_review_pending') on conflict (verse_id, edition_id, kind) do nothing;

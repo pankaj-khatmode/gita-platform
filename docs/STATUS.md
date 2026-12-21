@@ -8,7 +8,9 @@ _Last updated: 2026-12-21_
 | 18 chapters, 700 verses (+ supplementary 13.0), Devanagari + generated IAST, speaker | `tests/content.test.ts` |
 | Reproducible import with pinned source checksums and documented normalisations | `scripts/import-gita.ts` |
 | Home, chapter library, chapter pages (summaries EN/MR), 700 prerendered verse pages, prev/next across chapters | build + `tests/e2e/smoke.mjs` |
-| Verse page: translations EN/MR, bhāvārtha, explanation, lesson, word-by-word (12 verses, draft), honest "not yet available" otherwise | e2e |
+| Verse page: English + Marathi translation and word-by-word meanings (EN/MR) for all 700 verses — 12 with full original study notes (bhāvārtha, explanation, lesson), 688 AI-assisted drafts written from the Sanskrit, all labelled "review pending" | `scripts/check-drafts.ts` (every verse present; every word checked against its Sanskrit, sandhi-aware), unit + e2e |
+| Device-voice listening (browser text-to-speech) for Sanskrit / English / Marathi on every verse, labelled as a device voice, not a recording | e2e |
+| Base text: 9 documented typo corrections applied on import (e.g. misplaced ि in 26 verses, श्रृ→शृ, ॐ restored in 17.23) | re-import diff, `content/sources.json` |
 | Audio player: Sanskrit / slow / Marathi / English slots, play/pause, seek, time, speed, repeat, continue to next verse, resume position, Media Session (background/lock-screen) controls, availability indicators | checked with a temporary test tone (removed) |
 | Daily verse: IST days, 700-day non-repeating schedule, archive | `tests/lib.test.ts`, e2e |
 | Search: reference, Sanskrit, IAST without diacritics, English/Marathi (curated), topics, chapters | unit + e2e |
@@ -28,10 +30,9 @@ _Last updated: 2026-12-21_
 ## Needs your input
 - **Supabase project** (URL + anon key + service-role key) to turn on accounts, Google login, cross-device sync.
 - **Anthropic API key** to turn on AI answers (retrieval-only works now).
-- **Verse-by-verse translations**: 12 verses have original draft translations; every chapter can be read in full in
-  Arnold's public-domain English. A verse-aligned English and a Marathi translation for all 700 verses need either a
-  licensed source or editors using the admin dashboard; a qualified reviewer must verify the drafts.
-- **Audio**: licensed recordings from an identified reciter.
+- **Scholarly review of the translations**: the 688 AI-assisted drafts (and the 12 original notes) need a qualified
+  Sanskrit/Marathi reviewer. Reviewers can correct and verify them in the admin dashboard once Supabase is connected.
+- **Audio recordings**: licensed recordings from an identified reciter (until then the device voice is offered).
 - **Illustrations**: commissioned or licensed Krishna–Arjuna artwork (an original SVG placeholder is used).
 
 ## Not verified against a live service
