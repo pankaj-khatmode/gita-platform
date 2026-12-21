@@ -25,7 +25,7 @@ export default async function TopicPage({ params }: PageProps<"/topics/[slug]">)
       <ol className="mt-8 grid gap-3">
         {t.verses.map(({ ref }) => {
           const v = getVerseByRef(ref)!;
-          return <VerseListItem key={ref} verse={v} note={getCuration(ref) ? "with study notes" : undefined} />;
+          return <VerseListItem key={ref} verse={v} note={getCuration(ref)?.origin === "editorial" ? "with study notes" : undefined} />;
         })}
       </ol>
       <p className="mt-6 text-xs text-muted">Topic groupings are editorial. Every reference here is automatically checked against the Sanskrit text.</p>

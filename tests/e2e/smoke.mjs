@@ -18,7 +18,8 @@ p.on("pageerror", (e) => errors.push(e.message));
 await p.goto(`${BASE}/chapters/2/47`);
 check("2.47 shows Devanagari", await seen(p.getByText("कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।")));
 check("2.47 shows draft badge", (await p.getByText("Draft · editorial review pending").count()) > 0);
-check("audio unavailable message", await seen(p.getByText("No recording of verse 2.47 is available yet")));
+check("device-voice audio offered", await seen(p.getByRole("button", { name: "Listen" })));
+check("device voice labelled honestly", await seen(p.getByText(/not a human recitation/)));
 
 // bookmark + favourite + note persist across reload
 await p.getByRole("button", { name: "Bookmark" }).click();
@@ -89,6 +90,13 @@ const href = await firstArchive.getAttribute("href");
 await firstArchive.click();
 await p.waitForURL(`**${href}`);
 check("daily archive opens", await seen(p.getByText(/Verse for \d{4}-\d{2}-\d{2}/)));
+
+// AI-assisted draft translation and word meanings, labelled
+await p.goto(`${BASE}/chapters/1/1`);
+check("1.1 has English translation", await seen(p.getByText(/assembled on the field of dharma/)));
+check("1.1 has Marathi translation", await seen(p.getByText(/धर्मक्षेत्र असलेल्या कुरुक्षेत्रावर/)));
+check("1.1 has word meanings", await seen(p.getByRole("cell", { name: "dharmakṣetre" })));
+check("1.1 labelled AI-assisted draft", (await p.getByText("AI-assisted draft · review pending").count()) > 0);
 
 // public-domain chapter translation
 await p.goto(`${BASE}/chapters/2`);

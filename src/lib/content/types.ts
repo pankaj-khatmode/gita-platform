@@ -7,6 +7,8 @@ export type WordMeaning = { iast: string; en: string; mr: string };
 export type VerseCuration = {
   edition: string;
   status: ReviewStatus;
+  /** "editorial": original text by the platform's editors; "ai_draft": AI-assisted draft from the Sanskrit. */
+  origin?: "editorial" | "ai_draft";
   translation: { en?: string; mr?: string };
   bhavarthMr?: string;
   explanationEn?: string;

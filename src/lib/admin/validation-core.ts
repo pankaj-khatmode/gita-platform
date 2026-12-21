@@ -13,6 +13,23 @@ export function scriptIssue(body: string, lang: string): string | null {
   return null;
 }
 
+const letters = (s: string) => fold(s.replace(/ṃ/g, "n")).replace(/[^a-z]/g, "");
+
+/**
+ * Whether a dictionary-form word (or space/hyphen-separated compound) occurs in the verse despite sandhi:
+ * each part is compared without its ending (visarga/m and a final vowel change in sandhi), and without an
+ * initial vowel when that vowel merged with the previous word or was elided (avagraha). Very short particles are skipped.
+ */
+export function appearsIn(word: string, haystack: string): boolean {
+  return word.split(/[\s-]+/).filter(Boolean).every((part) => {
+    let stem = letters(part).replace(/[hm]$/, "").replace(/[aeiou]$/, "").replace(/[td]$/, "");
+    if (stem.length < 3) return true;
+    if (haystack.includes(stem)) return true;
+    stem = stem.replace(/^[aeiou]/, "");
+    return stem.length < 3 || haystack.includes(stem);
+  });
+}
+
 export type WordRow = { iast: string; en: string; mr: string };
 /**
  * Word meanings are entered one per line as:  iast word | English meaning | मराठी अर्थ
@@ -22,7 +39,7 @@ export function parseWordMeaningsFor(text: string, verseIast: string[] | undefin
   const rows: WordRow[] = [];
   const errors: string[] = [];
   const warnings: string[] = [];
-  const haystack = verseIast ? fold(verseIast.join(" ")).replace(/[^a-z]/g, "") : "";
+  const haystack = verseIast ? letters(verseIast.join(" ")) : "";
   text.split("\n").map((l) => l.trim()).filter(Boolean).forEach((line, i) => {
     const parts = line.split("|").map((p) => p.trim());
     if (parts.length !== 3) { errors.push(`Line ${i + 1}: expected "word | English | मराठी"`); return; }
@@ -31,10 +48,7 @@ export function parseWordMeaningsFor(text: string, verseIast: string[] | undefin
     if (!en && !mr) errors.push(`Line ${i + 1}: give at least one meaning`);
     if (mr && !DEVANAGARI.test(mr)) errors.push(`Line ${i + 1}: the Marathi meaning must be in Devanagari`);
     if (DEVANAGARI.test(iast)) errors.push(`Line ${i + 1}: write the word in IAST transliteration`);
-    // Word-final sounds change in sandhi (ḥ → s/r/o, m → ṃ, t → d/c/n …), so compare without the last letter.
-    const full = fold(iast).replace(/[^a-z]/g, "");
-    const key = full.length > 3 ? full.slice(0, -1) : full;
-    if (haystack && key && !haystack.includes(key)) warnings.push(`Line ${i + 1}: "${iast}" does not appear in the verse's IAST (check spelling or sandhi)`);
+    if (haystack && !appearsIn(iast, haystack)) warnings.push(`Line ${i + 1}: "${iast}" does not appear in the verse's IAST (check spelling or sandhi)`);
     rows.push({ iast, en, mr });
   });
   if (rows.length > 80) errors.push("At most 80 words per verse.");

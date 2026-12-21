@@ -3,6 +3,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import type { AudioKind, AudioTrack } from "@/lib/content/types";
 import { getUserData, userActions } from "@/lib/user-store";
+import { SpeechPlayer } from "./SpeechPlayer";
 
 const KINDS: { kind: AudioKind; en: string; mr: string }[] = [
   { kind: "sanskrit", en: "Sanskrit recitation", mr: "संस्कृत पठण" },
@@ -20,9 +21,11 @@ type Props = {
   tracks: AudioTrack[];
   prevHref?: string;
   nextHref?: string;
+  /** Texts for the device-voice fallback when no recording exists. */
+  speech?: { sanskrit: string[]; marathi?: string; english?: string };
 };
 
-export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref }: Props) {
+export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref, speech }: Props) {
   const router = useRouter();
   const params = useSearchParams();
   const audio = useRef<HTMLAudioElement>(null);
@@ -53,19 +56,13 @@ export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref }: Pro
 
   if (!tracks.length) {
     return (
-      <section aria-label="Audio" className="rounded-xl border border-dashed border-sand bg-cream p-4">
-        <p className="font-medium text-navy">Audio</p>
-        <p className="mt-1 text-sm text-muted">
-          No recording of verse {refLabel} is available yet. We only publish recordings by identified, licensed reciters — none has been added for this verse.
+      <section aria-label="Audio" className="rounded-xl border border-sand bg-white/80 p-4 shadow-sm">
+        <p className="mb-3 text-sm text-muted">
+          No human recording of verse {refLabel} has been published yet. You can listen with your device&apos;s voice:
+          <span lang="mr"> या श्लोकाचे ध्वनिमुद्रण अद्याप नाही; तुमच्या उपकरणाच्या आवाजात ऐका.</span>
         </p>
-        <p lang="mr" className="mt-1 text-sm text-muted">या श्लोकाचे ध्वनिमुद्रण अद्याप उपलब्ध नाही.</p>
-        <ul className="mt-3 flex flex-wrap gap-2" aria-label="Audio availability">
-          {KINDS.map((k) => (
-            <li key={k.kind} className="rounded-full border border-sand px-2 py-0.5 text-xs text-muted">
-              {k.en}: <span className="font-medium">not available</span>
-            </li>
-          ))}
-        </ul>
+        {speech ? <SpeechPlayer refLabel={refLabel} texts={speech} prevHref={prevHref} nextHref={nextHref} />
+          : <p className="text-sm text-muted">Audio is not available for this verse.</p>}
       </section>
     );
   }

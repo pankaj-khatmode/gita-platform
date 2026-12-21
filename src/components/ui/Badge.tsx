@@ -9,8 +9,8 @@ export function Badge({ children, tone = "neutral" }: { children: React.ReactNod
   return <span className={`inline-flex items-center rounded-full border px-2 py-0.5 text-xs font-medium ${tones[tone]}`}>{children}</span>;
 }
 
-export function DraftBadge() {
-  return <Badge tone="draft">Draft · editorial review pending</Badge>;
+export function DraftBadge({ ai = false }: { ai?: boolean }) {
+  return <Badge tone="draft">{ai ? "AI-assisted draft · review pending" : "Draft · editorial review pending"}</Badge>;
 }
 
 export function SectionTitle({ en, mr, id }: { en: string; mr?: string; id?: string }) {

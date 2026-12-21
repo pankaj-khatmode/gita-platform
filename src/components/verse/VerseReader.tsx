@@ -15,14 +15,15 @@ function layer<T>(reviewed: T | undefined, draft: T | undefined): { value?: T; r
   return reviewed !== undefined && reviewed !== "" ? { value: reviewed, reviewed: true } : { value: draft, reviewed: false };
 }
 
-function StatusBadge({ reviewed }: { reviewed: boolean }) {
-  return reviewed ? <Badge tone="ok">Reviewed</Badge> : <DraftBadge />;
+function StatusBadge({ reviewed, ai = false }: { reviewed: boolean; ai?: boolean }) {
+  return reviewed ? <Badge tone="ok">Reviewed</Badge> : <DraftBadge ai={ai} />;
 }
 
 export function VerseReader({ verse, heading = "h1", published = null }: { verse: Verse; heading?: "h1" | "h2"; published?: PublishedOverlay | null }) {
   const chapter = getChapter(verse.chapter)!;
   const cur = getCuration(verse.ref);
   const pub = published;
+  const isAi = cur?.origin === "ai_draft";
   const trMr = layer(pub?.translation.mr, cur?.translation.mr);
   const trEn = layer(pub?.translation.en, cur?.translation.en);
   const bhav = layer(pub?.bhavarthMr, cur?.bhavarthMr);
@@ -61,7 +62,8 @@ export function VerseReader({ verse, heading = "h1", published = null }: { verse
 
       <div className="mt-6">
         <Suspense fallback={<div className="h-24 rounded-xl border border-sand bg-cream" />}>
-          <AudioPlayer refLabel={verse.ref} title={`${chapter.nameIast}`} tracks={tracks} prevHref={prevHref} nextHref={nextHref} />
+          <AudioPlayer refLabel={verse.ref} title={`${chapter.nameIast}`} tracks={tracks} prevHref={prevHref} nextHref={nextHref}
+            speech={{ sanskrit: verse.sanskrit, marathi: trMr.value, english: trEn.value }} />
         </Suspense>
       </div>
 
@@ -73,27 +75,27 @@ export function VerseReader({ verse, heading = "h1", published = null }: { verse
 
       <div className="space-y-8">
         <section aria-labelledby="tr-mr" className="space-y-2">
-          <div className="flex flex-wrap items-center gap-2"><SectionTitle id="tr-mr" en="Marathi translation" mr="मराठी अनुवाद" />{trMr.value && <StatusBadge reviewed={trMr.reviewed} />}</div>
+          <div className="flex flex-wrap items-center gap-2"><SectionTitle id="tr-mr" en="Marathi translation" mr="मराठी अनुवाद" />{trMr.value && <StatusBadge ai={isAi} reviewed={trMr.reviewed} />}</div>
           {trMr.value ? <p lang="mr" className="text-lg">{trMr.value}</p>
             : <Pending><span lang="mr">या श्लोकाचा पुनरावलोकित मराठी अनुवाद अद्याप उपलब्ध नाही.</span> A reviewed Marathi translation of this verse has not been published yet.</Pending>}
         </section>
 
         <section aria-labelledby="tr-en" className="space-y-2">
-          <div className="flex flex-wrap items-center gap-2"><SectionTitle id="tr-en" en="English translation" />{trEn.value && <StatusBadge reviewed={trEn.reviewed} />}</div>
+          <div className="flex flex-wrap items-center gap-2"><SectionTitle id="tr-en" en="English translation" />{trEn.value && <StatusBadge ai={isAi} reviewed={trEn.reviewed} />}</div>
           {trEn.value ? <p className="font-serif text-lg">{trEn.value}</p>
             : <Pending>A properly licensed English translation of this verse has not been published yet. The Sanskrit and transliteration above are verified against the source.</Pending>}
         </section>
 
         {bhav.value && (
           <section aria-labelledby="bh-mr" className="space-y-2">
-            <div className="flex flex-wrap items-center gap-2"><SectionTitle id="bh-mr" en="Marathi bhāvārtha" mr="भावार्थ" /><StatusBadge reviewed={bhav.reviewed} /></div>
+            <div className="flex flex-wrap items-center gap-2"><SectionTitle id="bh-mr" en="Marathi bhāvārtha" mr="भावार्थ" /><StatusBadge ai={isAi} reviewed={bhav.reviewed} /></div>
             <p lang="mr">{bhav.value}</p>
           </section>
         )}
 
         {expl.value && (
           <section aria-labelledby="ex-en" className="space-y-2">
-            <div className="flex flex-wrap items-center gap-2"><SectionTitle id="ex-en" en="Explanation" /><StatusBadge reviewed={expl.reviewed} /></div>
+            <div className="flex flex-wrap items-center gap-2"><SectionTitle id="ex-en" en="Explanation" /><StatusBadge ai={isAi} reviewed={expl.reviewed} /></div>
             <p>{expl.value}</p>
           </section>
         )}
@@ -107,7 +109,7 @@ export function VerseReader({ verse, heading = "h1", published = null }: { verse
         )}
 
         <section aria-labelledby="words" className="space-y-3">
-          <div className="flex flex-wrap items-center gap-2"><SectionTitle id="words" en="Word-by-word meaning" mr="शब्दार्थ" />{words.value && <StatusBadge reviewed={words.reviewed} />}</div>
+          <div className="flex flex-wrap items-center gap-2"><SectionTitle id="words" en="Word-by-word meaning" mr="शब्दार्थ" />{words.value && <StatusBadge ai={isAi} reviewed={words.reviewed} />}</div>
           {words.value ? <WordMeanings words={words.value} />
             : <Pending>Word-by-word meanings for this verse are awaiting a reviewed source.</Pending>}
         </section>
@@ -128,7 +130,9 @@ export function VerseReader({ verse, heading = "h1", published = null }: { verse
           {pub?.attributions.map((a) => (
             <p key={a.id} className="mt-1">Reviewed text: {a.title} — {a.author}. {a.license}.</p>
           ))}
-          {usesDraft && <p className="mt-1">Items marked draft: original platform text — not taken from any published translation; awaiting review by a qualified editor.</p>}
+          {usesDraft && (isAi
+            ? <p className="mt-1">Items marked “AI-assisted draft”: translated directly from the Sanskrit above with AI assistance — not copied from any published translation. They have not yet been checked by a Sanskrit scholar and may contain errors; please rely on the Sanskrit text.</p>
+            : <p className="mt-1">Items marked draft: original platform text — not taken from any published translation; awaiting review by a qualified editor.</p>)}
         </section>
       </div>
 
