@@ -22,7 +22,7 @@ const letters = (s: string) => fold(s.replace(/ṃ/g, "n")).replace(/[^a-z]/g, "
  */
 export function appearsIn(word: string, haystack: string): boolean {
   return word.split(/[\s-]+/).filter(Boolean).every((part) => {
-    let stem = letters(part).replace(/[hm]$/, "").replace(/[aeiou]$/, "").replace(/[td]$/, "");
+    let stem = letters(part).replace(/[hmn]$/, "").replace(/[aeiou]$/, "").replace(/[td]$/, "");
     if (stem.length < 3) return true;
     // ś after t/d becomes ch in sandhi (tat + śreyaḥ → tacchreyaḥ); fold() reduces ch to c.
     const forms = [stem, stem.replace(/^s/, "c")];

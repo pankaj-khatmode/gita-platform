@@ -33,7 +33,8 @@ const SPEAKERS: Record<string, { sa: string; en: string; mr: string }> = {
 };
 
 const sha256 = (buf: Buffer | string) => createHash("sha256").update(buf).digest("hex");
-const iast = (s: string) => Sanscript.t(s, "devanagari", "iast");
+// sanscript writes candrabindu (ँ) as "~"; standard IAST is m̐.
+const iast = (s: string) => Sanscript.t(s, "devanagari", "iast").replace(/~/g, "m̐");
 
 async function loadSource(arg: string | undefined): Promise<Record<keyof typeof PINNED, Buffer>> {
   const out = {} as Record<keyof typeof PINNED, Buffer>;

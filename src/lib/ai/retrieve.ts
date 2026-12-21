@@ -5,7 +5,7 @@ import { fold, search } from "../search";
 
 export type Candidate = { verse: Verse; reasons: string[]; score: number };
 
-const STOP = new Set(["what","does","the","how","can","about","teach","teaches","gita","krishna","say","says","with","from","that","this","when","should","and","for","into","are","is","my","me","do","to","of","in","a","i"]);
+const STOP = new Set(["what","does","the","how","can","about","teach","teaches","gita","krishna","say","says","with","from","that","this","when","should","and","for","into","are","is","my","me","do","to","of","in","a","i","explain","explains","tell","meaning","mean","means","verse","verses","shloka","shlokas","please","give","chapter","which","where","there","their","they","them","have","will","would","your"]);
 
 export function matchTopics(question: string): Topic[] {
   const q = fold(question);
@@ -50,8 +50,9 @@ export function candidateContext(c: Candidate[]): string {
       `sanskrit: ${v.sanskrit.join(" ")}`,
       `iast: ${v.iast.join(" ")}`,
     ];
-    if (cur?.translation.en) lines.push(`platform_translation_en (draft, under review): ${cur.translation.en}`);
-    if (cur?.translation.mr) lines.push(`platform_translation_mr (draft, under review): ${cur.translation.mr}`);
+    const label = cur?.origin === "ai_draft" ? "AI-assisted draft, not yet reviewed" : "draft, under review";
+    if (cur?.translation.en) lines.push(`platform_translation_en (${label}): ${cur.translation.en}`);
+    if (cur?.translation.mr) lines.push(`platform_translation_mr (${label}): ${cur.translation.mr}`);
     lines.push("</verse>");
     return lines.join("\n");
   }).join("\n");
