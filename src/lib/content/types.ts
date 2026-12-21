@@ -24,6 +24,8 @@ export type AudioTrack = {
   artist: string;
   license: string;
   durationSec?: number;
+  /** "ai" = machine narration (always labelled in the player); default human. */
+  origin?: "human" | "ai";
 };
 
 export type Verse = {
