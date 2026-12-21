@@ -24,6 +24,7 @@ import topicsJson from "../../../content/topics.json";
 import audioJson from "../../../content/audio.json";
 import editionsJson from "../../../content/editions.json";
 import sourcesJson from "../../../content/sources.json";
+import arnoldJson from "../../../content/translations/arnold-1885.json";
 
 type RawChapter = Omit<Chapter, "titleEnglish" | "titleMarathi" | "summaryEn" | "summaryMr">;
 const RAW = [c01, c02, c03, c04, c05, c06, c07, c08, c09, c10, c11, c12, c13, c14, c15, c16, c17, c18] as unknown as RawChapter[];
@@ -101,3 +102,14 @@ export function topicsForVerse(ref: string): Topic[] {
 }
 
 export const verseUrl = (v: { chapter: number; verse: number }) => `/chapters/${v.chapter}/${v.verse}`;
+
+/** Complete public-domain chapter-level translation (Arnold 1885). Never attached to a single verse. */
+export type ChapterTranslation = {
+  chapter: number; title: string; colophon: string[];
+  passages: { speaker: string | null; speakerNote?: string; lines: string[] }[];
+  footnotes: Record<string, string>;
+};
+export const ARNOLD_EDITION = arnoldJson.edition;
+export function getArnoldChapter(n: number): ChapterTranslation | undefined {
+  return (arnoldJson.chapters as ChapterTranslation[]).find((c) => c.chapter === n);
+}

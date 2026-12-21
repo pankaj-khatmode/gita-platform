@@ -28,6 +28,7 @@ export function LoginClient() {
       <div className="rounded-xl border border-sand bg-white/80 p-5">
         <p>Signed in as <span className="font-semibold">{user}</span>.</p>
         {msg && <p role="status" className="mt-1 text-sm text-muted">{msg}</p>}
+        <p className="mt-2 text-sm"><a className="text-navy underline" href="/dashboard">My journey</a> · <a className="text-navy underline" href="/admin">Editor dashboard</a> (staff only)</p>
         <button type="button" className="mt-3 rounded-md border border-sand px-3 py-1.5 text-sm" onClick={async () => { await db.auth.signOut(); setUser(null); }}>Sign out</button>
       </div>
     );

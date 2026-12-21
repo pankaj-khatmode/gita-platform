@@ -8,7 +8,7 @@ import { ALL_VERSES, CHAPTERS, CURATED_REFS, TOPICS, getCuration, getVerseByRef 
 export type Level = "beginner" | "intermediate" | "advanced";
 export type Question = {
   id: string;
-  kind: "chapter_name" | "verse_count" | "identify_chapter" | "speaker" | "fill_blank" | "word_meaning";
+  kind: "chapter_name" | "verse_count" | "identify_chapter" | "speaker" | "fill_blank" | "word_meaning" | "custom";
   promptEn: string;
   promptMr: string;
   display?: { sanskrit?: string[]; iast?: string[] };

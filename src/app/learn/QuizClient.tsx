@@ -16,8 +16,11 @@ export function QuizClient() {
   const params = useSearchParams();
   const chapterParam = Number(params.get("chapter"));
   const chapter = chapterParam >= 1 && chapterParam <= 18 ? chapterParam : undefined;
+  const quizId = Number(params.get("quiz")) > 0 ? Number(params.get("quiz")) : undefined;
   const [chosenLevel, setLevel] = useState<Level | null>(null);
-  const level: Level | null = chosenLevel ?? (chapter ? "intermediate" : null);
+  const level: Level | null = chosenLevel ?? (chapter || quizId ? "intermediate" : null);
+  const [title, setTitle] = useState<string | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const [seed, setSeed] = useState(1);
   const [qs, setQs] = useState<Question[] | null>(null);
   const [i, setI] = useState(0);
@@ -29,10 +32,14 @@ export function QuizClient() {
   useEffect(() => {
     if (!level) return;
     let cancelled = false;
-    const url = `/api/quiz?level=${level}&seed=${seed}${chapter ? `&chapter=${chapter}` : ""}`;
-    fetch(url).then((r) => r.json()).then((d) => { if (!cancelled) { setQs(d.questions); setI(0); setPicked(null); setScore(0); setMistakes([]); setReview(false); } });
+    const url = quizId ? `/api/quiz?quiz=${quizId}` : `/api/quiz?level=${level}&seed=${seed}${chapter ? `&chapter=${chapter}` : ""}`;
+    fetch(url).then((r) => r.json()).then((d) => {
+      if (cancelled) return;
+      if (!d.questions) { setLoadError(d.error ?? "Could not load the quiz."); return; }
+      setTitle(d.title ?? null); setQs(d.questions); setI(0); setPicked(null); setScore(0); setMistakes([]); setReview(false);
+    });
     return () => { cancelled = true; };
-  }, [level, seed, chapter]);
+  }, [level, seed, chapter, quizId]);
 
   if (!level) {
     return (
@@ -48,6 +55,7 @@ export function QuizClient() {
       </ul>
     );
   }
+  if (loadError) return <p role="alert" className="text-muted">{loadError}</p>;
   if (!qs) return <p className="text-muted">Preparing questions…</p>;
 
   const done = i >= qs.length;
@@ -74,8 +82,8 @@ export function QuizClient() {
           </div>
         )}
         <div className="mt-6 flex gap-3">
-          <button type="button" onClick={() => setSeed(Math.floor(Math.random() * 1e9))} className="rounded-md bg-saffron px-4 py-2 text-white">New quiz</button>
-          {!chapter && <button type="button" onClick={() => { setLevel(null); setQs(null); }} className="rounded-md border border-sand px-4 py-2 text-navy">Change level</button>}
+          <button type="button" onClick={() => setSeed(Math.floor(Math.random() * 1e9))} className="rounded-md bg-saffron px-4 py-2 text-white">{quizId ? "Try again" : "New quiz"}</button>
+          {!chapter && !quizId && <button type="button" onClick={() => { setLevel(null); setQs(null); }} className="rounded-md border border-sand px-4 py-2 text-navy">Change level</button>}
         </div>
       </div>
     );
@@ -88,13 +96,13 @@ export function QuizClient() {
     setPicked(k);
     const correct = k === q.answer;
     if (correct) setScore((s) => s + 1); else setMistakes((m) => [...m, q]);
-    if (i === qs.length - 1) userActions.addQuizResult({ key: `${chapter ? `ch${chapter}` : level}`, score: score + (correct ? 1 : 0), total: qs.length });
+    if (i === qs.length - 1) userActions.addQuizResult({ key: quizId ? `quiz${quizId}` : `${chapter ? `ch${chapter}` : level}`, score: score + (correct ? 1 : 0), total: qs.length });
   };
 
   return (
     <div className="rounded-xl border border-sand bg-white/80 p-6">
       <div className="flex items-center justify-between text-sm text-muted">
-        <span>Question {i + 1} of {qs.length}{chapter ? ` · Chapter ${chapter}` : ` · ${level}`}</span>
+        <span>Question {i + 1} of {qs.length}{title ? ` · ${title}` : chapter ? ` · Chapter ${chapter}` : ` · ${level}`}</span>
         <span>Score {score}</span>
       </div>
       <progress className="mt-2 h-1 w-full accent-saffron" value={i} max={qs.length} aria-label="Progress" />

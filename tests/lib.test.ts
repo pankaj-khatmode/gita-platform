@@ -128,3 +128,18 @@ describe("user progress helpers", () => {
     expect(p[1]).toMatchObject({ read: 0, complete: false });
   });
 });
+
+describe("proxy chapter/verse validation", () => {
+  it("accepts real chapters and verses only", async () => {
+    const { chapterPathExists } = await import("@/proxy");
+    expect(chapterPathExists("/chapters/2")).toBe(true);
+    expect(chapterPathExists("/chapters/2/72")).toBe(true);
+    expect(chapterPathExists("/chapters/18/78")).toBe(true);
+    expect(chapterPathExists("/chapters/2/73")).toBe(false);
+    expect(chapterPathExists("/chapters/19")).toBe(false);
+    expect(chapterPathExists("/chapters/0")).toBe(false);
+    expect(chapterPathExists("/chapters/13/0")).toBe(false);
+    expect(chapterPathExists("/chapters/abc")).toBe(false);
+    expect(chapterPathExists("/chapters/2/47/extra")).toBe(true); // left to the router (404s normally)
+  });
+});

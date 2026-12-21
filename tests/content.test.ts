@@ -97,3 +97,20 @@ describe("content integrity", () => {
     expect(parseRef("19")).toBeNull();
   });
 });
+
+describe("public-domain chapter translation (Arnold 1885)", () => {
+  it("has all 18 chapters, non-empty, with every footnote marker resolved", async () => {
+    const { getArnoldChapter, ARNOLD_EDITION } = await import("@/lib/content/data");
+    expect(ARNOLD_EDITION.licenseStatus).toBe("public_domain");
+    expect(ARNOLD_EDITION.alignment).toBe("chapter");
+    for (let c = 1; c <= 18; c++) {
+      const ch = getArnoldChapter(c)!;
+      expect(ch, `chapter ${c}`).toBeTruthy();
+      expect(ch.passages.reduce((n, p) => n + p.lines.length, 0)).toBeGreaterThan(50);
+      expect(ch.colophon[0]).toMatch(/^HERE END/);
+      const refs = ch.passages.flatMap((p) => [...p.lines, p.speakerNote ? `[FN#${p.speakerNote}]` : ""].join(" ").match(/\[FN#\d+\]/g) ?? []);
+      for (const r of refs) expect(ch.footnotes[r.slice(4, -1)], `${c} ${r}`).toBeTruthy();
+      expect(ch.passages.every((p) => p.lines.every((l) => !/Gutenberg/i.test(l)))).toBe(true);
+    }
+  });
+});

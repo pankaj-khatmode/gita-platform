@@ -102,7 +102,7 @@ gita-platform/
 | `/dashboard` | Bookmarks, notes, history, progress, streak, saved answers |
 | `/login` | Supabase auth (when configured) |
 | `/about` | Sources, licenses, acknowledgements |
-| `/admin` | Admin (Phase 11) |
+| `/admin/*` | Admin: review queue, verses, chapters, audio, daily, editions, quizzes, users, AI usage, change log |
 
 ## 6. Development roadmap
 
@@ -118,7 +118,7 @@ gita-platform/
 | 8 | Auth + dashboard | local storage done; Supabase wiring needs project credentials |
 | 9 | AI assistant (RAG) | done; needs `ANTHROPIC_API_KEY` |
 | 10 | Search + quiz | done |
-| 11 | Admin dashboard | pending (needs Supabase) |
+| 11 | Admin dashboard | done (review workflow enforced in Postgres); first live run needs Supabase credentials |
 | 12 | Testing + deployment | unit + e2e tests done; deployment needs accounts |
 
 See `docs/STATUS.md` for the live checklist.

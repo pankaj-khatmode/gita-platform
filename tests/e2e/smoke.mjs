@@ -90,6 +90,21 @@ await firstArchive.click();
 await p.waitForURL(`**${href}`);
 check("daily archive opens", await seen(p.getByText(/Verse for \d{4}-\d{2}-\d{2}/)));
 
+// public-domain chapter translation
+await p.goto(`${BASE}/chapters/2`);
+await p.getByText("Read the whole chapter in English").click();
+check("Arnold chapter translation expands", await seen(p.getByText("How hath this weakness taken thee?")));
+check("Arnold footnote resolves", await seen(p.locator("#arnold-fn-2")));
+
+// admin: without Supabase the dashboard explains setup instead of exposing anything
+await p.goto(`${BASE}/admin`);
+check("admin shows setup gate", await seen(p.getByText("The admin dashboard needs Supabase")));
+await p.goto(`${BASE}/admin/verses?ref=2.47`);
+check("admin editor gated", await seen(p.getByText("The admin dashboard needs Supabase")));
+check("admin editor exposes no form", (await p.locator("textarea").count()) === 0);
+const quizApi = await p.request.get(`${BASE}/api/quiz?quiz=1`);
+check("unpublished/unknown DB quiz is 404", quizApi.status() === 404);
+
 check("no uncaught page errors", errors.length === 0, errors.join(" | "));
 await b.close();
 const failed = results.filter((r) => !r.ok).length;

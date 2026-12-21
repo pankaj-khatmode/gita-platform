@@ -1,24 +1,42 @@
 {
-  "note": "A translation is shown only if its edition has licenseStatus 'public_domain' or 'licensed' or 'original'. Edition 'platform-draft' is original text that must be reviewed by a qualified editor.",
+  "note": "A translation is shown only if its edition has licenseStatus 'public_domain', 'licensed' or 'original'. Edition 'platform-draft' is original text that must be reviewed by a qualified editor. Chapter-aligned editions are shown on chapter pages only, never attached to individual shlokas.",
   "editions": [
     {
       "id": "platform-draft",
       "title": "Platform editorial translation (draft)",
       "author": "Digital Gita Platform editorial team",
-      "languages": ["en", "mr"],
+      "languages": [
+        "en",
+        "mr"
+      ],
       "licenseStatus": "original",
       "license": "Original work of this platform. Owner to choose a license (e.g. CC BY-SA 4.0).",
       "reviewStatus": "draft_review_pending",
       "source": null
+    },
+    {
+      "id": "arnold-1885",
+      "title": "The Song Celestial (1885)",
+      "author": "Sir Edwin Arnold (1832–1904)",
+      "languages": [
+        "en"
+      ],
+      "licenseStatus": "public_domain",
+      "license": "Public domain worldwide (author died 1904).",
+      "reviewStatus": "published",
+      "alignment": "chapter",
+      "source": "Project Gutenberg eBook #2388 (checksum-pinned; see scripts/import-arnold.ts)"
     }
   ],
   "candidates": [
     {
       "id": "telang-1882",
       "title": "The Bhagavadgîtâ, trans. Kâshinâth Trimbak Telang (Sacred Books of the East, vol. 8, 1882)",
-      "languages": ["en"],
+      "languages": [
+        "en"
+      ],
       "licenseStatus": "public_domain",
-      "note": "Verse-aligned English prose translation, public domain worldwide. Not yet imported: needs a source host this environment can reach and an alignment check to the 700-verse numbering."
+      "note": "Public-domain English prose translation. Not imported: the only reachable copy (Wikisource page scans) is continuous prose without verse numbers, and the host throttled automated download. Aligning it to verses would need a human check, so it is left as a candidate."
     }
   ]
 }

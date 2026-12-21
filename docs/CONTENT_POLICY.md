@@ -6,13 +6,22 @@
    `licenseStatus` of `public_domain`, `licensed` or `original`. Never import a translation whose status is unclear.
    The source dataset's translations (Sivananda, Gambhirananda, Purohit Swami, Ramsukhdas, Tejomayananda, …) and its
    word meanings are copyrighted by their authors/publishers and are deliberately **not** imported.
-3. **Status is visible.** `draft_review_pending` content shows a badge. Only a qualified editor may change it to
-   `verified` (via PR review today; via the admin role in Supabase later).
+3. **Status is visible.** Draft content in the repository shows a "Draft · editorial review pending" badge. Content
+   entered in the admin dashboard is public only after a reviewer other than its last editor marks it `verified`,
+   and then shows a "Reviewed" badge with the edition's attribution (enforced in `0002_review_workflow.sql`).
 4. **Traditions are not silently mixed.** One edition per translation slot; comparing editions is a future feature.
 5. **Topics are editorial.** Every topic reference carries an IAST `check` substring that tests verify against the text.
 6. **Audio must be real.** `content/audio.json` lists only recordings that exist, with artist and licence.
 7. **AI output is interpretation.** The assistant may cite only retrieved verses; the server removes any other citation,
    and the UI always renders the Sanskrit from the database.
+
+## Complete public-domain translation
+Sir Edwin Arnold's *The Song Celestial* (1885; Arnold died 1904, public domain worldwide) is imported by
+`scripts/import-arnold.ts` from Project Gutenberg eBook #2388 (checksum-pinned; the Gutenberg header/licence is removed;
+two footnote-numbering typos are corrected and listed in the output). It is a **poetic, non-verse-aligned** rendering,
+so it is shown only as a whole-chapter reading on chapter pages and never attached to, or quoted as, a single shloka.
+K. T. Telang's 1882 prose translation remains a candidate: the reachable copy is unnumbered prose, and aligning it to
+verses needs a human check.
 
 ## Adding a translation edition
 1. Confirm the licence in writing (or public-domain status in the target jurisdictions).

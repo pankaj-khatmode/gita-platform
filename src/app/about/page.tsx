@@ -30,11 +30,14 @@ export default function AboutPage() {
           We do not copy published translations. A translation edition is shown only when it is public domain, licensed, or original to this
           platform, and its status is always visible. Currently {CURATED_REFS.length} verses carry original draft study notes (Marathi and English
           translation, bhāvārtha, explanation, word meanings) marked “editorial review pending”. For other verses the page shows the verified Sanskrit
-          and says plainly that a translation is not yet available.
+          and says plainly that a translation is not yet available. Every chapter can also be read in full in Sir Edwin Arnold&apos;s
+          public-domain poetic translation <em>The Song Celestial</em> (1885, from Project Gutenberg eBook #2388); because it is a free verse
+          rendering, it is shown per chapter and never attached to an individual shloka. Translations added through the editorial dashboard
+          appear only after a second person has reviewed them, with the edition and licence named on the page.
         </p>
         <ul className="list-disc space-y-1 pl-5 text-sm">
           {editions.editions.map((e) => <li key={e.id}><strong>{e.title}</strong> — {e.license} ({e.reviewStatus})</li>)}
-          {editions.candidates.map((e) => <li key={e.id}>{e.title} — {e.licenseStatus.replace("_", " ")}; planned: {e.note}</li>)}
+          {editions.candidates.map((e) => <li key={e.id}>{e.title} — {e.licenseStatus.replace("_", " ")}; not yet imported: {e.note}</li>)}
         </ul>
       </section>
 

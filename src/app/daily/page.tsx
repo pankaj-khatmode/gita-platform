@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { ALL_VERSES } from "@/lib/content";
+import { ALL_VERSES, getVerseByRef } from "@/lib/content";
+import { getDailyOverride, getPublishedOverlay } from "@/lib/content/published";
 import { dailyVerseIndex, isDateKey, previousDateKeys } from "@/lib/daily";
 import { todayKey } from "@/lib/today";
 import { VerseReader } from "@/components/verse/VerseReader";
@@ -12,7 +13,8 @@ async function Daily({ searchParams }: { searchParams: PageProps<"/daily">["sear
   const today = await todayKey();
   const q = (await searchParams).date;
   const requested = typeof q === "string" && isDateKey(q) && q <= today ? q : today;
-  const verse = ALL_VERSES[dailyVerseIndex(requested)];
+  const override = await getDailyOverride(requested);
+  const verse = (override && getVerseByRef(override)) || ALL_VERSES[dailyVerseIndex(requested)];
   const archive = previousDateKeys(today, 14);
   return (
     <>
@@ -20,7 +22,7 @@ async function Daily({ searchParams }: { searchParams: PageProps<"/daily">["sear
         <p className="text-sm font-semibold uppercase tracking-wide text-saffron">Daily Shloka · <span lang="mr">आजचा श्लोक</span></p>
         <p className="text-muted">{requested === today ? `Today, ${today} (IST)` : `Verse for ${requested}`}{requested !== today && <> · <Link className="underline" href="/daily">back to today</Link></>}</p>
       </div>
-      <VerseReader verse={verse} heading="h2" />
+      <VerseReader verse={verse} heading="h2" published={await getPublishedOverlay(verse.ref)} />
       <section className="mx-auto max-w-3xl px-4" aria-labelledby="archive">
         <h2 id="archive" className="font-serif text-xl text-navy">Previous daily verses <span lang="mr" className="text-base text-muted">· मागील श्लोक</span></h2>
         <ul className="mt-3 grid gap-2 sm:grid-cols-2">
@@ -35,7 +37,7 @@ async function Daily({ searchParams }: { searchParams: PageProps<"/daily">["sear
             );
           })}
         </ul>
-        <p className="mt-3 text-xs text-muted">The schedule is a fixed permutation of all 700 verses, so no verse repeats within a 700-day cycle.</p>
+        <p className="mt-3 text-xs text-muted">The schedule is a fixed permutation of all 700 verses, so no verse repeats within a 700-day cycle. Editors may choose a specific verse for a festival day; the archive shows the scheduled verse.</p>
       </section>
     </>
   );

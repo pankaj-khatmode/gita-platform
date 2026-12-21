@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ALL_VERSES, getCuration, getVerse } from "@/lib/content";
 import { VerseReader } from "@/components/verse/VerseReader";
+import { getPublishedOverlay } from "@/lib/content/published";
 
 export function generateStaticParams() {
   return ALL_VERSES.map((v) => ({ chapter: String(v.chapter), verse: String(v.verse) }));
@@ -23,5 +24,5 @@ export default async function VersePage({ params }: PageProps<"/chapters/[chapte
   const p = await params;
   const v = getVerse(Number(p.chapter), Number(p.verse));
   if (!v) notFound();
-  return <VerseReader verse={v} />;
+  return <VerseReader verse={v} published={await getPublishedOverlay(v.ref)} />;
 }

@@ -17,18 +17,29 @@ _Last updated: 2026-12-21_
 | Ask Bhagavad Gita: retrieval → Claude (structured output, refusal fallback) → server-side citation validation; works without a key in retrieval-only mode | `tests/ai.test.ts` (mocked), e2e (retrieval-only) |
 | Dashboard: bookmarks, favourites, notes, history, listening, progress, completed chapters, streak, saved AI answers, continue reading, export/import | unit + e2e |
 | Postgres schema + RLS (users cannot read/modify others' data; non-admins cannot edit content), audit log triggers | `supabase/tests/rls_test.sql` |
+| Complete public-domain English translation of all 18 chapters (Arnold 1885), with speakers and translator's notes, on chapter pages | `tests/content.test.ts`, e2e |
+| Admin dashboard: review queue, verse editor (translations / bhāvārtha / explanation / lesson, word meanings with live preview and checks), chapter summaries, audio upload + review, daily-verse override, editions & licences, quizzes, users & roles, AI usage, change log | unit tests of all server actions (`tests/admin-actions.test.ts`, mocked Supabase), e2e of the access gate |
+| Review workflow in Postgres: public sees only verified rows of published editions; editors cannot verify; nobody verifies their own edit; edits reset review; only summaries of chapters are editable; full audit log | `supabase/tests/review_workflow_test.sql` |
+| Database seed of all content (`supabase/seed.sql`, idempotent) | applied twice to Postgres 16 |
+| Reviewed database content shown on verse, chapter and daily pages (with "Reviewed" badge and attribution); editor-written quizzes on /learn | unit test of the mapping; build |
+| Invalid chapter/verse URLs return HTTP 404 | unit + e2e |
 | SEO: metadata per page, sitemap (all verses), robots; accessibility: skip link, landmarks, focus rings, lang attributes, reduced motion | build, manual |
 
 ## Needs your input
 - **Supabase project** (URL + anon key + service-role key) to turn on accounts, Google login, cross-device sync.
 - **Anthropic API key** to turn on AI answers (retrieval-only works now).
-- **Translations**: only 12 verses have (original, draft) translations. Options: import K. T. Telang's public-domain
-  English translation (1882), commission/licence a Marathi translation, and have a qualified editor review drafts.
+- **Verse-by-verse translations**: 12 verses have original draft translations; every chapter can be read in full in
+  Arnold's public-domain English. A verse-aligned English and a Marathi translation for all 700 verses need either a
+  licensed source or editors using the admin dashboard; a qualified reviewer must verify the drafts.
 - **Audio**: licensed recordings from an identified reciter.
 - **Illustrations**: commissioned or licensed Krishna–Arjuna artwork (an original SVG placeholder is used).
 
+## Not verified against a live service
+- The admin dashboard and the Supabase reads were not run against a real Supabase project (this build environment
+  cannot download the Supabase services). The database rules are tested on real Postgres and the server actions with a
+  mocked client; please do a first end-to-end pass after connecting Supabase (sign in → grant roles → edit → review).
+- AI answers with a real `ANTHROPIC_API_KEY` (tested with a mocked API).
+
 ## Not yet built
-- Phase 11 admin editing UI (content editor with preview, audio upload, daily override, quiz/user management, AI usage review) — schema and RLS are ready; read-only status page at `/admin`.
-- Seeding Supabase content tables from `content/` (`scripts/seed-supabase.ts`).
-- Server-side session handling via `proxy.ts` for SSR-protected pages (not needed while user pages are client-side).
-- Premium features from the brief (PDFs, offline, notifications, etc.).
+- Premium features from the brief (PDF export, offline mode, notifications, etc.).
+- Shared rate-limit store for the AI endpoint across server instances (in-memory per instance today).

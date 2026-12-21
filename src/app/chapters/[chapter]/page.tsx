@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CHAPTERS, getChapter } from "@/lib/content";
+import { ARNOLD_EDITION, CHAPTERS, getArnoldChapter, getChapter } from "@/lib/content";
+import { ChapterTranslation } from "@/components/verse/ChapterTranslation";
+import { getChapterOverride } from "@/lib/content/published";
 import { VerseListItem } from "@/components/verse/VerseListItem";
 import { SanskritBlock } from "@/components/verse/SanskritBlock";
 import { Badge, DraftBadge } from "@/components/ui/Badge";
@@ -20,6 +22,11 @@ export async function generateMetadata({ params }: PageProps<"/chapters/[chapter
 export default async function ChapterPage({ params }: PageProps<"/chapters/[chapter]">) {
   const c = getChapter(Number((await params).chapter));
   if (!c) notFound();
+  const arnold = getArnoldChapter(c.chapter);
+  const reviewed = await getChapterOverride(c.chapter);
+  const summaryEn = reviewed?.summaryEn ?? c.summaryEn;
+  const summaryMr = reviewed?.summaryMr ?? c.summaryMr;
+  const badge = (isReviewed: boolean) => (isReviewed ? <Badge tone="ok">Reviewed</Badge> : <DraftBadge />);
   return (
     <div className="mx-auto max-w-4xl px-4 py-10">
       <nav aria-label="Breadcrumb" className="text-sm text-muted"><Link href="/chapters" className="hover:underline">Chapters</Link> › {c.chapter}</nav>
@@ -39,12 +46,12 @@ export default async function ChapterPage({ params }: PageProps<"/chapters/[chap
 
       <section className="mt-8 grid gap-6 md:grid-cols-2" aria-label="Chapter summary">
         <div className="rounded-xl border border-sand bg-white/70 p-5">
-          <div className="mb-2 flex items-center gap-2"><h2 className="font-serif text-lg text-navy">Summary</h2><DraftBadge /></div>
-          <p>{c.summaryEn}</p>
+          <div className="mb-2 flex items-center gap-2"><h2 className="font-serif text-lg text-navy">Summary</h2>{badge(Boolean(reviewed?.summaryEn))}</div>
+          <p>{summaryEn}</p>
         </div>
         <div className="rounded-xl border border-sand bg-white/70 p-5">
-          <div className="mb-2 flex items-center gap-2"><h2 lang="mr" className="text-lg text-navy">सारांश</h2><DraftBadge /></div>
-          <p lang="mr">{c.summaryMr}</p>
+          <div className="mb-2 flex items-center gap-2"><h2 lang="mr" className="text-lg text-navy">सारांश</h2>{badge(Boolean(reviewed?.summaryMr))}</div>
+          <p lang="mr">{summaryMr}</p>
         </div>
       </section>
 
@@ -60,6 +67,8 @@ export default async function ChapterPage({ params }: PageProps<"/chapters/[chap
       <ol className="mt-4 grid gap-3">
         {c.verses.map((v) => <VerseListItem key={v.ref} verse={v} />)}
       </ol>
+
+      {arnold && <ChapterTranslation data={arnold} edition={ARNOLD_EDITION} />}
     </div>
   );
 }

@@ -18,6 +18,8 @@ npm run dev                  # http://localhost:3000
 | `npm run build && npm start` then `BASE=http://localhost:3000 npm run test:e2e` | end-to-end smoke test |
 | `PGURL=postgres://… npm run test:db` | apply migrations to a scratch DB and run RLS tests |
 | `npm run content:import` | re-import the Sanskrit text (checksum-verified) |
+| `npm run content:arnold` | re-import Arnold's public-domain chapter translation (checksum-verified) |
+| `npm run db:seed-sql` | regenerate `supabase/seed.sql` from `content/` |
 
 Docs: [architecture & roadmap](docs/ARCHITECTURE.md) · [content policy](docs/CONTENT_POLICY.md) ·
 [deployment & costs](docs/DEPLOYMENT.md) · [status](docs/STATUS.md)

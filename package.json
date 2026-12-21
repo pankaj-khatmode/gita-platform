@@ -12,6 +12,8 @@
     "test:db": "scripts/test-db.sh",
     "typecheck": "tsc --noEmit",
     "content:import": "tsx scripts/import-gita.ts --download",
+    "content:arnold": "tsx scripts/import-arnold.ts --download",
+    "db:seed-sql": "tsx scripts/build-seed-sql.ts",
     "check": "npm run typecheck && npm run lint && npm test"
   },
   "dependencies": {
