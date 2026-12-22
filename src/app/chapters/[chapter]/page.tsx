@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ARNOLD_EDITION, CHAPTERS, getArnoldChapter, getChapter } from "@/lib/content";
+import { ARNOLD_EDITION, CHAPTERS, getArnoldChapter, getAudio, getChapter } from "@/lib/content";
 import { ChapterTranslation } from "@/components/verse/ChapterTranslation";
 import { getChapterOverride } from "@/lib/content/published";
 import { VerseListItem } from "@/components/verse/VerseListItem";
@@ -26,6 +26,11 @@ export default async function ChapterPage({ params }: PageProps<"/chapters/[chap
   const reviewed = await getChapterOverride(c.chapter);
   const summaryEn = reviewed?.summaryEn ?? c.summaryEn;
   const summaryMr = reviewed?.summaryMr ?? c.summaryMr;
+  const firstAudio = getAudio(`${c.chapter}.1`);
+  const listen = [
+    { kind: "marathi", label: "ऐका: मराठी", lang: "mr" },
+    { kind: "english", label: "Listen: English", lang: undefined },
+  ].filter((l) => firstAudio.some((t) => t.kind === l.kind));
   const badge = (isReviewed: boolean) => (isReviewed ? <Badge tone="ok">Reviewed</Badge> : <DraftBadge />);
   return (
     <div className="mx-auto max-w-4xl px-4 py-10">
@@ -40,6 +45,11 @@ export default async function ChapterPage({ params }: PageProps<"/chapters/[chap
           <Badge>{c.verseCount} verses</Badge>
           <ChapterProgressBadge chapter={c.chapter} total={c.verseCount} />
           <Link href={`/chapters/${c.chapter}/1`} className="rounded-md bg-saffron px-4 py-1.5 text-sm text-white">Start reading</Link>
+          {listen.map((l) => (
+            <Link key={l.kind} lang={l.lang} href={`/chapters/${c.chapter}/1?kind=${l.kind}&continuous=1&autoplay=1`} className="rounded-md border border-saffron px-4 py-1.5 text-sm text-navy" title="Plays every verse of the chapter in order">
+              ▶ {l.label}
+            </Link>
+          ))}
           <Link href={`/learn?chapter=${c.chapter}`} className="rounded-md border border-sand px-4 py-1.5 text-sm text-navy">Chapter quiz</Link>
         </div>
       </header>

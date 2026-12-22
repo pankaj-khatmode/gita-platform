@@ -13,7 +13,7 @@ _Last updated: 2026-12-21_
 | Command-line audition (`scripts/audition.ts`) writing samples + a comparison page, usable before Supabase is connected | run against ElevenLabs |
 | Browser device voice (Web Speech API) removed at the owner's request | e2e |
 | Base text: 9 documented typo corrections applied on import (e.g. misplaced ि in 26 verses, श्रृ→शृ, ॐ restored in 17.23) | re-import diff, `content/sources.json` |
-| Audio player: Sanskrit / slow / Marathi / English slots, play/pause, seek, time, speed, repeat, continue to next verse, resume position, Media Session (background/lock-screen) controls, availability indicators | checked with a temporary test tone (removed) |
+| Audio player: संस्कृत / मराठी / English tabs (chanting, slow, translation, bhāvārtha, explanation), play/pause, ±10 s, previous/next verse, seek, speed, volume, repeat, continue through chapter (keeps the chosen language), resume position, Media Session controls, "AI narration" label; chapter page "Listen" buttons | e2e |
 | Daily verse: IST days, 700-day non-repeating schedule, archive | `tests/lib.test.ts`, e2e |
 | Search: reference, Sanskrit, IAST without diacritics, English/Marathi (curated), topics, chapters | unit + e2e |
 | 16 topics, every reference keyword-checked against the text | unit |
@@ -34,11 +34,9 @@ _Last updated: 2026-12-21_
 - **Anthropic API key** to turn on AI answers (retrieval-only works now).
 - **Scholarly review of the translations**: the 688 AI-assisted drafts (and the 12 original notes) need a qualified
   Sanskrit/Marathi reviewer. Reviewers can correct and verify them in the admin dashboard once Supabase is connected.
-- **Audio**: (1) approve one Marathi and one English voice in `/admin/voices` (or from the command-line samples);
-  (2) human Sanskrit recordings from a reciter who gives written permission; (3) an ElevenLabs plan with a commercial
-  licence and enough characters (≈ 300k for translations of all 700 verses).
-- **Not built yet (waits for voice approval)**: pilot batch and bulk generation with job tracking, the upgraded
-  devotional player (tabs, volume, chapter listening) and the "AI narration" label on generated tracks.
+- **Audio**: Marathi and English narration is generated with the free open model Indic Parler-TTS (voices "Varun" and
+  "Raghav", chosen by the owner's delegation; see `tools/tts/README.md`). Still needed: human Sanskrit recordings from a
+  reciter who gives written permission. A premium ElevenLabs voice can replace the narration later via `/admin/voices`.
 - **Illustrations**: commissioned or licensed Krishna–Arjuna artwork (an original SVG placeholder is used).
 
 ## Not verified against a live service

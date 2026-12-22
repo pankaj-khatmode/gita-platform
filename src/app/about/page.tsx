@@ -52,8 +52,10 @@ export default function AboutPage() {
         <h2 className="font-serif text-2xl text-navy">Audio</h2>
         <p>
           Sanskrit recitation is published only as a human recording by an identified reciter, with the reciter&apos;s permission.
-          Marathi and English narration may be generated with a premium AI voice that an administrator has auditioned and approved;
-          such recordings are labelled as AI narration, are checked by a reviewer before publication, and are never used for Sanskrit.
+          The Marathi and English translations are read by an AI voice: Indic Parler-TTS, an open-source speech model by AI4Bharat
+          (IIT Madras), released under the Apache-2.0 licence. Each clip is labelled &ldquo;AI narration&rdquo; in the player and was
+          checked automatically before publication (speaking rate, silence, and a speech-recognition comparison with the written
+          text); clips that failed these checks are not published. AI voices are never used for Sanskrit.
           Until a verse&apos;s audio has been published, the page says that it is being prepared.
         </p>
       </section>

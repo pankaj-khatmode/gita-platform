@@ -1,5 +1,6 @@
 // End-to-end smoke test. Usage: BASE=http://localhost:3000 node tests/e2e/smoke.mjs
 import { createRequire } from "node:module";
+import { readFileSync } from "node:fs";
 // Uses the project dependency if installed, else a globally installed Playwright.
 const { chromium } = createRequire(import.meta.url)("playwright");
 const BASE = process.env.BASE ?? "http://localhost:3000";
@@ -19,7 +20,22 @@ await p.goto(`${BASE}/chapters/2/47`);
 check("2.47 shows Devanagari", await seen(p.getByText("कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।")));
 check("2.47 shows draft badge", (await p.getByText("Draft · editorial review pending").count()) > 0);
 check("device voice removed", (await p.getByRole("button", { name: "Listen" }).count()) === 0);
-check("audio shown as in preparation", await seen(p.getByText(/is being prepared/)));
+{
+  const manifest = JSON.parse(readFileSync(new URL("../../content/audio.json", import.meta.url), "utf8"));
+  const has247 = manifest.tracks.some((t) => t.ref === "2.47");
+  if (!has247) check("audio shown as in preparation", await seen(p.getByText(/is being prepared/)));
+  else {
+    check("AI narration labelled", await seen(p.getByText("AI narration", { exact: true })));
+    check("Sanskrit tab not AI (disabled until human recording)", await p.getByRole("tab", { name: /संस्कृत/ }).isDisabled());
+    await p.getByRole("button", { name: "Play" }).click();
+    await p.waitForTimeout(2500);
+    const t = await p.locator("audio").evaluate((a) => a.currentTime);
+    check("narration actually plays", t > 0.5, `(t=${t.toFixed(2)}s)`);
+    await p.getByRole("button", { name: "Pause" }).click();
+    await p.getByRole("tab", { name: "English" }).click();
+    check("English tab switches recording", (await p.locator("audio").getAttribute("src"))?.endsWith("2.47-english.mp3"));
+  }
+}
 
 // bookmark + favourite + note persist across reload
 await p.getByRole("button", { name: "Bookmark" }).click();

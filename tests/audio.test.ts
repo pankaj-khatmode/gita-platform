@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { synthesizeWithProfile, type VoiceProfile } from "@/lib/audio/generate";
-import { cleanForSpeech, narrationHash, narrationText } from "@/lib/audio/narration";
+import { cleanForSpeech, narrationHash, narrationText, speakableIast } from "@/lib/audio/narration";
 import { elevenLabs } from "@/lib/audio/providers/elevenlabs";
 import { withRetry } from "@/lib/audio/retry";
 import { DEFAULT_SETTINGS, ProviderError, type TtsProvider } from "@/lib/audio/types";
@@ -69,6 +69,12 @@ describe("narration text", () => {
   it("removes markup and turns dandas into pauses", () => {
     expect(cleanForSpeech("**Karma** yoga [3]", "en")).toBe("Karma yoga");
     expect(cleanForSpeech("कर्म कर । फळ नको", "mr")).toBe("कर्म कर. फळ नको");
+  });
+  it("spells IAST names for the English voice only, leaving plain English words alone", () => {
+    expect(speakableIast("Dhṛtarāṣṭra said: O Sañjaya, Cekitāna and Śaibya; accept the dharma"))
+      .toBe("Dhritarashtra said: O Sanjaya, Chekitana and Shaibya; accept the dharma");
+    expect(cleanForSpeech("Kṛṣṇa", "en")).toBe("Krishna");
+    expect(cleanForSpeech("कृष्ण", "mr")).toBe("कृष्ण");
   });
   it("hash changes with voice, model or settings", () => {
     const base = { text: "t", provider: "elevenlabs", voiceId: "v", modelId: "m", settings: DEFAULT_SETTINGS };
