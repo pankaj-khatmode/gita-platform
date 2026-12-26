@@ -78,3 +78,29 @@ describe("triageFeedback", () => {
     expect((await run({ id, status: "resolved" })).get("error")).toMatch(/permission/);
   });
 });
+
+describe("saveGuide", () => {
+  const run = async (fn: (fd: FormData) => Promise<void>, fields: Record<string, string>) => {
+    try { await fn(form(fields)); } catch (e) { if (e instanceof Redirect) return new URL(e.url, "http://x").searchParams; throw e; }
+    throw new Error("no redirect");
+  };
+  it("saves an editor's change unpublished, publishes for an admin, and rejects bad JSON or wrong verses without writing", async () => {
+    const { saveGuide } = await import("@/app/admin/actions");
+    const { LIFE_SITUATIONS } = await import("@/lib/content/guides");
+    const g = LIFE_SITUATIONS[1];
+    const as = (roles: string[]) => { const db = fakeDb(); requireRole.mockResolvedValue({ db, userId: "u", roles }); return db; };
+
+    let db = as(["editor"]);
+    expect((await run(saveGuide, { kind: "life", json: JSON.stringify(g), publish: "on" })).get("msg")).toMatch(/unpublished/);
+    expect(op(db.calls[0], "upsert")?.[1]).toMatchObject({ kind: "life", slug: g.slug, is_published: false });
+
+    db = as(["admin"]);
+    expect((await run(saveGuide, { kind: "life", json: JSON.stringify(g), publish: "on" })).get("msg")).toMatch(/published/);
+    expect(op(db.calls[0], "upsert")?.[1]).toMatchObject({ is_published: true });
+
+    db = as(["admin"]);
+    expect((await run(saveGuide, { kind: "life", json: "{not json" })).get("error")).toMatch(/JSON/);
+    expect((await run(saveGuide, { kind: "life", json: JSON.stringify({ ...g, verses: [{ ref: "2.47", check: "abhyāsena" }] }) })).get("error")).toMatch(/wrong verse/);
+    expect(db.calls).toHaveLength(0);
+  });
+});

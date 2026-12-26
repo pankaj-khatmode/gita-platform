@@ -129,3 +129,17 @@ export async function getPublishedQuizQuestions(id: number) {
     return null;
   }
 }
+
+/** Published topic / everyday-life guides from the admin dashboard (raw; validate with mergeGuides). */
+export async function getPublishedGuides(kind: "life" | "topic"): Promise<{ slug: string; data: unknown }[]> {
+  "use cache";
+  cacheTag("guides");
+  cacheLife("hours");
+  if (!supabaseConfigured()) return [];
+  try {
+    const { data } = await anon().from("content_guides").select("slug, data").eq("kind", kind).eq("is_published", true);
+    return (data ?? []) as { slug: string; data: unknown }[];
+  } catch {
+    return [];
+  }
+}

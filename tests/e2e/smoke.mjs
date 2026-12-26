@@ -129,6 +129,20 @@ check("voice audition gated", await seen(p.getByText("The admin dashboard needs 
 await p.goto(`${BASE}/admin/feedback`);
 check("reports page gated", await seen(p.getByText("The admin dashboard needs Supabase")) && (await p.getByText("Internal note").count()) === 0);
 
+// Gita for Everyday Life
+await p.goto(`${BASE}/life`);
+check("life: situations listed", (await p.locator("a[href^='/life/']").count()) >= 12);
+await p.getByRole("link", { name: /Anger/ }).first().click();
+check("life: verse with Sanskrit", await seen(p.getByText("क्रोधाद्भवति", { exact: false })));
+check("life: reflection labelled editorial", await seen(p.getByText("Editorial interpretation · review pending")));
+await p.getByRole("button", { name: /I did this today/ }).click();
+await p.reload();
+check("life: practice tracked across reload", await seen(p.getByRole("button", { name: /Done today/ })));
+await p.goto(`${BASE}/life/does-not-exist`);
+check("life: unknown situation 404", await seen(p.getByText(/not found|could not be found/i)));
+await p.goto(`${BASE}/admin/guides`);
+check("guides admin gated", await seen(p.getByText("The admin dashboard needs Supabase")) && (await p.locator("textarea[name=json]").count()) === 0);
+
 // reader feedback: verse report form (without a database it says so instead of pretending to store)
 await p.goto(`${BASE}/chapters/2/47`);
 await p.getByText("Report an issue with this verse").click();

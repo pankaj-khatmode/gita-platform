@@ -76,3 +76,11 @@ body {
   header, footer, nav, .no-print { display: none !important; }
   body { background: white; }
 }
+
+/* Gentle entrance for card grids: a short fade + rise, staggered. Disabled for reduced motion. */
+@keyframes gita-rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.reveal > * { animation: gita-rise 0.5s ease-out both; }
+.reveal > *:nth-child(2) { animation-delay: 40ms; } .reveal > *:nth-child(3) { animation-delay: 80ms; }
+.reveal > *:nth-child(4) { animation-delay: 120ms; } .reveal > *:nth-child(5) { animation-delay: 160ms; }
+.reveal > *:nth-child(n + 6) { animation-delay: 200ms; }
+@media (prefers-reduced-motion: reduce) { .reveal > * { animation: none; } }

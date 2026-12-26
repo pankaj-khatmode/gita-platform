@@ -54,6 +54,23 @@ export type Chapter = {
   verses: Verse[];
 };
 
+export type GuideVerse = { ref: string; check: string };
+
+/** "Gita for Everyday Life": a real-life situation, checked verses, and original editorial reflection + practice. */
+export type LifeSituation = {
+  slug: string;
+  icon?: string;
+  titleEn: string;
+  titleMr: string;
+  promptEn: string;
+  promptMr: string;
+  verses: GuideVerse[];
+  reflectionEn: string;
+  reflectionMr: string;
+  practiceEn: string;
+  practiceMr: string;
+};
+
 export type Topic = {
   slug: string;
   titleEn: string;

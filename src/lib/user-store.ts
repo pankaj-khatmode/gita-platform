@@ -9,6 +9,9 @@ export type Bookmark = { ref: string; favourite: boolean; at: number };
 export type Activity = { ref: string; kind: "read" | "listen"; at: number };
 export type SavedAnswer = { id: string; question: string; refs: string[]; summary: string; at: number };
 export type QuizResult = { key: string; score: number; total: number; at: number };
+/** Leitner box (1–5) and next review time for a word flashcard. */
+export type CardState = { box: number; due: number; seen: number; correct: number };
+export type Goal = { versesPerDay: number; plan?: { id: string; startedAt: number } };
 export type UserData = {
   version: 1;
   bookmarks: Bookmark[];
@@ -17,10 +20,15 @@ export type UserData = {
   savedAnswers: SavedAnswer[];
   quizResults: QuizResult[];
   audioPositions: Record<string, number>;
+  /** Everyday-life practices: slug → local days (YYYY-MM-DD) on which the reader did it. */
+  practices: Record<string, string[]>;
+  /** Word flashcards: "ref#index" → state. */
+  cards: Record<string, CardState>;
+  goal: Goal | null;
 };
 
 const KEY = "gita.user.v1";
-const EMPTY: UserData = { version: 1, bookmarks: [], notes: {}, activity: [], savedAnswers: [], quizResults: [], audioPositions: {} };
+const EMPTY: UserData = { version: 1, bookmarks: [], notes: {}, activity: [], savedAnswers: [], quizResults: [], audioPositions: {}, practices: {}, cards: {}, goal: null };
 let state: UserData = EMPTY;
 let loaded = false;
 const listeners = new Set<() => void>();
@@ -98,6 +106,20 @@ export const userActions = {
     const s = getUserData();
     commit({ ...s, audioPositions: { ...s.audioPositions, [key]: Math.floor(sec) } });
   },
+  togglePracticeDay(slug: string, day: string) {
+    const s = getUserData();
+    const days = s.practices[slug] ?? [];
+    const next = days.includes(day) ? days.filter((d) => d !== day) : [...days, day].sort().slice(-366);
+    commit({ ...s, practices: { ...s.practices, [slug]: next } });
+  },
+  reviewCard(key: string, correct: boolean, at = now()) {
+    const s = getUserData();
+    commit({ ...s, cards: { ...s.cards, [key]: nextCard(s.cards[key], correct, at) } });
+  },
+  setGoal(goal: Goal | null) {
+    const s = getUserData();
+    commit({ ...s, goal });
+  },
   importData(data: UserData) { commit({ ...EMPTY, ...data }); },
   clearAll() { commit(EMPTY); },
 };
@@ -124,4 +146,22 @@ export function chapterProgress(activity: Activity[], chapterVerseCounts: number
     for (let v = 1; v <= count; v++) if (read.has(`${i + 1}.${v}`)) n++;
     return { chapter: i + 1, read: n, total: count, complete: n === count };
   });
+}
+
+/** Leitner spacing: a correct answer moves the card up a box (review after 1, 2, 4, 8, 16 days); a miss returns it to box 1. */
+export const BOX_DAYS = [0, 1, 2, 4, 8, 16];
+export function nextCard(prev: CardState | undefined, correct: boolean, at: number): CardState {
+  const box = correct ? Math.min((prev?.box ?? 0) + 1, 5) : 1;
+  const wait = correct ? BOX_DAYS[box] * 86400000 : 10 * 60000; // missed cards come back in 10 minutes
+  return { box, due: at + wait, seen: (prev?.seen ?? 0) + 1, correct: (prev?.correct ?? 0) + (correct ? 1 : 0) };
+}
+
+/** Consecutive days (ending today or yesterday) on which a practice was done. */
+export function practiceStreak(days: string[], today = Date.now()): number {
+  const set = new Set(days);
+  let streak = 0;
+  let cursor = today;
+  if (!set.has(localDayKey(cursor))) cursor -= 86400000;
+  while (set.has(localDayKey(cursor))) { streak++; cursor -= 86400000; }
+  return streak;
 }

@@ -1,0 +1,251 @@
+{
+  "note": "Gita for Everyday Life. Reflections and practices are original editorial text (not scripture, not copied), status draft_review_pending. Every verse reference carries an IAST 'check' substring that tests verify against the Sanskrit.",
+  "status": "draft_review_pending",
+  "situations": [
+    {
+      "slug": "stress-about-results",
+      "icon": "🌊",
+      "titleEn": "Stress and worry about results",
+      "titleMr": "निकालाची चिंता आणि ताण",
+      "promptEn": "When I keep worrying about how things will turn out",
+      "promptMr": "काय होईल याची सतत काळजी वाटते तेव्हा",
+      "verses": [
+        { "ref": "2.47", "check": "karmaṇyevādhikāraste" },
+        { "ref": "2.48", "check": "samatvaṃ yoga" },
+        { "ref": "2.14", "check": "mātrāsparśāstu" }
+      ],
+      "reflectionEn": "Krishna separates two things we usually tie together: the effort, which is in our hands, and the outcome, which depends on many causes. Worry grows when the mind lives in the result before it has arrived. Giving full attention to the work itself, and accepting success and failure with the same steadiness (2.48), loosens that grip without making us careless. Pleasant and painful experiences come and go (2.14); they can be endured without being believed to be permanent.",
+      "reflectionMr": "कृष्ण दोन गोष्टी वेगळ्या करतात, ज्या आपण नेहमी एकत्र बांधतो: प्रयत्न, जो आपल्या हातात आहे, आणि परिणाम, जो अनेक कारणांवर अवलंबून असतो. परिणाम येण्याआधीच मन त्यात जगू लागले की चिंता वाढते. संपूर्ण लक्ष कामावर ठेवणे आणि यश-अपयश समभावाने स्वीकारणे (२.४८) यामुळे ही पकड सैल होते, आणि तरीही आपण बेफिकीर होत नाही. सुख-दुःखाचे अनुभव येतात आणि जातात (२.१४); ते कायमचे आहेत असे न मानता सहन करता येतात.",
+      "practiceEn": "Before starting a task today, write one line: \"My part is…\" (the effort) and one line: \"Not in my hands…\" (the outcome). Then work for 25 minutes on only the first line.",
+      "practiceMr": "आज एखादे काम सुरू करण्यापूर्वी एक ओळ लिहा: \"माझा भाग…\" (प्रयत्न) आणि दुसरी ओळ: \"माझ्या हातात नाही…\" (परिणाम). नंतर २५ मिनिटे फक्त पहिल्या ओळीवर काम करा."
+    },
+    {
+      "slug": "anger",
+      "icon": "🔥",
+      "titleEn": "Anger",
+      "titleMr": "राग",
+      "promptEn": "When anger takes over and I say or do things I regret",
+      "promptMr": "राग अनावर होतो आणि नंतर पश्चात्ताप होतो तेव्हा",
+      "verses": [
+        { "ref": "2.62", "check": "kāmātkrodho" },
+        { "ref": "2.63", "check": "krodhādbhavati saṃmohaḥ" },
+        { "ref": "5.23", "check": "kāmakrodhodbhavaṃ vegaṃ" }
+      ],
+      "reflectionEn": "The Gita traces anger as a chain: dwelling on something leads to attachment, attachment to desire, frustrated desire to anger, anger to confusion, confusion to loss of memory and judgement (2.62–63). Seeing the chain helps, because it can be interrupted early, long before the outburst. The verse 5.23 praises the person who can bear the surge of desire and anger here, in this life; it asks for patience with the wave, not denial that the wave exists.",
+      "reflectionMr": "गीता रागाची साखळी दाखवते: एखाद्या गोष्टीचे सतत चिंतन केल्याने आसक्ती, आसक्तीतून इच्छा, अपूर्ण इच्छेतून राग, रागातून मोह, मोहातून स्मृती आणि विवेकाचा नाश (२.६२–६३). ही साखळी ओळखली की ती सुरुवातीलाच तोडता येते, उद्रेक होण्याच्या खूप आधी. ५.२३ हा श्लोक, जो या जीवनातच काम-क्रोधाचा वेग सहन करू शकतो त्याचे कौतुक करतो; लाट नाकारायला नव्हे, तर ती ओसरेपर्यंत धीर धरायला सांगतो.",
+      "practiceEn": "When you feel the heat rising, name the link in the chain you are at (\"I am dwelling\", \"I want\", \"I am angry\"), take five slow breaths, and postpone any reply by ten minutes.",
+      "practiceMr": "राग चढतो आहे असे वाटले की आपण साखळीच्या कोणत्या कडीवर आहोत ते मनात म्हणा (\"मी त्याचेच चिंतन करतो आहे\", \"मला हवे आहे\", \"मला राग आला आहे\"), पाच संथ श्वास घ्या आणि उत्तर दहा मिनिटे पुढे ढकला."
+    },
+    {
+      "slug": "fear-and-uncertainty",
+      "icon": "🕯️",
+      "titleEn": "Fear and uncertainty",
+      "titleMr": "भीती आणि अनिश्चितता",
+      "promptEn": "When the future feels uncertain and I am afraid",
+      "promptMr": "भविष्य अनिश्चित वाटते आणि भीती वाटते तेव्हा",
+      "verses": [
+        { "ref": "2.20", "check": "na jāyate mriyate" },
+        { "ref": "4.10", "check": "vītarāgabhayakrodhā" },
+        { "ref": "9.22", "check": "yogakṣemaṃ vahāmyaham" },
+        { "ref": "18.66", "check": "mā śucaḥ" }
+      ],
+      "reflectionEn": "Much fear is fear of loss, and at its root, of our own ending. The Gita answers first with a teaching about the self that is not born and does not die (2.20), and then with a relationship: those who turn to the Lord with undivided attention are told that their welfare is carried (9.22), and Arjuna is told plainly, \"do not grieve\" (18.66). Whatever one's beliefs, the verses point to a steadiness that does not depend on everything going right.",
+      "reflectionMr": "बरीचशी भीती ही काहीतरी गमावण्याची असते, आणि मुळाशी स्वतःच्या अंताची. गीता प्रथम न जन्मणाऱ्या आणि न मरणाऱ्या आत्म्याविषयी शिकवण देते (२.२०), आणि नंतर एका नात्याविषयी सांगते: जे अनन्यभावाने भगवंताकडे वळतात त्यांचा योगक्षेम तो वाहतो (९.२२), आणि अर्जुनाला स्पष्ट सांगितले जाते, \"शोक करू नकोस\" (१८.६६). श्रद्धा कोणतीही असो, हे श्लोक अशा स्थिरतेकडे निर्देश करतात जी सर्व काही मनासारखे होण्यावर अवलंबून नसते.",
+      "practiceEn": "Write down the fear in one sentence. Next to it, write one small thing you can do about it today, and one thing you will hand over. Read 9.22 slowly, once in the morning and once at night.",
+      "practiceMr": "भीती एका वाक्यात लिहा. त्याच्या शेजारी आज त्यासाठी करता येईल अशी एक छोटी गोष्ट, आणि सोडून देता येईल अशी एक गोष्ट लिहा. ९.२२ हा श्लोक सकाळी एकदा आणि रात्री एकदा सावकाश वाचा."
+    },
+    {
+      "slug": "grief-and-loss",
+      "icon": "🌙",
+      "titleEn": "Grief and loss",
+      "titleMr": "दुःख आणि वियोग",
+      "promptEn": "When I have lost someone or something dear",
+      "promptMr": "प्रिय व्यक्ती किंवा गोष्ट गमावली आहे तेव्हा",
+      "verses": [
+        { "ref": "2.11", "check": "aśocyānanvaśocastvaṃ" },
+        { "ref": "2.13", "check": "dehino'sminyathā dehe" },
+        { "ref": "2.22", "check": "vāsāṃsi jīrṇāni" },
+        { "ref": "2.27", "check": "jātasya hi dhruvo mṛtyur" }
+      ],
+      "reflectionEn": "The Gita's teaching begins at Arjuna's grief. Krishna does not shame him; he widens his view. The body passes through childhood, youth and age, and the embodied self passes on as a person changes worn-out clothes (2.13, 2.22). Death is certain for what is born (2.27). These verses do not ask us to stop loving; they offer a larger frame in which love and loss can both be held. Grief takes its own time.",
+      "reflectionMr": "गीतेची शिकवण अर्जुनाच्या शोकापासून सुरू होते. कृष्ण त्याला लाजवत नाहीत; त्याची दृष्टी विशाल करतात. शरीर बालपण, तारुण्य आणि वार्धक्यातून जाते, आणि जुनी वस्त्रे टाकून नवी घ्यावी तसा देही पुढे जातो (२.१३, २.२२). जो जन्मला त्याचा मृत्यू निश्चित आहे (२.२७). हे श्लोक प्रेम थांबवायला सांगत नाहीत; प्रेम आणि वियोग दोन्ही सामावणारी मोठी चौकट देतात. दुःखाला स्वतःचा वेळ लागतो.",
+      "practiceEn": "Set aside a quiet ten minutes. Light a lamp if that is your custom, remember one thing you are grateful for in the person or thing you lost, and read 2.22 aloud. If grief feels unbearable or lasts very long, please talk to someone you trust or a counsellor.",
+      "practiceMr": "शांत दहा मिनिटे काढा. तुमच्या परंपरेप्रमाणे दिवा लावा, गमावलेल्या व्यक्तीबद्दल किंवा गोष्टीबद्दल कृतज्ञता वाटणारी एक आठवण मनात आणा आणि २.२२ मोठ्याने वाचा. दुःख असह्य वाटत असेल किंवा फार काळ टिकत असेल, तर विश्वासू व्यक्तीशी किंवा समुपदेशकाशी जरूर बोला."
+    },
+    {
+      "slug": "confusion-and-decisions",
+      "icon": "🧭",
+      "titleEn": "Confusion and hard decisions",
+      "titleMr": "गोंधळ आणि कठीण निर्णय",
+      "promptEn": "When I do not know what the right thing to do is",
+      "promptMr": "काय करणे योग्य आहे हे कळत नाही तेव्हा",
+      "verses": [
+        { "ref": "2.7", "check": "kārpaṇyadoṣopahatasvabhāvaḥ" },
+        { "ref": "3.35", "check": "śreyānsvadharmo" },
+        { "ref": "18.63", "check": "vimṛśyaitadaśeṣeṇa" },
+        { "ref": "18.73", "check": "naṣṭo mohaḥ" }
+      ],
+      "reflectionEn": "Arjuna's turning point is honesty: \"my mind is confused about duty; tell me what is truly better\" (2.7). Admitting confusion and asking for guidance is where clarity begins. The Gita favours one's own path, even imperfectly followed, over imitating another's (3.35). And after the whole teaching Krishna does not command; he says, \"reflect on this fully, then do as you wish\" (18.63). Good decisions combine guidance with one's own careful reflection.",
+      "reflectionMr": "अर्जुनाच्या बदलाची सुरुवात प्रामाणिकपणापासून होते: \"धर्माविषयी माझे मन गोंधळले आहे; खरोखर श्रेयस्कर काय ते सांग\" (२.७). गोंधळ मान्य करणे आणि मार्गदर्शन मागणे ही स्पष्टतेची सुरुवात आहे. दुसऱ्याचे अनुकरण करण्यापेक्षा, अपूर्णपणे का होईना, स्वतःचा धर्म श्रेष्ठ असे गीता सांगते (३.३५). आणि संपूर्ण उपदेशानंतर कृष्ण आज्ञा देत नाहीत; म्हणतात, \"यावर पूर्ण विचार कर आणि मग तुला योग्य वाटेल तसे कर\" (१८.६३). चांगल्या निर्णयात मार्गदर्शन आणि स्वतःचा सखोल विचार दोन्ही असतात.",
+      "practiceEn": "Write the decision as a question. List what each option asks of you, not only what it gives you. Ask one wise person for advice, then give yourself a fixed time to reflect before deciding (18.63).",
+      "practiceMr": "निर्णय एका प्रश्नाच्या रूपात लिहा. प्रत्येक पर्याय तुम्हाला काय देतो एवढेच नव्हे, तर तुमच्याकडून काय मागतो तेही लिहा. एका जाणत्या व्यक्तीचा सल्ला घ्या आणि निर्णयापूर्वी विचारासाठी ठरावीक वेळ द्या (१८.६३)."
+    },
+    {
+      "slug": "failure-and-setbacks",
+      "icon": "🌱",
+      "titleEn": "Failure and setbacks",
+      "titleMr": "अपयश आणि अडथळे",
+      "promptEn": "When I have failed and feel like giving up",
+      "promptMr": "अपयश आले आहे आणि सगळे सोडून द्यावेसे वाटते तेव्हा",
+      "verses": [
+        { "ref": "2.38", "check": "sukhaduḥkhe same kṛtvā" },
+        { "ref": "2.40", "check": "nehābhikramanāśo'sti" },
+        { "ref": "6.40", "check": "kalyāṇakṛt" }
+      ],
+      "reflectionEn": "Gain and loss, victory and defeat are to be met with the same mind (2.38). The Gita adds a reassurance: on this path no effort is lost, and even a little of it protects from great fear (2.40). When Arjuna asks what happens to one who tries and falls short, Krishna answers that one who does good never comes to a bad end (6.40). A setback is not the end of the story.",
+      "reflectionMr": "लाभ-हानी, जय-पराजय यांना एकाच मनाने सामोरे जावे (२.३८). गीता आश्वासनही देते: या मार्गावर कोणताही प्रयत्न वाया जात नाही, आणि थोडासा धर्मही मोठ्या भयापासून वाचवतो (२.४०). प्रयत्न करूनही जो कमी पडतो त्याचे काय होते, असे अर्जुन विचारतो तेव्हा कृष्ण सांगतात की कल्याणकारी कर्म करणाऱ्याची कधीही दुर्गती होत नाही (६.४०). एक अडथळा म्हणजे कथेचा शेवट नव्हे.",
+      "practiceEn": "Write three lines: what happened, what you learned, and the smallest next step. Take that step today, however small.",
+      "practiceMr": "तीन ओळी लिहा: काय घडले, त्यातून काय शिकलो, आणि पुढचे सर्वात छोटे पाऊल. ते पाऊल आजच उचला, कितीही लहान असले तरी."
+    },
+    {
+      "slug": "self-doubt",
+      "icon": "🪔",
+      "titleEn": "Self-doubt and low confidence",
+      "titleMr": "आत्मविश्वासाचा अभाव",
+      "promptEn": "When I feel weak, small or not good enough",
+      "promptMr": "स्वतःला कमकुवत किंवा अपुरे वाटते तेव्हा",
+      "verses": [
+        { "ref": "2.3", "check": "hṛdayadaurbalyaṃ" },
+        { "ref": "6.5", "check": "uddharedātmanā" },
+        { "ref": "6.6", "check": "bandhurātmā" }
+      ],
+      "reflectionEn": "Krishna calls Arjuna's collapse \"petty weakness of heart\" and asks him to stand up (2.3). It is a call to his real strength, not an insult. Then comes one of the Gita's most practical teachings: lift yourself by yourself, do not lower yourself; the mind can be your friend or your enemy (6.5–6). Self-respect is something we build through how we treat ourselves each day.",
+      "reflectionMr": "कृष्ण अर्जुनाच्या खचण्याला \"हृदयाची क्षुद्र दुर्बलता\" म्हणतात आणि त्याला उठून उभे राहायला सांगतात (२.३). हा अपमान नव्हे, तर त्याच्या खऱ्या सामर्थ्याला दिलेली हाक आहे. नंतर गीतेची एक अत्यंत व्यावहारिक शिकवण येते: स्वतःच स्वतःचा उद्धार करावा, स्वतःला खाली खेचू नये; मन हे आपले मित्रही असू शकते आणि शत्रूही (६.५–६). आत्मसन्मान आपण रोज स्वतःशी कसे वागतो यातून घडतो.",
+      "practiceEn": "Notice one harsh thing you say to yourself today. Rewrite it as a friend would say it. Read 6.5 each morning this week.",
+      "practiceMr": "आज स्वतःला उद्देशून बोललेले एक कठोर वाक्य लक्षात घ्या. तेच वाक्य एखादा मित्र कसे म्हणेल तसे पुन्हा लिहा. या आठवड्यात रोज सकाळी ६.५ वाचा."
+    },
+    {
+      "slug": "restless-mind",
+      "icon": "🧘",
+      "titleEn": "A restless mind and poor focus",
+      "titleMr": "चंचल मन आणि एकाग्रतेचा अभाव",
+      "promptEn": "When my mind keeps wandering and I cannot concentrate",
+      "promptMr": "मन सतत भटकते आणि एकाग्रता होत नाही तेव्हा",
+      "verses": [
+        { "ref": "6.34", "check": "cañcalaṃ hi manaḥ" },
+        { "ref": "6.35", "check": "abhyāsena tu kaunteya" },
+        { "ref": "6.26", "check": "yato yato niścarati" },
+        { "ref": "6.19", "check": "yathā dīpo nivātastho" }
+      ],
+      "reflectionEn": "Arjuna says what many of us feel: the mind is restless and as hard to hold as the wind (6.34). Krishna agrees, and then gives the method: practice and detachment (6.35). Wherever the mind wanders, gently bring it back (6.26). The image of a lamp in a windless place (6.19) describes where this leads: not force, but stillness.",
+      "reflectionMr": "आपल्यापैकी अनेकांना वाटते तेच अर्जुन म्हणतो: मन चंचल आहे आणि वाऱ्यासारखे पकडणे कठीण आहे (६.३४). कृष्ण ते मान्य करतात आणि उपाय सांगतात: अभ्यास आणि वैराग्य (६.३५). मन जिथे जिथे भटकेल तिथून त्याला हळुवारपणे परत आणावे (६.२६). निर्वात जागेतील दिव्याची उपमा (६.१९) याचे फळ सांगते: बळजबरी नव्हे, तर स्थिरता.",
+      "practiceEn": "Sit for five minutes and follow your breath. Each time the mind wanders, notice it without blame and return (6.26). Count the returns, not the minutes; each return is the practice.",
+      "practiceMr": "पाच मिनिटे बसा आणि श्वासाकडे लक्ष द्या. मन भटकेल तेव्हा स्वतःला दोष न देता ते लक्षात घ्या आणि परत या (६.२६). मिनिटे नव्हे, परत येण्याची संख्या मोजा; प्रत्येक वेळी परत येणे हाच अभ्यास आहे."
+    },
+    {
+      "slug": "healthy-habits",
+      "icon": "🍃",
+      "titleEn": "Discipline and healthy habits",
+      "titleMr": "शिस्त आणि आरोग्यदायी सवयी",
+      "promptEn": "When my eating, sleep and routine are out of balance",
+      "promptMr": "आहार, झोप आणि दिनक्रम बिघडला आहे तेव्हा",
+      "verses": [
+        { "ref": "6.16", "check": "nātyaśnatastu" },
+        { "ref": "6.17", "check": "yuktāhāravihārasya" },
+        { "ref": "17.8", "check": "āyuḥsattvabalārogya" }
+      ],
+      "reflectionEn": "The Gita's discipline is moderation, not harshness. Yoga is not for one who eats too much or too little, or who sleeps too much or too little (6.16). It removes sorrow for one who is balanced in food, recreation, work, sleep and waking (6.17). Wholesome food is described by what it does: it increases life, clarity, strength and health (17.8).",
+      "reflectionMr": "गीतेची शिस्त म्हणजे कठोरता नव्हे, तर संयम. जो अति खातो किंवा मुळीच खात नाही, अति झोपतो किंवा फार जागतो, त्याला योग साधत नाही (६.१६). ज्याचा आहार, विहार, कर्म, झोप आणि जागरण संतुलित आहे, त्याचे दुःख योग दूर करतो (६.१७). सात्त्विक आहाराचे वर्णन त्याच्या परिणामांतून केले आहे: तो आयुष्य, सत्त्व, बळ आणि आरोग्य वाढवतो (१७.८).",
+      "practiceEn": "Choose one area only (sleep, food or screen time) and make it 10% more balanced this week, for example a fixed bedtime. Review it on the seventh day.",
+      "practiceMr": "फक्त एकच क्षेत्र निवडा (झोप, आहार किंवा स्क्रीनचा वेळ) आणि या आठवड्यात ते १०% अधिक संतुलित करा, उदा. झोपेची ठरलेली वेळ. सातव्या दिवशी आढावा घ्या."
+    },
+    {
+      "slug": "work-and-purpose",
+      "icon": "⚙️",
+      "titleEn": "Work, duty and purpose",
+      "titleMr": "काम, कर्तव्य आणि जीवनाचा उद्देश",
+      "promptEn": "When my work feels meaningless or I want to avoid it",
+      "promptMr": "काम निरर्थक वाटते किंवा टाळावेसे वाटते तेव्हा",
+      "verses": [
+        { "ref": "3.8", "check": "niyataṃ kuru karma" },
+        { "ref": "3.19", "check": "asaktaḥ satataṃ" },
+        { "ref": "2.50", "check": "yogaḥ karmasu kauśalam" },
+        { "ref": "18.46", "check": "svakarmaṇā tamabhyarcya" }
+      ],
+      "reflectionEn": "Action is better than inaction; even keeping the body alive needs it (3.8). The Gita asks for work done without clinging (3.19) and calls yoga \"skill in action\" (2.50). Most beautifully, it says a person reaches fulfilment by worshipping the source of all beings through their own work (18.46). Ordinary duties can become an offering.",
+      "reflectionMr": "कर्म न करण्यापेक्षा कर्म करणे श्रेष्ठ; शरीरयात्राही कर्माशिवाय चालत नाही (३.८). गीता आसक्तीशिवाय कर्म करायला सांगते (३.१९) आणि योगाला \"कर्मातील कुशलता\" म्हणते (२.५०). सर्वात सुंदर म्हणजे, ज्याच्यापासून सर्व भूतांची उत्पत्ती झाली त्याची स्वकर्माने पूजा करून मनुष्य सिद्धी मिळवतो असे ती सांगते (१८.४६). साधी कर्तव्येही अर्पण बनू शकतात.",
+      "practiceEn": "Pick one routine task today. Before you begin, offer it silently (\"may this be done well, for others\"), do it with full care, and notice how it feels different.",
+      "practiceMr": "आज एक नेहमीचे काम निवडा. सुरू करण्यापूर्वी मनोमन अर्पण करा (\"हे काम उत्तम होवो, इतरांसाठी\"), पूर्ण काळजीने करा आणि त्यात काय वेगळे वाटते ते पाहा."
+    },
+    {
+      "slug": "relationships-and-kindness",
+      "icon": "🤝",
+      "titleEn": "Relationships and kindness",
+      "titleMr": "नाती आणि सद्भाव",
+      "promptEn": "When relationships are strained or I find people difficult",
+      "promptMr": "नात्यांत तणाव आहे किंवा माणसे कठीण वाटतात तेव्हा",
+      "verses": [
+        { "ref": "12.13", "check": "adveṣṭā sarvabhūtānāṃ" },
+        { "ref": "6.32", "check": "ātmaupamyena" },
+        { "ref": "6.9", "check": "samabuddhirviśiṣyate" },
+        { "ref": "16.2", "check": "dayā bhūteṣv" }
+      ],
+      "reflectionEn": "The person dear to the Lord bears ill will towards none and is friendly and compassionate (12.13). The Gita's measure of empathy is simple: see others' joy and pain as you would your own (6.32). It honours the one who keeps an even mind towards friends, strangers and even opponents (6.9), and lists kindness to all beings among the divine qualities (16.2).",
+      "reflectionMr": "भगवंताला प्रिय असणारा कोणाचाही द्वेष करत नाही, मैत्रीपूर्ण आणि करुणामय असतो (१२.१३). गीतेचे सहानुभूतीचे माप सोपे आहे: इतरांचे सुख-दुःख स्वतःच्या सुख-दुःखासारखे पाहावे (६.३२). मित्र, अनोळखी आणि विरोधक यांच्याविषयीही समबुद्धी ठेवणाऱ्याला ती श्रेष्ठ मानते (६.९), आणि सर्व भूतांवरील दयेला दैवी गुणांमध्ये स्थान देते (१६.२).",
+      "practiceEn": "Think of one difficult person. Write one thing they might be struggling with, and one kind act you can do without expecting anything back. Do it this week.",
+      "practiceMr": "एका कठीण वाटणाऱ्या व्यक्तीचा विचार करा. ती कोणत्या अडचणीतून जात असेल याची एक गोष्ट, आणि परतफेडीची अपेक्षा न ठेवता करता येईल असे एक चांगले काम लिहा. या आठवड्यात ते करा."
+    },
+    {
+      "slug": "speech-and-conflict",
+      "icon": "🗣️",
+      "titleEn": "Speech and conflict",
+      "titleMr": "वाणी आणि वाद",
+      "promptEn": "When conversations turn into arguments",
+      "promptMr": "बोलणे वादात बदलते तेव्हा",
+      "verses": [
+        { "ref": "17.15", "check": "anudvegakaraṃ vākyaṃ" },
+        { "ref": "12.15", "check": "yasmānnodvijate" },
+        { "ref": "16.2", "check": "satyamakrodhas" }
+      ],
+      "reflectionEn": "The Gita calls a certain kind of speech an austerity: words that do not agitate, that are true, pleasant and beneficial (17.15). All four together are hard, which is why it is a discipline. The ideal person neither disturbs the world nor is disturbed by it (12.15). Truth and freedom from anger appear side by side among the divine qualities (16.2).",
+      "reflectionMr": "गीता विशिष्ट प्रकारच्या बोलण्याला तप म्हणते: उद्वेग न करणारे, सत्य, प्रिय आणि हितकारक शब्द (१७.१५). चारही एकत्र साधणे कठीण आहे, म्हणूनच ती साधना आहे. आदर्श मनुष्य जगाला त्रास देत नाही आणि जगामुळे त्रस्त होत नाही (१२.१५). सत्य आणि अक्रोध दैवी गुणांमध्ये शेजारी शेजारी येतात (१६.२).",
+      "practiceEn": "Before you speak in a tense moment, check your words against the four tests of 17.15: is it true, is it kind, is it helpful, will it agitate? If it fails, wait.",
+      "practiceMr": "तणावाच्या क्षणी बोलण्यापूर्वी आपले शब्द १७.१५ मधील चार कसोट्यांवर तपासा: ते सत्य आहे का, प्रिय आहे का, हितकारक आहे का, उद्वेग निर्माण करेल का? कसोटीत उतरले नाही तर थांबा."
+    },
+    {
+      "slug": "students-and-learning",
+      "icon": "📖",
+      "titleEn": "Students, exams and learning",
+      "titleMr": "विद्यार्थी, परीक्षा आणि अभ्यास",
+      "promptEn": "When studies feel heavy or exams make me anxious",
+      "promptMr": "अभ्यास जड वाटतो किंवा परीक्षेची भीती वाटते तेव्हा",
+      "verses": [
+        { "ref": "4.38", "check": "na hi jñānena sadṛśaṃ" },
+        { "ref": "4.39", "check": "labhate jñānaṃ" },
+        { "ref": "6.35", "check": "abhyāsena tu kaunteya" },
+        { "ref": "2.47", "check": "karmaṇyevādhikāraste" }
+      ],
+      "reflectionEn": "Nothing in this world purifies like knowledge (4.38), and the Gita names who gains it: the one with faith, devoted to it and restraining the senses (4.39). Steady practice makes the restless mind workable (6.35). And the most quoted verse fits the exam hall well: study fully, then let the result be (2.47).",
+      "reflectionMr": "या जगात ज्ञानासारखे पवित्र काहीही नाही (४.३८), आणि ते कोणाला मिळते हेही गीता सांगते: श्रद्धावान, तत्पर आणि इंद्रियांवर संयम ठेवणारा (४.३९). सातत्यपूर्ण अभ्यासाने चंचल मनही ताब्यात येते (६.३५). आणि सर्वाधिक उद्धृत केला जाणारा श्लोक परीक्षेलाही लागू पडतो: मनापासून अभ्यास करा, आणि परिणाम सोडून द्या (२.४७).",
+      "practiceEn": "Study in 25-minute blocks with a 5-minute break, phone in another room. Before an exam, take three slow breaths and silently recall 2.47.",
+      "practiceMr": "२५ मिनिटे अभ्यास आणि ५ मिनिटे विश्रांती अशा टप्प्यांत अभ्यास करा, फोन दुसऱ्या खोलीत ठेवा. परीक्षेपूर्वी तीन संथ श्वास घ्या आणि मनात २.४७ आठवा."
+    },
+    {
+      "slug": "desire-and-contentment",
+      "icon": "🌊",
+      "titleEn": "Endless wanting and contentment",
+      "titleMr": "अतृप्त इच्छा आणि समाधान",
+      "promptEn": "When I always want more and never feel satisfied",
+      "promptMr": "नेहमी अधिक हवे असते आणि समाधान मिळत नाही तेव्हा",
+      "verses": [
+        { "ref": "2.70", "check": "āpūryamāṇamacalapratiṣṭhaṃ" },
+        { "ref": "2.71", "check": "vihāya kāmānyaḥ sarvān" },
+        { "ref": "3.37", "check": "kāma eṣa krodha eṣa" }
+      ],
+      "reflectionEn": "Rivers keep pouring into the ocean, yet it stays full and unmoved; the person into whom desires enter like that finds peace, not the one who chases desires (2.70). Peace comes to one who lives free of craving, possessiveness and ego (2.71). Desire that grows without limit is called an enemy here (3.37), not because wanting is wrong, but because it is never satisfied by being fed.",
+      "reflectionMr": "नद्या सतत समुद्रात येत राहतात, तरी तो पूर्ण आणि अचल राहतो; ज्याच्यामध्ये इच्छा अशा प्रकारे प्रवेश करतात त्याला शांती मिळते, इच्छांच्या मागे धावणाऱ्याला नव्हे (२.७०). जो लालसा, ममत्व आणि अहंकार सोडून जगतो त्याला शांती मिळते (२.७१). अमर्याद वाढणाऱ्या कामाला येथे शत्रू म्हटले आहे (३.३७); इच्छा करणे चूक म्हणून नव्हे, तर ती पुरवल्याने कधीच तृप्त होत नाही म्हणून.",
+      "practiceEn": "Before buying or chasing the next thing, wait one day and write three things you already have and value. Notice whether the wanting is still there tomorrow.",
+      "practiceMr": "पुढची गोष्ट विकत घेण्यापूर्वी किंवा तिच्या मागे लागण्यापूर्वी एक दिवस थांबा आणि आधीच जवळ असलेल्या व मोलाच्या तीन गोष्टी लिहा. उद्याही ती इच्छा तशीच आहे का ते पाहा."
+    }
+  ]
+}

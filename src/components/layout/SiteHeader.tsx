@@ -7,6 +7,7 @@ import { Lotus } from "@/components/ui/Motifs";
 const NAV = [
   { href: "/chapters", en: "Chapters", mr: "अध्याय" },
   { href: "/daily", en: "Daily Verse", mr: "आजचा श्लोक" },
+  { href: "/life", en: "Everyday Life", mr: "दैनंदिन जीवन" },
   { href: "/topics", en: "Topics", mr: "विषय" },
   { href: "/search", en: "Search", mr: "शोध" },
   { href: "/ask", en: "Ask the Gītā", mr: "प्रश्न विचारा" },

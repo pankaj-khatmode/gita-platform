@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { TOPICS, getCuration, getTopic, getVerseByRef } from "@/lib/content";
+import { TOPICS, getCuration, getVerseByRef } from "@/lib/content";
+import { getTopics } from "@/lib/content/guides-server";
+
+const getTopic = async (slug: string) => (await getTopics()).find((t) => t.slug === slug);
 import { VerseListItem } from "@/components/verse/VerseListItem";
 
 export function generateStaticParams() {
@@ -9,12 +12,12 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: PageProps<"/topics/[slug]">): Promise<Metadata> {
-  const t = getTopic((await params).slug);
+  const t = await getTopic((await params).slug);
   return t ? { title: `${t.titleEn} — Bhagavad Gita verses`, description: t.descriptionEn } : {};
 }
 
 export default async function TopicPage({ params }: PageProps<"/topics/[slug]">) {
-  const t = getTopic((await params).slug);
+  const t = await getTopic((await params).slug);
   if (!t) notFound();
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">

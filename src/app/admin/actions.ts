@@ -11,6 +11,7 @@ import {
   REVIEW, audioInput, dayInput, editionInput, firstIssue, parseWordMeanings, questionInput, quizInput, roleInput, scriptIssue, translationInput, verseRef,
 } from "@/lib/admin/validation";
 import { triageInput } from "@/lib/feedback";
+import { validateGuide } from "@/lib/content/guides";
 
 type Db = Awaited<ReturnType<typeof requireRole>>["db"];
 const str = (fd: FormData, k: string) => String(fd.get(k) ?? "");
@@ -323,4 +324,34 @@ export async function triageFeedback(fd: FormData) {
   const { error } = await db.from("feedback").update({ status: parsed.data.status, admin_note: parsed.data.admin_note || null }).eq("id", parsed.data.id);
   if (error) back(path, error.message, true);
   back(path, `Report marked “${parsed.data.status.replace("_", " ")}”.`);
+}
+
+// ───────────── topics & everyday-life lessons ─────────────
+export async function saveGuide(fd: FormData) {
+  const kind = str(fd, "kind") === "topic" ? "topic" : "life";
+  const slugIn = str(fd, "slug");
+  const path = `/admin/guides?kind=${kind}${slugIn ? `&slug=${encodeURIComponent(slugIn)}` : ""}`;
+  const { db, roles } = await guard(path, "editor");
+  let data: unknown;
+  try { data = JSON.parse(str(fd, "json")); } catch (e) { back(path, `Not valid JSON: ${(e as Error).message}`, true); }
+  const v = kind === "life" ? validateGuide("life", data) : validateGuide("topic", data);
+  if (!v.ok) back(path, v.error, true);
+  const publish = str(fd, "publish") === "on" && roles.includes("admin");
+  const { error } = await db.from("content_guides").upsert(
+    { kind, slug: v.value.slug, data: v.value, is_published: publish },
+    { onConflict: "kind,slug" },
+  );
+  if (error) back(path, error.message, true);
+  updateTag("guides");
+  back(`/admin/guides?kind=${kind}&slug=${v.value.slug}`, publish ? "Saved and published." : "Saved as an unpublished draft. An admin must publish it before readers see it.");
+}
+
+export async function deleteGuide(fd: FormData) {
+  const kind = str(fd, "kind") === "topic" ? "topic" : "life";
+  const path = `/admin/guides?kind=${kind}`;
+  const { db } = await guard(path, "admin");
+  const { error } = await db.from("content_guides").delete().eq("kind", kind).eq("slug", str(fd, "slug"));
+  if (error) back(path, error.message, true);
+  updateTag("guides");
+  back(path, "Database version removed; the repository version (if any) is shown again.");
 }
