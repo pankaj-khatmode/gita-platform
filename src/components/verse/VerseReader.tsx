@@ -10,6 +10,7 @@ import { Divider } from "@/components/ui/Motifs";
 import { SanskritBlock } from "./SanskritBlock";
 import { WordMeanings } from "./WordMeanings";
 import { ReportIssue } from "@/components/feedback/ReportIssue";
+import { MemorisePanel } from "@/components/learn/MemorisePanel";
 
 /** Reviewed (database) content wins over the version-controlled draft; each layer is labelled with its status. */
 function layer<T>(reviewed: T | undefined, draft: T | undefined): { value?: T; reviewed: boolean } {
@@ -70,6 +71,18 @@ export function VerseReader({ verse, heading = "h1", published = null }: { verse
       <div className="mt-6">
         <VerseActions refLabel={verse.ref} shareText={`${verse.sanskrit.join("\n")}\n— Bhagavad Gītā ${verse.ref}`} />
       </div>
+
+      <div className="mt-4 flex flex-wrap items-center gap-3">
+        <Link href={`/ask?q=${encodeURIComponent(`What does Bhagavad Gita ${verse.ref} teach, and how can I apply it today?`)}`}
+          className="rounded-full border border-saffron px-4 py-1.5 text-sm text-navy hover:bg-parchment">
+          Ask about this verse <span lang="mr" className="text-muted">· या श्लोकाबद्दल विचारा</span>
+        </Link>
+        <Link href={`/learn/words/${verse.chapter}`} className="rounded-full border border-sand px-4 py-1.5 text-sm text-navy hover:bg-parchment">
+          Chapter {verse.chapter} word cards
+        </Link>
+      </div>
+
+      <div className="mt-4"><MemorisePanel sanskrit={verse.sanskrit} iast={verse.iast} /></div>
 
       <Divider className="my-8" />
 

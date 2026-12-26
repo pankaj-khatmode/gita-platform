@@ -143,6 +143,29 @@ check("life: unknown situation 404", await seen(p.getByText(/not found|could not
 await p.goto(`${BASE}/admin/guides`);
 check("guides admin gated", await seen(p.getByText("The admin dashboard needs Supabase")) && (await p.locator("textarea[name=json]").count()) === 0);
 
+// Sanskrit learning: word cards, memorisation, ask-about-verse, AI settings gate
+await p.goto(`${BASE}/learn/words`);
+check("word decks: 18 chapters", (await p.locator("a[href^='/learn/words/']").count()) === 18);
+await p.goto(`${BASE}/learn/words/2`);
+check("word cards: first card shown", await seen(p.getByRole("button", { name: /Show meaning/ })));
+const word1 = await p.locator("p[lang='sa-Latn']").first().textContent();
+await p.getByRole("button", { name: /Show meaning/ }).click();
+await p.getByRole("button", { name: /I knew it/ }).click();
+const word2 = await p.locator("p[lang='sa-Latn']").first().textContent();
+check("word cards: answering moves to the next word", word1 && word2 && word1 !== word2, `${word1} → ${word2}`);
+await p.reload();
+check("word cards: progress kept after reload", await seen(p.locator("li", { hasText: "Learning" }).getByText("1", { exact: true })));
+await p.goto(`${BASE}/chapters/2/47`);
+await p.getByText("Memorise this verse").click();
+await p.getByRole("button", { name: /All hidden/ }).click();
+check("memorise: words hidden", (await p.getByRole("button", { name: /Line 1: reveal/ }).textContent())?.includes("·"));
+await p.getByRole("button", { name: /Line 1: reveal/ }).click();
+check("memorise: tap reveals the verified line", await seen(p.getByRole("button", { name: /Line 1: hide/ }).getByText("कर्मण्येवाधिकारस्ते", { exact: false })));
+await p.getByRole("link", { name: /Ask about this verse/ }).click();
+check("ask about verse: question prefilled, not sent", (await p.locator("#question").inputValue()).includes("2.47"));
+await p.goto(`${BASE}/admin/ai`);
+check("AI settings gated", await seen(p.getByText("The admin dashboard needs Supabase")) && (await p.locator("select[name=model]").count()) === 0);
+
 // reader feedback: verse report form (without a database it says so instead of pretending to store)
 await p.goto(`${BASE}/chapters/2/47`);
 await p.getByText("Report an issue with this verse").click();

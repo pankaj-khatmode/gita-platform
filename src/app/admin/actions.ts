@@ -12,6 +12,7 @@ import {
 } from "@/lib/admin/validation";
 import { triageInput } from "@/lib/feedback";
 import { validateGuide } from "@/lib/content/guides";
+import { aiSettingsSchema } from "@/lib/ai/settings";
 
 type Db = Awaited<ReturnType<typeof requireRole>>["db"];
 const str = (fd: FormData, k: string) => String(fd.get(k) ?? "");
@@ -354,4 +355,24 @@ export async function deleteGuide(fd: FormData) {
   if (error) back(path, error.message, true);
   updateTag("guides");
   back(path, "Database version removed; the repository version (if any) is shown again.");
+}
+
+// ───────────── AI assistant configuration (admin only) ─────────────
+export async function saveAiSettings(fd: FormData) {
+  const path = "/admin/ai";
+  const { db, userId } = await guard(path, "admin");
+  const parsed = aiSettingsSchema.safeParse({
+    enabled: fd.get("enabled") === "on",
+    model: str(fd, "model"),
+    effort: str(fd, "effort"),
+    length: str(fd, "length"),
+    maxTokens: Number(str(fd, "maxTokens")),
+    dailyLimit: Number(str(fd, "dailyLimit")),
+    perVisitorHourly: Number(str(fd, "perVisitorHourly")),
+  });
+  if (!parsed.success) back(path, firstIssue(parsed.error), true);
+  const { error } = await db.from("app_settings").upsert({ key: "ai", value: parsed.data, updated_by: userId, updated_at: new Date().toISOString() }, { onConflict: "key" });
+  if (error) back(path, error.message, true);
+  updateTag("ai-settings");
+  back(path, "AI settings saved. New questions use them within a minute.");
 }

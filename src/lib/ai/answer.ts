@@ -5,7 +5,7 @@ import { candidateContext, retrieve, type Candidate } from "./retrieve";
 import { AnswerSchema, validateCitations, type Answer } from "./schema";
 export { AnswerSchema, validateCitations, type Answer };
 
-export const MODEL = "claude-opus-5-5";
+import { DEFAULT_AI_SETTINGS, LENGTH_INSTRUCTION, modelInfo, type AiSettings } from "./settings";
 
 const SYSTEM = `You are "Ask Bhagavad Gita", a careful study assistant for the Bhagavad Gita.
 
@@ -18,10 +18,11 @@ Rules (non-negotiable):
 - Do not equate modern psychological terms with Gita terminology; you may relate them carefully.
 - If the question involves self-harm, abuse, medical or legal danger, give a brief caveat recommending qualified human help.
 - If none of the provided verses fits, set noVerifiedVerse=true and return an empty citations list.
-- Answer in the user's language (Marathi or English). Keep the whole answer concise.`;
+- Answer in the user's language (Marathi or English).`;
 
 export type AskResult = {
   mode: "ai" | "retrieval_only";
+  model?: string;
   answer: Answer | null;
   candidates: Candidate[];
   citedRefs: string[];
@@ -32,8 +33,16 @@ export type AskResult = {
 
 let client: Anthropic | null = null;
 
-export async function ask(question: string): Promise<AskResult> {
+export async function ask(question: string, settings: AiSettings = DEFAULT_AI_SETTINGS, opts: { overDailyLimit?: boolean } = {}): Promise<AskResult> {
   const candidates = retrieve(question);
+  if (!settings.enabled) {
+    return { mode: "retrieval_only", answer: null, candidates, citedRefs: candidates.map((c) => c.verse.ref), droppedRefs: [],
+      notice: "The AI assistant is switched off by the site administrator. Showing verified verses that match your question." };
+  }
+  if (opts.overDailyLimit) {
+    return { mode: "retrieval_only", answer: null, candidates, citedRefs: candidates.map((c) => c.verse.ref), droppedRefs: [],
+      notice: "Today's AI answer limit has been reached. Showing verified verses that match your question; please try again tomorrow." };
+  }
   if (!process.env.ANTHROPIC_API_KEY) {
     return { mode: "retrieval_only", answer: null, candidates, citedRefs: candidates.map((c) => c.verse.ref), droppedRefs: [],
       notice: "The AI assistant is not configured (ANTHROPIC_API_KEY missing). Showing verified verses that match your question." };
@@ -43,14 +52,14 @@ export async function ask(question: string): Promise<AskResult> {
       notice: "No verified verse in the database matched this question. Try different words or browse the topics." };
   }
   client ??= new Anthropic();
+  const model = modelInfo(settings.model);
   const response = await client.beta.messages.parse({
-    model: MODEL,
-    max_tokens: 16000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
-    output_config: { effort: "low", format: betaZodOutputFormat(AnswerSchema) },
+    model: model.id,
+    max_tokens: settings.maxTokens,
+    ...(model.fallbacks ? { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" as const } : {}),
+    output_config: { effort: settings.effort, format: betaZodOutputFormat(AnswerSchema) },
     system: [{ type: "text", text: SYSTEM, cache_control: { type: "ephemeral" } }],
-    messages: [{ role: "user", content: `<verses>\n${candidateContext(candidates)}\n</verses>\n\n<question>\n${question}\n</question>` }],
+    messages: [{ role: "user", content: `<verses>\n${candidateContext(candidates)}\n</verses>\n\n<question>\n${question}\n</question>\n\n${LENGTH_INSTRUCTION[settings.length]}` }],
   });
   if (response.stop_reason === "refusal") {
     return { mode: "retrieval_only", answer: null, candidates, citedRefs: candidates.map((c) => c.verse.ref), droppedRefs: [],
@@ -63,7 +72,7 @@ export async function ask(question: string): Promise<AskResult> {
   }
   const { answer, dropped } = validateCitations(parsed, candidates);
   return {
-    mode: "ai", answer, candidates, citedRefs: answer.citations.map((c) => c.ref), droppedRefs: dropped,
+    mode: "ai", model: response.model ?? model.id, answer, candidates, citedRefs: answer.citations.map((c) => c.ref), droppedRefs: dropped,
     usage: { input: response.usage.input_tokens, output: response.usage.output_tokens },
   };
 }

@@ -143,3 +143,17 @@ export async function getPublishedGuides(kind: "life" | "topic"): Promise<{ slug
     return [];
   }
 }
+
+/** AI assistant settings saved by an administrator (raw JSON; parse with parseAiSettings). */
+export async function getStoredAiSettings(): Promise<unknown> {
+  "use cache";
+  cacheTag("ai-settings");
+  cacheLife("minutes");
+  if (!supabaseConfigured()) return null;
+  try {
+    const { data } = await anon().from("app_settings").select("value").eq("key", "ai").maybeSingle();
+    return (data as { value: unknown } | null)?.value ?? null;
+  } catch {
+    return null;
+  }
+}

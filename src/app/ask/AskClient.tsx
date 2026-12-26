@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Badge } from "@/components/ui/Badge";
 import { userActions } from "@/lib/user-store";
 
@@ -62,7 +63,8 @@ function VerseBox({ v, citation }: { v: VersePayload; citation?: Citation }) {
 }
 
 export function AskClient() {
-  const [q, setQ] = useState("");
+  const prefill = useSearchParams().get("q")?.slice(0, 1000) ?? "";
+  const [q, setQ] = useState(prefill);
   const [loading, setLoading] = useState(false);
   const [res, setRes] = useState<AskResponse | null>(null);
   const [error, setError] = useState<string | null>(null);

@@ -104,3 +104,28 @@ describe("saveGuide", () => {
     expect(db.calls).toHaveLength(0);
   });
 });
+
+describe("saveAiSettings", () => {
+  const run = async (fields: Record<string, string>) => {
+    const { saveAiSettings } = await import("@/app/admin/actions");
+    try { await saveAiSettings(form(fields)); } catch (e) { if (e instanceof Redirect) return new URL(e.url, "http://x").searchParams; throw e; }
+    throw new Error("no redirect");
+  };
+  const good = { enabled: "on", model: "claude-sonnet-5-6", effort: "medium", length: "short", maxTokens: "8000", dailyLimit: "200", perVisitorHourly: "10" };
+
+  it("saves valid settings for an admin and checks the role", async () => {
+    const db = fakeDb(); requireRole.mockResolvedValue({ db, userId: "a1", roles: ["admin"] });
+    expect((await run(good)).get("msg")).toMatch(/saved/);
+    expect(requireRole).toHaveBeenCalledWith("admin");
+    expect(op(db.calls[0], "upsert")?.[1]).toMatchObject({ key: "ai", updated_by: "a1", value: { enabled: true, model: "claude-sonnet-5-6", maxTokens: 8000, dailyLimit: 200 } });
+  });
+
+  it("rejects a model outside the allow-list, an out-of-range cap, and non-admins, writing nothing", async () => {
+    const db = fakeDb(); requireRole.mockResolvedValue({ db, userId: "a1", roles: ["admin"] });
+    expect((await run({ ...good, model: "some-other-model" })).get("error")).toBeTruthy();
+    expect((await run({ ...good, maxTokens: "100000" })).get("error")).toBeTruthy();
+    expect(db.calls).toHaveLength(0);
+    requireRole.mockRejectedValue(new Error("Administrators only."));
+    expect((await run(good)).get("error")).toMatch(/Administrators/);
+  });
+});

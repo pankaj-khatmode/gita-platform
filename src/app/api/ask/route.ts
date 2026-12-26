@@ -4,7 +4,9 @@ import { ask } from "@/lib/ai/answer";
 import { getCuration } from "@/lib/content";
 import type { Verse } from "@/lib/content";
 import { rateLimit } from "@/lib/rate-limit";
-import { logAiConversation } from "@/lib/supabase/server";
+import { aiAnswersToday, logAiConversation } from "@/lib/supabase/server";
+import { parseAiSettings } from "@/lib/ai/settings";
+import { getStoredAiSettings } from "@/lib/content/published";
 
 const Body = z.object({ question: z.string().trim().min(3).max(1000) });
 
@@ -17,8 +19,9 @@ const versePayload = (v: Verse) => {
 };
 
 export async function POST(req: Request) {
+  const settings = parseAiSettings(await getStoredAiSettings());
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || req.headers.get("x-real-ip") || "local";
-  const rl = rateLimit(`ask:${ip}`, Number(process.env.ASK_RATE_LIMIT_PER_HOUR ?? 20), 3600_000);
+  const rl = rateLimit(`ask:${ip}`, Number(process.env.ASK_RATE_LIMIT_PER_HOUR ?? settings.perVisitorHourly), 3600_000);
   if (!rl.ok) {
     return Response.json({ error: "Too many questions. Please try again later." }, { status: 429, headers: { "Retry-After": String(rl.retryAfterSec) } });
   }
@@ -31,7 +34,8 @@ export async function POST(req: Request) {
   if (!parsed.success) return Response.json({ error: "Please enter a question between 3 and 1000 characters." }, { status: 400 });
 
   try {
-    const r = await ask(parsed.data.question);
+    const used = settings.enabled && settings.dailyLimit > 0 ? await aiAnswersToday().catch(() => null) : null;
+    const r = await ask(parsed.data.question, settings, { overDailyLimit: used !== null && used >= settings.dailyLimit });
     const byRef = new Map(r.candidates.map((c) => [c.verse.ref, c.verse]));
     await logAiConversation({ question: parsed.data.question, result: r }).catch(() => undefined);
     return Response.json({
