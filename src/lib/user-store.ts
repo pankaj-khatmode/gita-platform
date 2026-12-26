@@ -165,3 +165,12 @@ export function practiceStreak(days: string[], today = Date.now()): number {
   while (set.has(localDayKey(cursor))) { streak++; cursor -= 86400000; }
   return streak;
 }
+
+/** Current time rounded to the minute, safe for rendering: 0 on the server / first paint, then live (updates each minute). */
+export function useNow(): number {
+  return useSyncExternalStore(
+    (cb) => { const id = setInterval(cb, 30_000); return () => clearInterval(id); },
+    () => Math.floor(Date.now() / 60000) * 60000,
+    () => 0,
+  );
+}

@@ -1,13 +1,15 @@
 "use client";
-import { localDayKey, practiceStreak, useUserData, userActions } from "@/lib/user-store";
+import { localDayKey, practiceStreak, useNow, useUserData, userActions } from "@/lib/user-store";
 
 /** "I did this today" for an everyday-life practice; stored on this device (and synced when signed in). */
 export function PracticeTracker({ slug }: { slug: string }) {
   const data = useUserData();
   const days = data.practices?.[slug] ?? [];
-  const today = localDayKey(Date.now());
+  const now = useNow();
+  if (!now) return <div className="mt-4 h-10" aria-hidden />;
+  const today = localDayKey(now);
   const done = days.includes(today);
-  const streak = practiceStreak(days);
+  const streak = practiceStreak(days, now);
   return (
     <div className="mt-4 flex flex-wrap items-center gap-3">
       <button type="button" aria-pressed={done} onClick={() => userActions.togglePracticeDay(slug, today)}
