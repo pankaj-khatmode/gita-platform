@@ -9,6 +9,7 @@ import { Badge, DraftBadge, Pending, SectionTitle } from "@/components/ui/Badge"
 import { Divider } from "@/components/ui/Motifs";
 import { SanskritBlock } from "./SanskritBlock";
 import { WordMeanings } from "./WordMeanings";
+import { ReportIssue } from "@/components/feedback/ReportIssue";
 
 /** Reviewed (database) content wins over the version-controlled draft; each layer is labelled with its status. */
 function layer<T>(reviewed: T | undefined, draft: T | undefined): { value?: T; reviewed: boolean } {
@@ -133,6 +134,8 @@ export function VerseReader({ verse, heading = "h1", published = null }: { verse
             ? <p className="mt-1">Items marked “AI-assisted draft”: translated directly from the Sanskrit above with AI assistance — not copied from any published translation. They have not yet been checked by a Sanskrit scholar and may contain errors; please rely on the Sanskrit text.</p>
             : <p className="mt-1">Items marked draft: original platform text — not taken from any published translation; awaiting review by a qualified editor.</p>)}
         </section>
+
+        <ReportIssue refLabel={verse.ref} page={verseUrl(verse)} />
       </div>
 
       <nav aria-label="Verse navigation" className="mt-10 flex items-center justify-between gap-4 border-t border-sand pt-6">

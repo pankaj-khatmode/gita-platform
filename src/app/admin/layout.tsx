@@ -3,7 +3,7 @@ import Link from "next/link";
 const NAV = [
   ["/admin", "Overview"], ["/admin/review", "Review queue"], ["/admin/verses", "Verses"], ["/admin/chapters", "Chapters"],
   ["/admin/audio", "Audio"], ["/admin/voices", "Voices"], ["/admin/daily", "Daily shloka"], ["/admin/editions", "Editions"], ["/admin/quizzes", "Quizzes"],
-  ["/admin/users", "Users"], ["/admin/ai", "AI usage"], ["/admin/audit", "Change log"],
+  ["/admin/feedback", "Reports"], ["/admin/users", "Users"], ["/admin/ai", "AI"], ["/admin/audit", "Change log"],
 ] as const;
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {

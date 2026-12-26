@@ -126,6 +126,17 @@ await p.goto(`${BASE}/admin`);
 check("admin shows setup gate", await seen(p.getByText("The admin dashboard needs Supabase")));
 await p.goto(`${BASE}/admin/voices`);
 check("voice audition gated", await seen(p.getByText("The admin dashboard needs Supabase")) && (await p.getByText("Add as candidate").count()) === 0);
+await p.goto(`${BASE}/admin/feedback`);
+check("reports page gated", await seen(p.getByText("The admin dashboard needs Supabase")) && (await p.getByText("Internal note").count()) === 0);
+
+// reader feedback: verse report form (without a database it says so instead of pretending to store)
+await p.goto(`${BASE}/chapters/2/47`);
+await p.getByText("Report an issue with this verse").click();
+await p.getByLabel("What did you notice?").fill("The Marathi meaning of फलेषु looks incomplete.");
+await p.getByRole("button", { name: "Send report" }).click();
+check("verse report: honest response without database", await seen(p.getByText(/database is not connected/)));
+await p.goto(`${BASE}/feedback`);
+check("feedback page form", await seen(p.getByRole("button", { name: "Send report" })));
 await p.goto(`${BASE}/admin/verses?ref=2.47`);
 check("admin editor gated", await seen(p.getByText("The admin dashboard needs Supabase")));
 check("admin editor exposes no form", (await p.locator("textarea").count()) === 0);

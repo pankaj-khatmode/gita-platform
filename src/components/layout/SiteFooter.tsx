@@ -18,6 +18,7 @@ export function SiteFooter() {
               <li><Link className="underline-offset-2 hover:underline" href="/about#sources">Sources and licences</Link></li>
               <li><Link className="underline-offset-2 hover:underline" href="/about#translations">Translation policy</Link></li>
               <li><Link className="underline-offset-2 hover:underline" href="/about#ai">How the AI assistant works</Link></li>
+              <li><Link className="underline-offset-2 hover:underline" href="/feedback">Report a problem · अभिप्राय</Link></li>
             </ul>
           </div>
           <div>

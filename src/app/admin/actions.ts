@@ -10,6 +10,7 @@ import { serviceClient } from "@/lib/supabase/server";
 import {
   REVIEW, audioInput, dayInput, editionInput, firstIssue, parseWordMeanings, questionInput, quizInput, roleInput, scriptIssue, translationInput, verseRef,
 } from "@/lib/admin/validation";
+import { triageInput } from "@/lib/feedback";
 
 type Db = Awaited<ReturnType<typeof requireRole>>["db"];
 const str = (fd: FormData, k: string) => String(fd.get(k) ?? "");
@@ -310,4 +311,16 @@ export async function revokeRole(fd: FormData) {
   const { error } = await db.from("user_roles").delete().eq("user_id", target).eq("role", role);
   if (error) back("/admin/users", error.message, true);
   back("/admin/users", "Role removed.");
+}
+
+// ───────────── reader feedback ─────────────
+export async function triageFeedback(fd: FormData) {
+  const status = str(fd, "filter") || "new";
+  const path = `/admin/feedback?status=${encodeURIComponent(status)}`;
+  const { db } = await guard(path, "editor");
+  const parsed = triageInput.safeParse({ id: str(fd, "id"), status: str(fd, "status"), admin_note: str(fd, "admin_note") });
+  if (!parsed.success) back(path, firstIssue(parsed.error), true);
+  const { error } = await db.from("feedback").update({ status: parsed.data.status, admin_note: parsed.data.admin_note || null }).eq("id", parsed.data.id);
+  if (error) back(path, error.message, true);
+  back(path, `Report marked “${parsed.data.status.replace("_", " ")}”.`);
 }
