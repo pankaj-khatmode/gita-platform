@@ -1,4 +1,212 @@
 {
  "note": "Audio manifest. Add an entry only for a recording that exists. Paths may be /audio/... or a Supabase Storage URL.",
- "tracks": []
+ "tracks": [
+  {
+   "kind": "english",
+   "ref": "1.1",
+   "url": "/audio/narration/1/1.1-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 9.8,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.1",
+   "url": "/audio/narration/1/1.1-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 12.8,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.2",
+   "url": "/audio/narration/1/1.2-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 10.4,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.3",
+   "url": "/audio/narration/1/1.3-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 8.4,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.3",
+   "url": "/audio/narration/1/1.3-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 10.4,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.4",
+   "url": "/audio/narration/1/1.4-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 9.8,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.4",
+   "url": "/audio/narration/1/1.4-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 10.8,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.5",
+   "url": "/audio/narration/1/1.5-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 8.7,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.5",
+   "url": "/audio/narration/1/1.5-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 8.7,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.6",
+   "url": "/audio/narration/1/1.6-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 10.3,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.6",
+   "url": "/audio/narration/1/1.6-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 8.7,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.7",
+   "url": "/audio/narration/1/1.7-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 9.8,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.8",
+   "url": "/audio/narration/1/1.8-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 9.9,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.8",
+   "url": "/audio/narration/1/1.8-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 10.0,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.9",
+   "url": "/audio/narration/1/1.9-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 8.3,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.9",
+   "url": "/audio/narration/1/1.9-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 13.7,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.10",
+   "url": "/audio/narration/1/1.10-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 13.5,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.10",
+   "url": "/audio/narration/1/1.10-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 17.5,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.11",
+   "url": "/audio/narration/1/1.11-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 8.5,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.11",
+   "url": "/audio/narration/1/1.11-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 10.7,
+   "origin": "ai"
+  },
+  {
+   "kind": "english",
+   "ref": "1.12",
+   "url": "/audio/narration/1/1.12-english.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Raghav”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 9.4,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.12",
+   "url": "/audio/narration/1/1.12-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 9.9,
+   "origin": "ai"
+  },
+  {
+   "kind": "marathi",
+   "ref": "1.13",
+   "url": "/audio/narration/1/1.13-marathi.mp3",
+   "artist": "Indic Parler-TTS by AI4Bharat (voice “Varun”)",
+   "license": "Machine-generated; model licensed Apache-2.0",
+   "durationSec": 8.9,
+   "origin": "ai"
+  }
+ ]
 }

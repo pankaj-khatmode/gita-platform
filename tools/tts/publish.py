@@ -20,9 +20,12 @@ args = ap.parse_args()
 OUT = os.path.join(args.tts, "out")
 jobs = {json.loads(l)["id"]: json.loads(l) for l in open(os.path.join(args.tts, "jobs.jsonl"))}
 voices = json.load(open(os.path.join(args.tts, "voices.json")))
+import hashlib
+vhash = lambda job: hashlib.sha256(json.dumps([job["text"], voices[job["lang"]], "v1"]).encode()).hexdigest()[:16]  # as gen.py
 done = {}
 for l in open(os.path.join(OUT, "done.jsonl")):
-    r = json.loads(l); done[r["id"]] = r  # last record wins (regenerations)
+    r = json.loads(l)
+    if r["id"] in jobs and r["hash"] == vhash(jobs[r["id"]]): done[r["id"]] = r  # current text only; last record wins
 
 qa_path = os.path.join(OUT, "qa.jsonl")
 qa = {}
@@ -79,7 +82,7 @@ for d in done.values():
                         "-metadata", f"title=Bhagavad Gita {job['ref']} ({job['kind']})", "-metadata", "comment=AI narration (Indic Parler-TTS)", dst], check=True)
     speaker = voices[job["lang"]].split()[0]
     published.append({"kind": job["kind"], "ref": job["ref"], "url": rel,
-                      "artist": f"AI narration · Indic Parler-TTS by AI4Bharat (voice “{speaker}”)",
+                      "artist": f"Indic Parler-TTS by AI4Bharat (voice “{speaker}”)",
                       "license": "Machine-generated; model licensed Apache-2.0",
                       "durationSec": round(d["secs"], 1), "origin": "ai"})
 

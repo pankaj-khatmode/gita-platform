@@ -92,7 +92,7 @@ export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref }: Pro
     else el.pause();
   };
   const skip = (d: number) => { const el = audio.current; if (el) el.currentTime = Math.max(0, Math.min(el.duration || 0, el.currentTime + d)); };
-  const btn = "rounded-md px-3 py-2 text-navy hover:bg-parchment disabled:opacity-40";
+  const btn = "rounded-md px-2 py-2 sm:px-3 text-navy hover:bg-parchment disabled:opacity-40";
 
   return (
     <section aria-label="Audio player" className="rounded-xl border border-sand bg-white/80 p-4 shadow-sm">
@@ -168,7 +168,7 @@ export function AudioPlayer({ refLabel, title, tracks, prevHref, nextHref }: Pro
             </button>
             <button type="button" className={btn} onClick={() => skip(10)} aria-label="Forward 10 seconds">+10s</button>
             <button type="button" className={btn} disabled={!nextHref} onClick={() => nextHref && router.push(withState(nextHref, playing))} aria-label="Next verse">⏭</button>
-            <span className="ml-auto tabular-nums text-sm text-muted" aria-live="off">{fmt(time)} / {fmt(duration)}</span>
+            <span className="ml-auto whitespace-nowrap tabular-nums text-sm text-muted" aria-live="off">{fmt(time)} / {fmt(duration)}</span>
           </div>
           <input
             type="range" min={0} max={duration || 0} step={0.1} value={time}
